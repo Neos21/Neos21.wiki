@@ -7,7 +7,8 @@
 
 # VapourSites
 
-- ...
+- Mailer
+  - Like a manila folder, labels on right side
 
 # VapourProducts
 
