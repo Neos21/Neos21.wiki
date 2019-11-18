@@ -9,6 +9,8 @@
 
 - Mailer
   - Like a manila folder, labels on right side
+- Inspired
+  - https://torrentfreak.com/how-the-us-pushed-sweden-to-take-down-the-pirate-bay-171212/
 
 # VapourProducts
 
