@@ -1,5 +1,9 @@
 # Topics
 
+- [ ] RaspberryPi 4
+- [ ] FaaS Speed Tests
+- [ ] Brightness on Node.js
+- [ ] Loudness on Node.js
 - [ ] Instagram Graph API
 - [ ] ngrok
 - [ ] Stelve
