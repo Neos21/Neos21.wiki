@@ -1,11 +1,11 @@
 # Topics
 
 - [ ] Instagram Graph API
-- [ ] Ansible
-- [ ] nginx
 - [ ] ngrok
 - [ ] Stelve
 - [ ] Jest
+- [x] Ansible
+- [x] nginx
 
 
 # Hatena Blog Syntax Highlight
