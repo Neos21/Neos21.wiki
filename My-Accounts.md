@@ -21,6 +21,9 @@
 - [Scrapbox](https://scrapbox.io/Neos21/)
 - [SlideShare](https://www.slideshare.net/NeoXrea)
 - [StackOverflow](https://stackoverflow.com/users/10092546/neos21)
+- Tumblr
+  - [Reblog Texts](https://mg360s.tumblr.com/)
+  - [Reblog Images](https://mg380s.tumblr.com/)
 - [Vimeo](https://vimeo.com/neos21)
 - [VisualStudio.com](https://neos21.visualstudio.com/)
 - [Zeit](https://zeit.co/neos21)
