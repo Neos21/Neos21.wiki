@@ -4,6 +4,11 @@
   - OS ごとのデフォルトフォントが確認できる
 
 
+# CLI
+
+- [コンソールからcurlでアクセスして簡単に利用できる Web サービス4個](https://orebibou.com/2016/07/%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%8B%E3%82%89curl%E3%81%A7%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%97%E3%81%A6%E7%B0%A1%E5%8D%98%E3%81%AB%E5%88%A9%E7%94%A8%E3%81%A7%E3%81%8D/)
+  - `$ curl http://artscene.textfiles.com/asciiart/panda` : AA
+
 # Linux
 
 - [Linux Kernel](https://linuxjf.osdn.jp/JFdocs/The-Linux-Kernel.html)
@@ -30,6 +35,10 @@
 
 - [Neal.fun](https://neal.fun/)
 - [Bruno Simon](https://bruno-simon.com/)
+- [textfiles.com](http://www.textfiles.com/)
+  - [Art Scene](http://artscene.textfiles.com/)
+  - [Digitize](http://digitize.textfiles.com/)
+- [Generative Art](https://mimonelu.net/generative-art/)
 
 
 # MacOS on Windows
@@ -38,3 +47,9 @@
 - [VirtualBox に Mac OS X macOS Sierra をインストールの夢 (Windows の VirtualBox に Mac 環境を作り OS X をインストールして動かす夢を見る)](http://www.neko.ne.jp/~freewing/software/osx86_hackintosh_virtual_box/)
 - [macOS Mojave 10.14.6 の完全インストールイメージを公式からダウンロードする方法 22.8MB 6.03GB (Install macOS Mojave.app のファイルサイズが 22.8MB なので、6.03GB のフルインストールイメージを入手する方法)](http://www.neko.ne.jp/~freewing/software/osx86_hackintosh_download_mojave_dmg_full_install_image/)
 - [VMWareで「macOS Mojave」インストール方法とベンチマーク](https://appleroid.com/apple/vmware-macos-benchmark/)
+
+
+# Skill
+
+- [賢い質問のしかた](https://www.ranvis.com/articles/smart-questions.ja.html)
+- [仕事を増やす経営幹部の言動チェックリスト](http://www.scholar.co.jp/corporate/aruaru_list/)
