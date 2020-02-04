@@ -1,0 +1,40 @@
+# CSS
+
+- [fontfamily.io](http://fontfamily.io/)
+  - OS ごとのデフォルトフォントが確認できる
+
+
+# Linux
+
+- [Linux Kernel](https://linuxjf.osdn.jp/JFdocs/The-Linux-Kernel.html)
+  - Linux カーネルの仕組みを知りたい Linux 愛好家のためのもの
+
+
+# Scraping
+
+- [スクレイピングにおいて IP の Ban を防ぐ方法](https://datanerd.hateblo.jp/entry/2019/11/25/121303)
+  - nordvpn を使う
+
+
+# Raspberry Pi
+
+- [自宅録画環境2020 Raspberry Pi 4](https://blog.kksg.net/posts/raspi4-recorder/)
+
+
+# History
+
+- [Unofficial Apple Archive](https://www.applearchive.org/)
+
+
+# Interesting
+
+- [Neal.fun](https://neal.fun/)
+- [Bruno Simon](https://bruno-simon.com/)
+
+
+# MacOS on Windows
+
+- [最新 macOS Mojave 10.14.1 を Windowsパソコンにインストールする方法の夢、OSX86 Hackintosh (最新の macOS Mojave 10.14.1を Core i3 6100U Skylake Windows PC にインストールする夢見)](http://www.neko.ne.jp/~freewing/software/osx86_hackintosh_install_mojave_from_usb_media/)
+- [VirtualBox に Mac OS X macOS Sierra をインストールの夢 (Windows の VirtualBox に Mac 環境を作り OS X をインストールして動かす夢を見る)](http://www.neko.ne.jp/~freewing/software/osx86_hackintosh_virtual_box/)
+- [macOS Mojave 10.14.6 の完全インストールイメージを公式からダウンロードする方法 22.8MB 6.03GB (Install macOS Mojave.app のファイルサイズが 22.8MB なので、6.03GB のフルインストールイメージを入手する方法)](http://www.neko.ne.jp/~freewing/software/osx86_hackintosh_download_mojave_dmg_full_install_image/)
+- [VMWareで「macOS Mojave」インストール方法とベンチマーク](https://appleroid.com/apple/vmware-macos-benchmark/)
