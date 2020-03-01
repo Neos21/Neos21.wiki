@@ -13,6 +13,8 @@
 
 - [Linux Kernel](https://linuxjf.osdn.jp/JFdocs/The-Linux-Kernel.html)
   - Linux カーネルの仕組みを知りたい Linux 愛好家のためのもの
+- [Bash Hackers Wiki](https://wiki.bash-hackers.org/)
+- [Linux と過ごす](https://linux.just4fun.biz/?FrontPage)
 
 
 # Scraping
@@ -39,6 +41,11 @@
   - [Art Scene](http://artscene.textfiles.com/)
   - [Digitize](http://digitize.textfiles.com/)
 - [Generative Art](https://mimonelu.net/generative-art/)
+
+
+# Misc
+
+- [Welcome to 自宅](https://jitaku.work/)
 
 
 # MacOS on Windows
