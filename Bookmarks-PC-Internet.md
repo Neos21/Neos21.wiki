@@ -46,6 +46,8 @@
 # Misc
 
 - [Welcome to 自宅](https://jitaku.work/)
+- [ProgSoft.net](https://progsoft.net/ja)
+    - 類似ソフト集
 
 
 # MacOS on Windows
