@@ -2,6 +2,9 @@
 
 - [ ] npm GitHub Package Registry
 - [ ] GitHub Actions Manually npm publish : Or Close Issue, PR. Don't use push trigger.
+    - https://blog.logrocket.com/complete-workflow-guide-to-publish-a-react-library-to-npm-using-github-actions/
+    - https://swfz.hatenablog.com/entry/2019/03/31/235440
+    - https://dev.classmethod.jp/etc/github-actions-npm-automatic-release/
 - [ ] How To Deploy Python & Node.js App : Build Node.js, Commit deploy branch on GH Actions, then Deploy as Python app on Zeit Now.
 - [ ] Commit from GitHub Pages (Browser) to GitHub : JS Git Client?
 - [ ] RaspberryPi 4
