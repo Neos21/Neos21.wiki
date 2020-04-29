@@ -27,3 +27,8 @@
 - [JFK](http://www.maedafamily.com/index2.htm)
 - [ケツピンボイス](https://kina-ko.appspot.com/toy/ktpnvoice/)
 - [幸福洗脳 電柱結界計画](https://www.happybrainwash.com/game)
+
+
+# Misc
+
+- [非常事態宣言出て暇すぎるから暇つぶしになるサイトを沢山貼る](http://blog.livedoor.jp/nwknews/archives/5632258.html)
