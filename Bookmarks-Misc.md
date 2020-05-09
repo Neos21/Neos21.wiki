@@ -1,5 +1,6 @@
 # TV
 
+- [日本電視台](http://mov3.co/)
 - [ゲームセンター CX 動画まとめ](http://touhoudougamatome.blog.fc2.com/)
 - [Nigoli's Blog](http://ngenerals.blogspot.com/)
 
