@@ -1,3 +1,5 @@
+- [ ] Self Hosted VSCode (Online)
+    - https://qiita.com/naitwo2/items/d12c218b02a50ae89eda
 - [ ] Wake On LAN WAN
     - https://qwerty.work/blog/2008/12/wolwake-on-lanmagic-packet.php
     - https://code-life.hatenablog.com/entry/Wol-Wake-on-Lan-Wan
