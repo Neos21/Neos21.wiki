@@ -9,12 +9,9 @@
     - https://blog.logrocket.com/complete-workflow-guide-to-publish-a-react-library-to-npm-using-github-actions/
     - https://swfz.hatenablog.com/entry/2019/03/31/235440
     - https://dev.classmethod.jp/etc/github-actions-npm-automatic-release/
-- [ ] How To Deploy Python & Node.js App : Build Node.js, Commit deploy branch on GH Actions, then Deploy as Python app on Zeit Now.
 - [ ] Commit from GitHub Pages (Browser) to GitHub : JS Git Client?
+    - Netfliy Functions?
 - [ ] FaaS Speed Tests
-- [ ] Brightness on Node.js
-- [ ] Loudness on Node.js
-- [ ] Instagram Graph API
 - [ ] ngrok
     - https://qiita.com/Nexryai/items/0efd1c6491c64f6cf202
 - [ ] Stelve
@@ -22,3 +19,6 @@
 - [x] RaspberryPi 4
 - [x] Ansible
 - [x] nginx
+- [x] Etc...
+    - Brightness on Node.js
+    - Loudness on Node.js
