@@ -10,6 +10,7 @@
 - [ ] Mailer
   - Like a manila folder, labels on right side
 - Inspired
+  - [ ] https://vg-maikammer.de/veranstaltung/retro-fieber/
   - [ ] https://www.pluralsight.com/
   - [ ] https://www2.ljworld.com/
   - [ ] http://www.dba-oracle.com/t_linux_lsnrctl.htm
