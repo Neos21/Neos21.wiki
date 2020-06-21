@@ -4,18 +4,21 @@
     - https://qwerty.work/blog/2008/12/wolwake-on-lanmagic-packet.php
     - https://code-life.hatenablog.com/entry/Wol-Wake-on-Lan-Wan
     - http://h-monkey.hatenablog.com/entry/2015/02/07/143939
-- [ ] npm GitHub Package Registry
+- [ ] GitHub npm Package Registry
 - [ ] GitHub Actions Manually npm publish : Or Close Issue, PR. Don't use push trigger.
     - https://blog.logrocket.com/complete-workflow-guide-to-publish-a-react-library-to-npm-using-github-actions/
     - https://swfz.hatenablog.com/entry/2019/03/31/235440
     - https://dev.classmethod.jp/etc/github-actions-npm-automatic-release/
 - [ ] Commit from GitHub Pages (Browser) to GitHub : JS Git Client?
     - Netfliy Functions?
+    - simple-git
 - [ ] FaaS Speed Tests
 - [ ] ngrok
     - https://qiita.com/Nexryai/items/0efd1c6491c64f6cf202
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
-- [ ] Stelve
+- [ ] Svelte / Sapper
+- [ ] Zeit Now → Vercel
+- [ ] Webpack / esbuild / Vite
 - [x] Jest
 - [x] RaspberryPi 4
 - [x] Ansible
