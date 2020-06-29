@@ -32,6 +32,12 @@
 - [幸福洗脳 電柱結界計画](https://www.happybrainwash.com/game)
 
 
+# Games
+
+- [とんこつのブロマガ - 【詳細版】スーパードンキーコング RTA 視聴者向け基礎知識](https://ch.nicovideo.jp/tonkotsu/blomaga/ar1777420)
+- [Cutting Room Floor - スーパーマリオ64 (Nintendo 64)](https://tcrf.net/Super_Mario_64_(Nintendo_64)/ja)
+
+
 # Misc
 
 - [非常事態宣言出て暇すぎるから暇つぶしになるサイトを沢山貼る](http://blog.livedoor.jp/nwknews/archives/5632258.html)
