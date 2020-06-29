@@ -16,6 +16,7 @@
 
 - [K STUDIO](http://k-studio.music.coocan.jp/index.html)
 - [ストラトなんちゃって22フレット](http://starcycle.blog.fc2.com/blog-entry-42.html)
+- [Blue Lagoon](http://www.megaegg.ne.jp/~bluelagoon/)
 
 
 # Fitness
