@@ -1,18 +1,19 @@
 # CSS
 
 - [fontfamily.io](http://fontfamily.io/)
-  - OS ごとのデフォルトフォントが確認できる
+    - OS ごとのデフォルトフォントが確認できる
+- [1-Line Layouts](https://1linelayouts.glitch.me/)
 
 
 # CLI
 
 - [コンソールからcurlでアクセスして簡単に利用できる Web サービス4個](https://orebibou.com/2016/07/%E3%82%B3%E3%83%B3%E3%82%BD%E3%83%BC%E3%83%AB%E3%81%8B%E3%82%89curl%E3%81%A7%E3%82%A2%E3%82%AF%E3%82%BB%E3%82%B9%E3%81%97%E3%81%A6%E7%B0%A1%E5%8D%98%E3%81%AB%E5%88%A9%E7%94%A8%E3%81%A7%E3%81%8D/)
-  - `$ curl http://artscene.textfiles.com/asciiart/panda` : AA
+    - `$ curl http://artscene.textfiles.com/asciiart/panda` : AA
 
 # Linux
 
 - [Linux Kernel](https://linuxjf.osdn.jp/JFdocs/The-Linux-Kernel.html)
-  - Linux カーネルの仕組みを知りたい Linux 愛好家のためのもの
+    - Linux カーネルの仕組みを知りたい Linux 愛好家のためのもの
 - [Bash Hackers Wiki](https://wiki.bash-hackers.org/)
 - [Linux と過ごす](https://linux.just4fun.biz/?FrontPage)
 
@@ -20,7 +21,7 @@
 # Scraping
 
 - [スクレイピングにおいて IP の Ban を防ぐ方法](https://datanerd.hateblo.jp/entry/2019/11/25/121303)
-  - nordvpn を使う
+    - nordvpn を使う
 
 
 # Raspberry Pi
