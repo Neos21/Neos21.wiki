@@ -28,6 +28,7 @@
 
 - [自宅録画環境2020 Raspberry Pi 4](https://blog.kksg.net/posts/raspi4-recorder/)
     - [Raspberry Pi 4 で構築する録画マシン](https://medium.com/chinachu/c98v-raspberry-pi-4-49c9692f5c09)
+- [ラズパイとWebカメラで赤ちゃんに優しいベビーモニターを作る](https://qiita.com/osamasao/items/0638ec0050cf2e15e71d)
 
 
 # History
