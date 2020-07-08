@@ -9,6 +9,7 @@
     - https://blog.logrocket.com/complete-workflow-guide-to-publish-a-react-library-to-npm-using-github-actions/
     - https://swfz.hatenablog.com/entry/2019/03/31/235440
     - https://dev.classmethod.jp/etc/github-actions-npm-automatic-release/
+    - https://github.blog/changelog/2020-07-06-github-actions-manual-triggers-with-workflow_dispatch/ … 画面上で自分だけ手動実行できるようになった
 - [ ] Commit from GitHub Pages (Browser) to GitHub : JS Git Client?
     - Netfliy Functions?
     - simple-git
