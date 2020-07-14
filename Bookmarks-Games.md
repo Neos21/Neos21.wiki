@@ -1,8 +1,3 @@
-# Emu
-
-- [The Vault](https://vimm.net/)
-
-
 # Misc
 
 - [とんこつのブロマガ - 【詳細版】スーパードンキーコング RTA 視聴者向け基礎知識](https://ch.nicovideo.jp/tonkotsu/blomaga/ar1777420)
