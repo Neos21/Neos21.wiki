@@ -4,12 +4,6 @@
     - https://qwerty.work/blog/2008/12/wolwake-on-lanmagic-packet.php
     - https://code-life.hatenablog.com/entry/Wol-Wake-on-Lan-Wan
     - http://h-monkey.hatenablog.com/entry/2015/02/07/143939
-- [ ] GitHub npm Package Registry
-- [ ] GitHub Actions Manually npm publish : Or Close Issue, PR. Don't use push trigger.
-    - https://blog.logrocket.com/complete-workflow-guide-to-publish-a-react-library-to-npm-using-github-actions/
-    - https://swfz.hatenablog.com/entry/2019/03/31/235440
-    - https://dev.classmethod.jp/etc/github-actions-npm-automatic-release/
-    - https://github.blog/changelog/2020-07-06-github-actions-manual-triggers-with-workflow_dispatch/ … 画面上で自分だけ手動実行できるようになった
 - [ ] Commit from GitHub Pages (Browser) to GitHub : JS Git Client?
     - Netfliy Functions?
     - simple-git
@@ -20,7 +14,11 @@
 - [ ] Svelte / Sapper
     - https://note.com/kawa1228/n/n3a45fab21f99
 - [ ] Zeit Now → Vercel
-- [ ] Webpack / esbuild / Vite
+- [ ] esbuild
+- [x] GitHub npm Package Registry
+- [x] GitHub Actions Manually npm publish : Or Close Issue, PR. Don't use push trigger.
+- [x] Webpack
+- [x] Vite
 - [x] Jest
 - [x] RaspberryPi 4
 - [x] Ansible
