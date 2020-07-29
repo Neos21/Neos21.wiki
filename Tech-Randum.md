@@ -15,14 +15,15 @@
     - https://note.com/kawa1228/n/n3a45fab21f99
 - [ ] Zeit Now → Vercel
 - [ ] esbuild
+- [ ] Brightness on Node.js
+- [ ] Loudness on Node.js
 - [x] GitHub npm Package Registry
 - [x] GitHub Actions Manually npm publish : Or Close Issue, PR. Don't use push trigger.
+- [x] Terser
+- [x] Rollup
 - [x] Webpack
 - [x] Vite
 - [x] Jest
 - [x] RaspberryPi 4
 - [x] Ansible
 - [x] nginx
-- [x] Etc...
-    - Brightness on Node.js
-    - Loudness on Node.js
