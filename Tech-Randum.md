@@ -9,6 +9,8 @@
 - [ ] ngrok
     - https://qiita.com/Nexryai/items/0efd1c6491c64f6cf202
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
+- [ ] Next.js
+- [ ] Nuxt.js
 - [ ] Svelte / Sapper
     - https://note.com/kawa1228/n/n3a45fab21f99
 - [ ] Zeit Now → Vercel
