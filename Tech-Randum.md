@@ -2,10 +2,6 @@
 - [ ] Self Hosted VSCode (Online)
     - https://qiita.com/naitwo2/items/d12c218b02a50ae89eda
     - https://qiita.com/_syado_/items/34f8bf951b39b032dc87
-- [ ] Wake On LAN WAN
-    - https://qwerty.work/blog/2008/12/wolwake-on-lanmagic-packet.php
-    - https://code-life.hatenablog.com/entry/Wol-Wake-on-Lan-Wan
-    - http://h-monkey.hatenablog.com/entry/2015/02/07/143939
 - [ ] Commit from GitHub Pages (Browser) to GitHub : JS Git Client?
     - Netfliy Functions?
     - simple-git
@@ -19,6 +15,7 @@
 - [ ] esbuild
 - [ ] Brightness on Node.js
 - [ ] Loudness on Node.js
+- [x] Wake On LAN WAN
 - [x] GitHub npm Package Registry
 - [x] GitHub Actions Manually npm publish : Or Close Issue, PR. Don't use push trigger.
 - [x] Terser
