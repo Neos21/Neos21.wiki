@@ -11,12 +11,12 @@
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
 - [ ] Next.js
 - [ ] Nuxt.js
-- [ ] Svelte / Sapper
-    - https://note.com/kawa1228/n/n3a45fab21f99
-- [ ] Zeit Now → Vercel
+- [ ] Vercel
 - [ ] esbuild
 - [ ] Brightness on Node.js
 - [ ] Loudness on Node.js
+- [x] Sapper
+- [x] Svelte
 - [x] Wake On LAN WAN
 - [x] GitHub npm Package Registry
 - [x] GitHub Actions Manually npm publish : Or Close Issue, PR. Don't use push trigger.
