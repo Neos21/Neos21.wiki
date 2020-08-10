@@ -1,3 +1,9 @@
+# Cheats
+
+- [ぷれでたの日記 - グランツーリスモ3 A-Spec](https://blog.goo.ne.jp/predater/e/87e871061ba7ae6e12881530ba025c3d)
+- [グランツーリスモ4の改造コードを集めよう! No.9](http://game10.5ch.net/test/read.cgi/gameover/1123652918/)
+
+
 # Misc
 
 - [とんこつのブロマガ - 【詳細版】スーパードンキーコング RTA 視聴者向け基礎知識](https://ch.nicovideo.jp/tonkotsu/blomaga/ar1777420)
