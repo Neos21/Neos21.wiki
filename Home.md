@@ -1,3 +1,5 @@
 - [Repositories](https://github.com/Neos21?tab=repositories)
     - [dotfiles](https://github.com/Neos21/dotfiles)
     - [list-repos](https://github.com/Neos21/list-repos) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21)
+    - [hatena-blogs](https://github.com/Neos21/hatena-blogs)
+    - [neos-hatebu](https://github.com/Neos21/neos-hatebu)
