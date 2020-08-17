@@ -5,6 +5,7 @@
 - [Enty](https://enty.jp/Neos21)
 - [Facebook](https://www.facebook.com/Neos21)
 - [Fantia](https://fantia.jp/Neos21)
+- [GitLab](https://gitlab.com/Neos21)
 - [GitHub](https://github.com/Neos21)
 - [Instagram](https://www.instagram.com/Neos21/)
 - [LinkedIn](https://www.linkedin.com/in/Neos21/)
