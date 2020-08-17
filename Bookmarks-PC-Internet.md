@@ -18,6 +18,11 @@
 - [Linux と過ごす](https://linux.just4fun.biz/?FrontPage)
 
 
+# Dev Tools
+
+- [JSONPlaceholder](https://jsonplaceholder.typicode.com/)
+
+
 # Scraping
 
 - [スクレイピングにおいて IP の Ban を防ぐ方法](https://datanerd.hateblo.jp/entry/2019/11/25/121303)
