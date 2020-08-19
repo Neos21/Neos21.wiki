@@ -44,6 +44,10 @@
 - [Dark Ages of the Web](https://pavellaptev.github.io/web-dark-ages/)
     - [GIGAZINE - 25年前は当たり前だったがほぼ絶滅した「ウェブサイトあるある」をまとめた「Dark Ages of the Web」](https://gigazine.net/news/20200706-dark-ages-of-the-web/)
 
+### Internet Archives
+
+- [Guide to New URLs](http://quattro.phys.sci.kobe-u.ac.jp/)
+
 
 # Interesting
 
