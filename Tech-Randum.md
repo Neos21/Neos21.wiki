@@ -1,11 +1,9 @@
+- [ ] DeepFace
+    - https://github.com/iperov/DeepFaceLab
 - [ ] MongoDB
-- [ ] Self Hosted VSCode (Online)
-    - https://qiita.com/naitwo2/items/d12c218b02a50ae89eda
-    - https://qiita.com/_syado_/items/34f8bf951b39b032dc87
 - [ ] Commit from GitHub Pages (Browser) to GitHub : JS Git Client?
     - Netfliy Functions?
     - simple-git
-- [ ] FaaS Speed Tests
 - [ ] ngrok
     - https://qiita.com/Nexryai/items/0efd1c6491c64f6cf202
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
@@ -15,6 +13,8 @@
 - [ ] esbuild
 - [ ] Brightness on Node.js
 - [ ] Loudness on Node.js
+- [ ] FaaS Speed Tests
+- [x] Self Hosted VSCode (Online) → code-server
 - [x] Sapper
 - [x] Svelte
 - [x] Wake On LAN WAN
