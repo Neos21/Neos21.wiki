@@ -76,6 +76,7 @@
 - [Welcome to 自宅](https://jitaku.work/)
 - [ProgSoft.net](https://progsoft.net/ja)
     - 類似ソフト集
+- [Simple English Wikipedia](https://simple.wikipedia.org/wiki/Main_Page)
 
 
 # MacOS on Windows
