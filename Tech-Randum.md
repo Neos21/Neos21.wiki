@@ -6,6 +6,7 @@
     - simple-git
 - [ ] ngrok
     - https://qiita.com/Nexryai/items/0efd1c6491c64f6cf202
+    - https://qiita.com/chocomintkusoyaro/items/170a967381152b48fe6b
 - [ ] servero
     - https://qiita.com/kaba/items/53b297e2bfb5b4f20a48
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
