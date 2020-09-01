@@ -2,6 +2,7 @@
 
 - [ぷれでたの日記 - グランツーリスモ3 A-Spec](https://blog.goo.ne.jp/predater/e/87e871061ba7ae6e12881530ba025c3d)
 - [グランツーリスモ4の改造コードを集めよう! No.9](http://game10.5ch.net/test/read.cgi/gameover/1123652918/)
+- [PS2PAR コード → pnach 用コード変換スクリプト](https://ps2par-pnach.blogspot.com/
 
 
 # Misc
