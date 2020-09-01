@@ -10,6 +10,8 @@
 - [ ] servero
     - https://qiita.com/kaba/items/53b297e2bfb5b4f20a48
 - [ ] Weather API : https://qiita.com/nownabe/items/aeac1ce0977be963a740
+- [ ] Alwaysdata : https://www.alwaysdata.com/
+- [ ] Parsec : https://parsecgaming.com/
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
 - [ ] Next.js
 - [ ] Nuxt.js
