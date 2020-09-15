@@ -10,6 +10,7 @@
 
 - [とんこつのブロマガ - 【詳細版】スーパードンキーコング RTA 視聴者向け基礎知識](https://ch.nicovideo.jp/tonkotsu/blomaga/ar1777420)
 - [Cutting Room Floor - スーパーマリオ64 (Nintendo 64)](https://tcrf.net/Super_Mario_64_(Nintendo_64)/ja)
+- [MIPS Hole Wiki](https://sm64-conspiracies.fandom.com/wiki/MIPS_Hole_Wiki)
 
 
 # MixWaver History
