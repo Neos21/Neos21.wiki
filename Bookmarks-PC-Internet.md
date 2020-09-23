@@ -53,6 +53,7 @@
 - [Unofficial Apple Archive](https://www.applearchive.org/)
 - [Dark Ages of the Web](https://pavellaptev.github.io/web-dark-ages/)
     - [GIGAZINE - 25年前は当たり前だったがほぼ絶滅した「ウェブサイトあるある」をまとめた「Dark Ages of the Web」](https://gigazine.net/news/20200706-dark-ages-of-the-web/)
+- [T.Takai Semi. Communication and Link](https://www.komazawa-u.ac.jp/~takai/ComLink.htm)
 
 ### Internet Archives
 
