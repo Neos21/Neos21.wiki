@@ -30,6 +30,7 @@
 - [JFK](http://www.maedafamily.com/index2.htm)
 - [ケツピンボイス](https://kina-ko.appspot.com/toy/ktpnvoice/)
 - [幸福洗脳 電柱結界計画](https://www.happybrainwash.com/game)
+- [東外大言語モジュール](http://www.coelang.tufs.ac.jp//mt/)
 
 
 # Misc
