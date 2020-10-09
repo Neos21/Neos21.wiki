@@ -78,6 +78,7 @@
 - [ProgSoft.net](https://progsoft.net/ja)
     - 類似ソフト集
 - [Simple English Wikipedia](https://simple.wikipedia.org/wiki/Main_Page)
+- [ねこいりねこ](https://catincat.jp/index.html)
 
 
 # MacOS on Windows
