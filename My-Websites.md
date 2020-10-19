@@ -6,9 +6,10 @@
 
 ---
 
+- [Unfinished Sympathy](http://our-room.s41.xrea.com/)
 - [Neo's Archives](http://neo.s58.xrea.com/)
+- [Alumni Association](http://alumni.g3.xrea.com/)
 - [Neo's Dream](https://neos21dream.tumblr.com/)
-- [Neo's Hatebu](https://neos-hatebu.herokuapp.com/)
 
 ---
 
