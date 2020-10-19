@@ -17,11 +17,11 @@
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
 - [ ] Next.js
 - [ ] Nuxt.js
-- [ ] Vercel
 - [ ] esbuild
 - [ ] Brightness on Node.js
 - [ ] Loudness on Node.js
 - [ ] FaaS Speed Tests
+- [x] Vercel
 - [x] Self Hosted VSCode (Online) → code-server
 - [x] Sapper
 - [x] Svelte
