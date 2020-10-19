@@ -95,7 +95,11 @@ neos-world/admin/example.cgi
 
 # 他環境
 
-- 現状
+- XREA
+    - s41 : None
+    - s58 : Archives
+    - g3 : MeCab CGI
+- IaaS
     - GCE (30GB) : Micro Blog・(個人 : Bookmarks・Note)
     - OCI 1 (50GB) : Fonts
     - OCI 2 (50GB) : HPB
