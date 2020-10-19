@@ -91,3 +91,12 @@ neos-world/admin/example.cgi
 - Amazon・楽天アフィリエイト広告
     - API を利用して、広告 HTML 生成ウェブアプリを作る
     - HTML コードになったモノを貼り付けて記事を作ることにする
+
+
+# 他環境
+
+- 現状
+    - GCE (30GB) : Micro Blog・(個人 : Bookmarks・Note)
+    - OCI 1 (50GB) : Fonts
+    - OCI 2 (50GB) : HPB
+- メインに置けないモノを置く場所としてはアリ・使い分けが悩ましい
