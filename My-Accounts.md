@@ -25,6 +25,6 @@
 - Tumblr
   - [Reblog Texts](https://mg360s.tumblr.com/)
   - [Reblog Images](https://mg380s.tumblr.com/)
+- [Vercel](https://vercel.com/neos21) ([Zeit](https://zeit.co/neos21)
 - [Vimeo](https://vimeo.com/neos21)
 - [VisualStudio.com](https://neos21.visualstudio.com/)
-- [Zeit](https://zeit.co/neos21)
