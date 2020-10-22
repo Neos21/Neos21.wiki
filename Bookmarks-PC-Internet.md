@@ -72,6 +72,12 @@
     - [PageView](https://i-m-a-g-e.club/pageview/)
 
 
+# Design Reference
+
+- [Brian Tracy](https://briantracy.xyz/)
+    - Simple 1 Column
+
+
 # Misc
 
 - [Welcome to 自宅](https://jitaku.work/)
