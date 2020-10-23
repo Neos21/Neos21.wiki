@@ -4,7 +4,7 @@
     - [bookmarklets](https://github.com/Neos21/bookmarklets) : __[Bookmarklets](https://neos21.github.io/bookmarklets/)__
     - [hatena-blogs](https://github.com/Neos21/hatena-blogs)
     - [neos-hatebu](https://github.com/Neos21/neos-hatebu) : [Neo's Hatebu](https://neos-hatebu.herokuapp.com/)
-    - [neos21.github.io](https://github.com/Neos21/neos21.github.io) : [Neo's GitHub Pages](https://neos21.github.io/)
+    - [neos21.github.io](https://github.com/Neos21/neos21.github.io) : __[Neo's GitHub Pages](https://neos21.github.io/)__
 
 ## npm (`NODE_AUTH_TOKEN` Secret)
 
