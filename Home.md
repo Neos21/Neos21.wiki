@@ -79,3 +79,8 @@
 |----------------------------------------------------------------|----------------------|-------------------------------|
 | [neo.s21.xrea.com](https://github.com/Neos21/neo.s21.xrea.com) | Workflows : gh-pages | FTP Upload の Workflow を用意 |
 | [neo.s58.xrea.com](https://github.com/Neos21/neo.s58.xrea.com) | master docs/         | FTP Upload の Workflow を用意 |
+
+## Neo's Normalize
+
+- https://github.com/search?q=neos-normalize+user%3ANeos21&type=Code
+- https://github.com/search?&q=Yu+Gothic+user%3ANeos21&type=Code
