@@ -40,38 +40,38 @@
 
 ## GitHub Pages
 
-| Repo                                                                                       | Branch               | Use GH Style | Use NN | Note       |
-|--------------------------------------------------------------------------------------------|----------------------|--------------|--------|------------|
-| [site-status](https://github.com/Neos21/site-status)                                       | master               | -            | -      | README.md  |
-| [practice-svelte](https://github.com/Neos21/practice-svelte)                               | Workflows : gh-pages | -            | -      | Svelte     |
-| [list-repos](https://github.com/Neos21/list-repos)                                         | Workflows : gh-pages | -            | -      | Vue        |
-| [practice-opencvjs](https://github.com/Neos21/practice-opencvjs)                           | master               | -            | -      | Vanilla    |
-| [birthdates](https://github.com/Neos21/birthdates)                                         | master               | -            | -      | Vanilla    |
-| [nemui-gacha-js](https://github.com/Neos21/nemui-gacha-js)                                 | Workflows : gh-pages | -            | 1.0.15 | Vue        |
-| [async-javascript-cheatsheet](https://github.com/Neos21/async-javascript-cheatsheet)       | master               | -            | -      | Forked     |
-| [web-camera-light-sensor](https://github.com/Neos21/web-camera-light-sensor)               | master               | -            | -      | Vanilla    |
-| [ios-memo-icon-generator](https://github.com/Neos21/ios-memo-icon-generator)               | master               | -            | -      | Vanilla    |
-| [perfect-yu-gothic](https://github.com/Neos21/perfect-yu-gothic)                           | master               | -            | -      | Vanilla    |
-| [legacy-of-html](https://github.com/Neos21/legacy-of-html)                                 | master               | -            | -      | Vanilla    |
-| [compare-colour-contrast-ratio](https://github.com/Neos21/compare-colour-contrast-ratio)   | master               | ○           | ○     | -          |
-| [garbler](https://github.com/Neos21/garbler)                                               | Workflows : gh-pages | -            | 1.0.15 | Angular    |
-| [Neos21](https://github.com/Neos21/Neos21)                                                 | master               | -            | -      | Vanilla    |
-| [bookmarklets](https://github.com/Neos21/bookmarklets)                                     | Workflows : gh-pages | ○           | ○     | -          |
-| [unix-like-commands-for-windows](https://github.com/Neos21/unix-like-commands-for-windows) | master docs/         | ○           | ○     | -          |
-| [wiki](https://github.com/Neos21/wiki)                                                     | Workflows : gh-pages | -            | 1.0.15 | Angular    |
-| [ngx-markdown-wiki](https://github.com/Neos21/ngx-markdown-wiki)                           | Workflows : gh-pages | -            | 1.0.15 | Angular    |
-| [bootstrap3-glyphicons](https://github.com/Neos21/bootstrap3-glyphicons)                   | master               | -            | GH     | Forked     |
-| [neos-normalize](https://github.com/Neos21/neos-normalize)                                 | master               | -            | **◎** | -          |
-| [ccc](https://github.com/Neos21/ccc)                                                       | master               | ○           | ○     | -          |
-| [in-browser-sass](https://github.com/Neos21/in-browser-sass)                               | Workflows : gh-pages | -            | -      | -          |
-| [Deprecated] [about](https://github.com/Neos21/about)                                      | master               | -            | -      | Deprecated |
-| [angular-utilities](https://github.com/Neos21/angular-utilities)                           | Workflows : gh-pages | -            | -      | Angular    |
-| [ios-safari-web-test](https://github.com/Neos21/ios-safari-web-test)                       | master               | ○           | ○     | -          |
-| [hatena-blogs](https://github.com/Neos21/hatena-blogs)                                     | Workflows : gh-pages | ○           | ○     | -          |
-| [windows-batch-scripts](https://github.com/Neos21/windows-batch-scripts)                   | master docs/         | ○           | ○     | -          |
-| [practice-bootstrap3](https://github.com/Neos21/practice-bootstrap3)                       | master               | -            | -      | -          |
-| [neos21.github.io](https://github.com/Neos21/neos21.github.io)                             | master               | **◎**       | 2.0.0  | -          |
-| [dot-install-ruby](https://github.com/Neos21/dot-install-ruby)                             | master docs/         | ○           | ○     | -          |
+| Repo                                                                                       | Branch               | Use GH Style | Use NN     | Note       |
+|--------------------------------------------------------------------------------------------|----------------------|--------------|------------|------------|
+| [site-status](https://github.com/Neos21/site-status)                                       | master               | -            | -          | README.md  |
+| [practice-svelte](https://github.com/Neos21/practice-svelte)                               | Workflows : gh-pages | -            | -          | Svelte     |
+| [list-repos](https://github.com/Neos21/list-repos)                                         | Workflows : gh-pages | -            | -          | Vue        |
+| [practice-opencvjs](https://github.com/Neos21/practice-opencvjs)                           | master               | -            | -          | Vanilla    |
+| [birthdates](https://github.com/Neos21/birthdates)                                         | master               | -            | -          | Vanilla    |
+| [nemui-gacha-js](https://github.com/Neos21/nemui-gacha-js)                                 | Workflows : gh-pages | -            | 1.0.15 npm | Vue        |
+| [async-javascript-cheatsheet](https://github.com/Neos21/async-javascript-cheatsheet)       | master               | -            | -          | Forked     |
+| [web-camera-light-sensor](https://github.com/Neos21/web-camera-light-sensor)               | master               | -            | -          | Vanilla    |
+| [ios-memo-icon-generator](https://github.com/Neos21/ios-memo-icon-generator)               | master               | -            | -          | Vanilla    |
+| [perfect-yu-gothic](https://github.com/Neos21/perfect-yu-gothic)                           | master               | -            | -          | Vanilla    |
+| [legacy-of-html](https://github.com/Neos21/legacy-of-html)                                 | master               | -            | -          | Vanilla    |
+| [compare-colour-contrast-ratio](https://github.com/Neos21/compare-colour-contrast-ratio)   | master               | ○           | ○         | -          |
+| [garbler](https://github.com/Neos21/garbler)                                               | Workflows : gh-pages | -            | 1.0.15 npm | Angular    |
+| [Neos21](https://github.com/Neos21/Neos21)                                                 | master               | -            | 2.0.0 CDN  | Vanilla    |
+| [bookmarklets](https://github.com/Neos21/bookmarklets)                                     | Workflows : gh-pages | ○           | ○         | -          |
+| [unix-like-commands-for-windows](https://github.com/Neos21/unix-like-commands-for-windows) | master docs/         | ○           | ○         | -          |
+| [wiki](https://github.com/Neos21/wiki)                                                     | Workflows : gh-pages | -            | 1.0.15 npm | Angular    |
+| [ngx-markdown-wiki](https://github.com/Neos21/ngx-markdown-wiki)                           | Workflows : gh-pages | -            | 1.0.15 npm | Angular    |
+| [bootstrap3-glyphicons](https://github.com/Neos21/bootstrap3-glyphicons)                   | master               | -            | GH Latest  | Forked     |
+| [neos-normalize](https://github.com/Neos21/neos-normalize)                                 | master               | -            | **◎**     | -          |
+| [ccc](https://github.com/Neos21/ccc)                                                       | master               | ○           | ○         | -          |
+| [in-browser-sass](https://github.com/Neos21/in-browser-sass)                               | Workflows : gh-pages | -            | -          | -          |
+| [Deprecated] [about](https://github.com/Neos21/about)                                      | master               | -            | -          | Deprecated |
+| [angular-utilities](https://github.com/Neos21/angular-utilities)                           | Workflows : gh-pages | -            | -          | Angular    |
+| [ios-safari-web-test](https://github.com/Neos21/ios-safari-web-test)                       | master               | ○           | ○         | -          |
+| [hatena-blogs](https://github.com/Neos21/hatena-blogs)                                     | Workflows : gh-pages | ○           | ○         | -          |
+| [windows-batch-scripts](https://github.com/Neos21/windows-batch-scripts)                   | master docs/         | ○           | ○         | -          |
+| [practice-bootstrap3](https://github.com/Neos21/practice-bootstrap3)                       | master               | -            | -          | -          |
+| [neos21.github.io](https://github.com/Neos21/neos21.github.io)                             | master               | **◎**       | 2.0.0 CDN  | -          |
+| [dot-install-ruby](https://github.com/Neos21/dot-install-ruby)                             | master docs/         | ○           | ○         | -          |
 
 ## Mirror Site (Deprecated In Future)
 
