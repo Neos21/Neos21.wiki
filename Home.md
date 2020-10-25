@@ -67,7 +67,7 @@
 | [Deprecated] [about](https://github.com/Neos21/about)                                      | master               | -            | -          | Deprecated |
 | [angular-utilities](https://github.com/Neos21/angular-utilities)                           | Workflows : gh-pages | -            | -          | Angular    |
 | [ios-safari-web-test](https://github.com/Neos21/ios-safari-web-test)                       | master               | ○           | ○         | -          |
-| [hatena-blogs](https://github.com/Neos21/hatena-blogs)                                     | Workflows : gh-pages | ○           | ○         | -          |
+| [hatena-blogs](https://github.com/Neos21/hatena-blogs)                                     | Workflows : gh-pages | ○           | ○         | v2.0.0     |
 | [windows-batch-scripts](https://github.com/Neos21/windows-batch-scripts)                   | master docs/         | ○           | ○         | -          |
 | [practice-bootstrap3](https://github.com/Neos21/practice-bootstrap3)                       | master               | -            | -          | -          |
 | [neos21.github.io](https://github.com/Neos21/neos21.github.io)                             | master               | **◎**       | 2.0.0 CDN  | -          |
