@@ -3,6 +3,7 @@
     - [list-repos](https://github.com/Neos21/list-repos) : __[List Repos](https://neos21.github.io/list-repos/?user=Neos21)__
     - [bookmarklets](https://github.com/Neos21/bookmarklets) : __[Bookmarklets](https://neos21.github.io/bookmarklets/)__
     - [hatena-blogs](https://github.com/Neos21/hatena-blogs)
+    - [neos-normalize](https://github.com/Neos21/neos-normalize)
     - [neos-hatebu](https://github.com/Neos21/neos-hatebu) : [Neo's Hatebu](https://neos-hatebu.herokuapp.com/)
     - [neos21.github.io](https://github.com/Neos21/neos21.github.io) : __[Neo's GitHub Pages](https://neos21.github.io/)__
 
