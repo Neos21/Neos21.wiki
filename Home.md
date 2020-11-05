@@ -1,12 +1,13 @@
-- [Repositories](https://github.com/Neos21?tab=repositories)
-    - [dotfiles](https://github.com/Neos21/dotfiles)
-    - [list-repos](https://github.com/Neos21/list-repos) : __[List Repos](https://neos21.github.io/list-repos/?user=Neos21)__
-    - [site-status](https://github.com/Neos21/site-status) : __[Site Status](https://neos21.github.io/site-status/)__
-    - [bookmarklets](https://github.com/Neos21/bookmarklets) : __[Bookmarklets](https://neos21.github.io/bookmarklets/)__
-    - [hatena-blogs](https://github.com/Neos21/hatena-blogs)
-    - [neos-normalize](https://github.com/Neos21/neos-normalize)
-    - [neos-hatebu](https://github.com/Neos21/neos-hatebu) : [Neo's Hatebu](https://neos-hatebu.herokuapp.com/)
-    - [neos21.github.io](https://github.com/Neos21/neos21.github.io) : __[Neo's GitHub Pages](https://neos21.github.io/)__
+# [Repositories](https://github.com/Neos21?tab=repositories) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21)
+
+- [dotfiles](https://github.com/Neos21/dotfiles)
+- [site-status](https://github.com/Neos21/site-status) : __[Site Status](https://neos21.github.io/site-status/)__
+- [bookmarklets](https://github.com/Neos21/bookmarklets) : __[Bookmarklets](https://neos21.github.io/bookmarklets/)__
+- [hatena-blogs](https://github.com/Neos21/hatena-blogs)
+- [neos-normalize](https://github.com/Neos21/neos-normalize)
+- [neos-hatebu](https://github.com/Neos21/neos-hatebu) : [Neo's Hatebu](https://neos-hatebu.herokuapp.com/)
+- [neos21.github.io](https://github.com/Neos21/neos21.github.io) : __[Neo's GitHub Pages](https://neos21.github.io/)__
+
 
 ## npm (`NODE_AUTH_TOKEN` Secret)
 
@@ -31,6 +32,7 @@
 | [template-html](https://github.com/Neos21/template-html)                                 | ○     |
 | [gulp-template-html](https://github.com/Neos21/gulp-template-html)                       | ○     |
 
+
 ## Hosting
 
 | Repo                                                                 | Service | Use NN | Note                                                             |
@@ -39,6 +41,7 @@
 | [webrtc-video-chat](https://github.com/Neos21/webrtc-video-chat)     | Glitch  | -      | Glitch への連携 Workflow を用意                                  |
 | [neos-hatebu](https://github.com/Neos21/neos-hatebu)                 | Heroku  | -      | Angular・Heroku 側で連携してあるので GitHub への Push のみで良い |
 | [practice-vue](https://github.com/Neos21/practice-vue)               | Vercel  | -      | Vue・Vercel 側で連携してあるので GitHub への Push のみで良い     |
+
 
 ## GitHub Pages
 
@@ -75,12 +78,6 @@
 | [neos21.github.io](https://github.com/Neos21/neos21.github.io)                             | master               | **◎**       | 2.0.0 CDN  | -          |
 | [dot-install-ruby](https://github.com/Neos21/dot-install-ruby)                             | master docs/         | ○           | ○         | -          |
 
-## Mirror Site (Deprecated In Future)
-
-| Repo                                                           | Branch               | Note                          |
-|----------------------------------------------------------------|----------------------|-------------------------------|
-| [neo.s21.xrea.com](https://github.com/Neos21/neo.s21.xrea.com) | Workflows : gh-pages | FTP Upload の Workflow を用意 |
-| [neo.s58.xrea.com](https://github.com/Neos21/neo.s58.xrea.com) | master docs/         | FTP Upload の Workflow を用意 |
 
 ## Neo's Normalize
 
