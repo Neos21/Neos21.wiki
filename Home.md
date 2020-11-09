@@ -3,10 +3,12 @@
 - [dotfiles](https://github.com/Neos21/dotfiles)
 - [site-status](https://github.com/Neos21/site-status) : __[Site Status](https://neos21.github.io/site-status/)__
 - [bookmarklets](https://github.com/Neos21/bookmarklets) : __[Bookmarklets](https://neos21.github.io/bookmarklets/)__
-- [hatena-blogs](https://github.com/Neos21/hatena-blogs)
+- [hatena-blogs](https://github.com/Neos21/hatena-blogs) : __[Hatena Blogs](https://neos21.github.io/hatena-blogs/)__
 - [neos-normalize](https://github.com/Neos21/neos-normalize)
 - [neos-hatebu](https://github.com/Neos21/neos-hatebu) : [Neo's Hatebu](https://neos-hatebu.herokuapp.com/)
 - [neos21.github.io](https://github.com/Neos21/neos21.github.io) : __[Neo's GitHub Pages](https://neos21.github.io/)__
+
+## Neo's World : [Project](https://github.com/Neos21/Neos21/projects/2)・[Repo](https://github.com/Neos21/neo.s21.xrea.com)・[Actions](https://github.com/Neos21/neo.s21.xrea.com/actions)
 
 
 ## npm (`NODE_AUTH_TOKEN` Secret)
