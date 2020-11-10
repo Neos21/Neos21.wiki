@@ -40,8 +40,9 @@
 
 | Repo                                                                 | Service | Use NN | Note                                                             |
 |----------------------------------------------------------------------|---------|--------|------------------------------------------------------------------|
+| [remark-editor](https://github.com/Neos21/remark-editor)             | Verce l | -      | Vanilla・Vercel 側で連携してあるので GitHub への Push のみで良い |
 | [affi-code-generator](https://github.com/Neos21/affi-code-generator) | Vercel  | -      | React・Vercel 側で連携してあるので GitHub への Push のみで良い   |
-| [webrtc-video-chat](https://github.com/Neos21/webrtc-video-chat)     | Glitch  | -      | Glitch への連携 Workflow を用意                                  |
+| [webrtc-video-chat](https://github.com/Neos21/webrtc-video-chat)     | Glitch  | -      | Glitch への連携 Workflows を用意してある                         |
 | [neos-hatebu](https://github.com/Neos21/neos-hatebu)                 | Heroku  | -      | Angular・Heroku 側で連携してあるので GitHub への Push のみで良い |
 | [practice-vue](https://github.com/Neos21/practice-vue)               | Vercel  | -      | Vue・Vercel 側で連携してあるので GitHub への Push のみで良い     |
 
