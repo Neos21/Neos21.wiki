@@ -9,7 +9,7 @@
 - [neos21.github.io](https://github.com/Neos21/neos21.github.io) : __[Neo's GitHub Pages](https://neos21.github.io/)__
 
 
-## Neo's World : [Project](https://github.com/Neos21/Neos21/projects/2)・[Repo](https://github.com/Neos21/neo.s21.xrea.com)・[Actions](https://github.com/Neos21/neo.s21.xrea.com/actions)
+## Neo's World : [Project](https://github.com/Neos21/Neos21/projects/2)・[Repo](https://github.com/Neos21/neos21.net)・[Actions](https://github.com/Neos21/neos21.net/actions)
 
 
 ## npm (`NODE_AUTH_TOKEN` Secret)
