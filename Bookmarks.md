@@ -11,16 +11,17 @@
 - [Index of /fusion/T-Square](http://www.bossies.org/fusion/T-Square/)
 
 
-## Fitness
-
-- [YouTubeで500万再生された腹筋を割るトレーニングを1ヶ月続けてみた結果がヤバい](https://foobit.jp/abs-training)
-- [コアをしっかり！ 簡単にできる筋肉強化トレーニング6](https://www.mylohas.net/2019/07/194852sp_muscle_pushup.html)
-
-
 ## Interesting
 
-- [JFK](http://www.maedafamily.com/index2.htm)
 - [ケツピンボイス](https://kina-ko.appspot.com/toy/ktpnvoice/)
+
+
+---
+
+
+## History
+
+- [JFK](http://www.maedafamily.com/index2.htm)
 
 
 ## Cheats
