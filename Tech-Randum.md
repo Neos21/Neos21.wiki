@@ -6,9 +6,6 @@
 - [ ] MongoDB
 - [ ] Task Scheduler After Wake Up From Sleep
     - https://efcl.info/2010/0504/res1674/
-- [ ] Commit From GitHub Pages (Browser) To GitHub : JS Git Client?
-    - Netfliy Functions?
-    - simple-git
 - [ ] ngrok
     - https://qiita.com/Nexryai/items/0efd1c6491c64f6cf202
     - https://qiita.com/chocomintkusoyaro/items/170a967381152b48fe6b
