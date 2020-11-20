@@ -7,6 +7,8 @@
 
 ---
 
+- [ ] wslpath
+     - https://takuya-1st.hatenablog.jp/entry/2020/10/29/202715
 - [ ] Reading Spend Time
 - [ ] GPT2
     - https://note.com/npaka/n/n50cec2c7150e
