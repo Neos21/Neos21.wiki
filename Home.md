@@ -27,8 +27,6 @@
 - [ ] Weather API
     - https://qiita.com/nownabe/items/aeac1ce0977be963a740
     - https://blog.pixela.co.jp/2017/11/30/%E7%84%A1%E6%96%99%E5%95%86%E7%94%A8%E5%8F%AF%E8%83%BD%E3%81%AA%E5%A4%A9%E6%B0%97%E4%BA%88%E5%A0%B1api%E3%81%AE%E6%AF%94%E8%BC%83/
-- [ ] HSL
-    - https://www.peko-step.com/tool/hslrgb.html
 - [ ] Alwaysdata : https://www.alwaysdata.com/
 - [ ] Parsec : https://parsecgaming.com/
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
