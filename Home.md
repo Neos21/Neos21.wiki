@@ -6,9 +6,6 @@
 
 ---
 
-- [ ] wslpath
-     - https://takuya-1st.hatenablog.jp/entry/2020/10/29/202715
-- [ ] Reading Spend Time
 - [ ] GPT2
     - https://note.com/npaka/n/n50cec2c7150e
 - [ ] Julius : 音声認識
@@ -22,8 +19,6 @@
 - [ ] Alwaysdata : https://www.alwaysdata.com/
 - [ ] Parsec : https://parsecgaming.com/
 - [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
-- [ ] Next.js
-- [ ] Nuxt.js
 - [ ] esbuild
 - [ ] Brightness on Node.js
 - [ ] Loudness on Node.js
