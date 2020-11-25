@@ -8,8 +8,6 @@
 
 - [ ] GPT2
     - https://note.com/npaka/n/n50cec2c7150e
-- [ ] Julius : 音声認識
-    - USB マイク : MM-MCU02BK
 - [ ] Open JTalk : 合成音声
 - [ ] DeepFace
     - https://github.com/iperov/DeepFaceLab
