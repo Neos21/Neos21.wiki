@@ -6,17 +6,9 @@
 
 ---
 
-- [ ] GPT2
-    - https://note.com/npaka/n/n50cec2c7150e
-- [ ] Open JTalk : 合成音声
-- [ ] DeepFace
-    - https://github.com/iperov/DeepFaceLab
 - [ ] MongoDB
-- [ ] Task Scheduler After Wake Up From Sleep
-    - https://efcl.info/2010/0504/res1674/
 - [ ] Alwaysdata : https://www.alwaysdata.com/
 - [ ] Parsec : https://parsecgaming.com/
-- [ ] Electron : Task Tray In Windows, Menu Bar Icon In MacOS? Desktop Widget
 - [ ] esbuild
 - [ ] Brightness on Node.js
 - [ ] Loudness on Node.js
