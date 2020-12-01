@@ -6,10 +6,5 @@
 
 ---
 
-- [ ] MongoDB
 - [ ] Alwaysdata : https://www.alwaysdata.com/
 - [ ] Parsec : https://parsecgaming.com/
-- [ ] esbuild
-- [ ] Brightness on Node.js
-- [ ] Loudness on Node.js
-- [ ] FaaS Speed Tests
