@@ -12,6 +12,7 @@
 - [neos21.net](https://neos21.net/) : [neos21.tk](https://neos21.tk/) : [neo.s21.xrea.com](http://neo.s21.xrea.com/)
 - [our-room.s41.xrea.com](http://our-room.s41.xrea.com/)
 - [neo.s58.xrea.com](http://neo.s58.xrea.com/)
+- [alumni.g3.xrea.com](http://alumni.g3.xrea.com/)
 - [neos21-gce.ga](https://neos21-gce.ga/) : [35.197.103.64](http://35.197.103.64/)
 - [neos21-oci.cf](https://neos21-oci.cf/) : [140.238.56.203](http://140.238.56.203/)
 - [neos21-oci.ml](https://neos21-oci.ml/) : [158.101.130.242](http://158.101.130.242/)
