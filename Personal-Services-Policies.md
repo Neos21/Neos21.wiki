@@ -2,7 +2,7 @@
 
 - Neo's Hatebu
     - 現状 : Heroku・Heroku Postgres
-    - 検討 : NoSQL で良い。Deta.sh で足りそう。ただ、以降してまで Heroku の領域を空けたい理由もない
+    - 検討 : NoSQL で良い。Deta.sh で足りそう。ただ、移行してまで Heroku の領域を空けたい理由もない
 - Dreams
     - 現状 : Local・JSON DB Manager
     - 検討 : NoSQL で良い。Deta.sh で足りそう。未ログイン時に一部マスク処理したい
