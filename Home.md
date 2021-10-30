@@ -5,7 +5,6 @@
 - __[Neo's GitHub Pages](https://neos21.github.io/)__ : [Repo](https://github.com/Neos21/neos21.github.io)
 - [Site Status](https://neos21.github.io/site-status/)・[dotfiles](https://github.com/Neos21/dotfiles)・[.github](https://github.com/Neos21/.github)
 - [neos-normalize](https://github.com/Neos21/neos-normalize)・[neos-hatebu](https://github.com/Neos21/neos-hatebu)・[angular-utilities](https://github.com/Neos21/angular-utilities)
-- [TV Films (Vercel)](https://tv-films.vercel.app/) : [TV Films (Netlify)](https://tv-films.netlify.app/)
 
 
 # Sites
