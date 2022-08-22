@@ -4,7 +4,8 @@
 - [Craiyon, formerly DALL-E mini](https://www.craiyon.com/) … Playground アリ
 - [StableDiffusion](https://github.com/CompVis/stable-diffusion) … まもなくオープンソース公開予定
     - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
-    - [DreamStudio](https://beta.dreamstudio.ai/dream) … 無料版アリ
+- [DreamStudio](https://beta.dreamstudio.ai/dream) … 無料版アリ
+    - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
 - LatendDiffusion
     - [Latent Diffusion AIでテキストから画像を生成する - TeDokology](https://www.12-technology.com/2022/04/latent-diffusion-ai.html)
     - [LatentDiffusion_demo.ipynb - Colaboratory](https://colab.research.google.com/github/kaz12tech/ai_demos/blob/master/LatentDiffusion_demo.ipynb)
