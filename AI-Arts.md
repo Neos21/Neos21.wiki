@@ -5,6 +5,11 @@
 - [StableDiffusion](https://github.com/CompVis/stable-diffusion) … まもなくオープンソース公開予定
     - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
     - [DreamStudio](https://beta.dreamstudio.ai/dream) … 無料版アリ
+- LatendDiffusion
+    - [Latent Diffusion AIでテキストから画像を生成する - TeDokology](https://www.12-technology.com/2022/04/latent-diffusion-ai.html)
+    - [LatentDiffusion_demo.ipynb - Colaboratory](https://colab.research.google.com/github/kaz12tech/ai_demos/blob/master/LatentDiffusion_demo.ipynb)
+    - [ai_demos/LatentDiffusion_demo.ipynb at main · kaz12tech/ai_demos](https://github.com/kaz12tech/ai_demos/blob/main/LatentDiffusion_demo.ipynb)
+    - [styler00dollar/Colab-latent-diffusion: High-Resolution Image Synthesis with Latent Diffusion Models](https://github.com/styler00dollar/Colab-latent-diffusion)
 - DiscoDiffusion
     - [お絵描きAIのDiscoDiffusionをWindowsローカルPCで実行させてみる – soy-software](https://soysoftware.sakura.ne.jp/archives/3499)
 - [DALL·E 2](https://openai.com/dall-e-2/) … OpenAI が開発。招待制・有料
