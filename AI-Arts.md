@@ -2,11 +2,12 @@
 
 - [Midjourney](https://www.midjourney.com/home/) … 無料版アリ。Discord 上で生成する
 - [Craiyon, formerly DALL-E mini](https://www.craiyon.com/) … Playground アリ
-- [StableDiffusion](https://github.com/CompVis/stable-diffusion) … まもなくオープンソース公開予定
-    - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
-    - [やばすぎるAI画像生成サービス「Stable Diffusion」始まる。 【簡単解説 & 応用 & Prompt付生成事例集】｜やまかず｜note](https://note.com/yamkaz/n/n9fd522bb012e)
-- [DreamStudio](https://beta.dreamstudio.ai/dream) … 無料版アリ
-    - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
+- [Stability.Ai](https://stability.ai/)
+    - [StableDiffusion](https://github.com/CompVis/stable-diffusion) … まもなくオープンソース公開予定
+        - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
+        - [やばすぎるAI画像生成サービス「Stable Diffusion」始まる。 【簡単解説 & 応用 & Prompt付生成事例集】｜やまかず｜note](https://note.com/yamkaz/n/n9fd522bb012e)
+    - [DreamStudio](https://beta.dreamstudio.ai/dream) … 無料版アリ
+        - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
 - LatendDiffusion
     - [Latent Diffusion AIでテキストから画像を生成する - TeDokology](https://www.12-technology.com/2022/04/latent-diffusion-ai.html)
     - [LatentDiffusion_demo.ipynb - Colaboratory](https://colab.research.google.com/github/kaz12tech/ai_demos/blob/master/LatentDiffusion_demo.ipynb)
@@ -24,7 +25,6 @@
 - [AI Generated Art Prints – NightCafe Creator](https://nightcafe.studio/)
 - [starryai | AI Art Generator App | Create NFT Art in Minutes](https://www.starryai.com/)
 - [WOMBO Dream - AI Powered Artwork Tool](https://www.wombo.art/)
-- [Stability.Ai](https://stability.ai/)
 - [Imagen: Text-to-Image Diffusion Models](https://imagen.research.google/) … Google が開発。非公開
 
 
