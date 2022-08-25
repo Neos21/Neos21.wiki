@@ -68,6 +68,7 @@
     - DALL-E In Pytorch … Python 実装 アリ
         - [lucidrains/DALLE2-pytorch: Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network, in Pytorch](https://github.com/lucidrains/DALLE2-pytorch)
         - [DALL-E in Pytorch の使い方｜npaka｜note](https://note.com/npaka/n/n6ee9b102db4b)
+    - [文字列から画像を生成するAI「DALL・E 2」でイメージ通りの画像を生成するまで試行錯誤してみた記録 - GIGAZINE](https://gigazine.net/news/20220825-try-to-generate-image-by-dall-e/)
 - [Text To Image - AI Image Generator API | DeepAI](https://deepai.org/machine-learning-model/text2img) … API コールで実装可能
 - [VQGAN+CLIP.ipynb - Colaboratory](https://colab.research.google.com/drive/1lx9AGsrh7MlyJhK9UrNTK8pYpARnx457?usp=sharing) … Colab で実行可能
 - [Deep Dream Generator](https://deepdreamgenerator.com/)
