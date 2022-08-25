@@ -10,6 +10,7 @@
     - [やばすぎるAI画像生成サービス「Stable Diffusion」始まる。 【簡単解説 & 応用 & Prompt付生成事例集】｜やまかず｜note](https://note.com/yamkaz/n/n9fd522bb012e)
     - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
 - [DreamStudio](https://beta.dreamstudio.ai/dream) … ユーザ登録で無料版アリ
+    - [DreamStudio(stable diffusion)で遊んでみた：(Text To Image)｜KIYO｜note](https://note.com/kiyo_ai_note/n/n91092059aa95)
     - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
 
 ### Stable Diffusion 環境構築
@@ -18,6 +19,7 @@
     - [画像生成AI「Stable Diffusion」を低スペックPCでも無料かつ待ち時間なしで使う方法まとめ - GIGAZINE](https://gigazine.net/news/20220824-stable-diffusion-google-colaboratory/)
     - [画像生成AI「Stable Diffusion」をGoogle Colabで動かしたメモ - ただいま村](https://ima.hatenablog.jp/entry/2022/08/24/234500)
     - [Get Started With Stable Diffusion in Google Colab for AI Generated Art](https://bytexd.com/get-started-with-stable-diffusion-google-colab-for-ai-generated-art/)
+    - [Stable Diffusionのサンプルコード(text2img/img2img)をGoogle Colabで動かす方法](https://zenn.dev/karaage0703/articles/22ee47b71fab9c)
     - [Stable Diffusion AIでテキストから画像を生成する Python - TeDokology](https://www.12-technology.com/2022/08/stable-diffusion-aipython.html)
     - [Stable Diffusionによる画像生成をGoogle Colaboratoryで実行する - Qiita](https://qiita.com/masaka_programming/items/65e3e05e7d4ab38f8a64)
     - [Google Colab で はじめる Stable Diffusion v1.4｜npaka｜note](https://note.com/npaka/n/ndd549d2ce556)
@@ -26,10 +28,12 @@
     - [midjourneyより高性能だけど入口の敷居が高すぎるStable Diffusionについて、かわなえさんによる導入方法解説まとめ＋他の人の補足など - Togetter](https://togetter.com/li/1934571)
         - [かわなえ@イラストさんはTwitterを使っています: 「Stable Diffusionが一般公開されて自分のPCで動かせるようになったので、全く知識がないけど環境を構築してみました。ちょっと忘れないように簡単にまとめてみる。(1)」 / Twitter](https://twitter.com/kawai_nae/status/1561843126842851328)
     - [Stable Diffusionをローカルマシンで実行する(VSCodeとDevcontainerを使用)](https://zenn.dev/hayatok/articles/6141a9a46e4f48)
+    - [--K-DIFFUSION RETARD GUIDE (GUI)--](https://rentry.org/kretard)
     - [Step 1: Download the NEW 1.4 model from https://drive.yerf.org/wl/?id=EBfTrmcCCUAGaQBXVIj5lJmEhjo...](https://rentry.org/retardsguide)
 - Local : float16 Version
     - [basujindal/stable-diffusion](https://github.com/basujindal/stable-diffusion)
 - Local : M1 Mac
+    - [例のコードじゃMacbook(M1 pro) + stable diffusion の環境構築ができなかったので、修正点メモ](https://zenn.dev/hellohazime/articles/543fcaf862008b)
     - [stable diffusionをM1 Macで動かしてみる](https://zenn.dev/yuichkun/scraps/90f07177ced70f)
     - [M1 MacBook ProでStable Diffusionを動かすまでのメモ](https://zenn.dev/ktakayama/articles/6c627e0956f32c)
 
@@ -37,11 +41,14 @@
 
 - [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
 - [Stable Diffusion with 🧨 Diffusers](https://huggingface.co/blog/stable_diffusion)
+- [hacky stablediffusion code for generating videos](https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355) … 動画生成
 
 #### Unstable Diffusion
 
 - [HなStable Diffusion](https://anond.hatelabo.jp/20220823205005)
 - [AIにえっちな絵を描いて欲しい→謎のお兄さんの画像に差し替えられてしまう→Twitter民がソースを確認し解明 - Togetter](https://togetter.com/li/1935019)
+- [NSFWフィルターを回避して肌色成分多めの画像をStable Diffusionで作成するColab](https://zenn.dev/hellohazime/articles/8ae3e6ccd698d3)
+    - [StableDiffusionColaboratory_NoForbiddenStrings/Stable_Diffusion_with_🧨_diffusers_のコピー.ipynb at main · sysopjp/StableDiffusionColaboratory_NoForbiddenStrings](https://github.com/sysopjp/StableDiffusionColaboratory_NoForbiddenStrings/blob/main/Stable_Diffusion_with_%F0%9F%A7%A8_diffusers_%E3%81%AE%E3%82%B3%E3%83%94%E3%83%BC.ipynb)
 
 
 ---
