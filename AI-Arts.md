@@ -1,21 +1,70 @@
 テキストから画像生成ができる AI サービスなどを列挙。無料で使えるヤツとか、個人のマシン内で実行できるようなヤツとか探してる。
 
+
+## Craiyon = DALL-E mini
+
+- [Craiyon, formerly DALL-E mini](https://www.craiyon.com/) … 無料 Playground
+- [DALL·E mini by craiyon.com on Hugging Face](https://huggingface.co/spaces/dalle-mini/dalle-mini) … 無料 Playground
+
+
+## [Stability.Ai](https://stability.ai/) : [StableDiffusion](https://github.com/CompVis/stable-diffusion)
+
+- [Stable Diffusion - a Hugging Face Space by stabilityai](https://huggingface.co/spaces/stabilityai/stable-diffusion) … 無料 Playground
+    - [Stable Diffusion Public Release — Stability.Ai](https://stability.ai/blog/stable-diffusion-public-release)
+    - [高性能画像生成AI「Stable Diffusion」無料リリース。「kawaii」までも理解し創造する画像生成AI - AUTOMATON](https://automaton-media.com/articles/newsjp/20220824-216074/)
+    - [キーワードに沿ってまるで人間が描いたような絵や写真を生み出すAI「Stable Diffusion」が一般公開されたので使ってみた - GIGAZINE](https://gigazine.net/news/20220823-stable-diffusion-public-release/)
+    - [やばすぎるAI画像生成サービス「Stable Diffusion」始まる。 【簡単解説 & 応用 & Prompt付生成事例集】｜やまかず｜note](https://note.com/yamkaz/n/n9fd522bb012e)
+    - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
+- [DreamStudio](https://beta.dreamstudio.ai/dream) … ユーザ登録で無料版アリ
+    - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
+
+### Stable Diffusion 環境構築
+
+- Google Colaboratory
+    - [画像生成AI「Stable Diffusion」を低スペックPCでも無料かつ待ち時間なしで使う方法まとめ - GIGAZINE](https://gigazine.net/news/20220824-stable-diffusion-google-colaboratory/)
+    - [画像生成AI「Stable Diffusion」をGoogle Colabで動かしたメモ - ただいま村](https://ima.hatenablog.jp/entry/2022/08/24/234500)
+    - [Get Started With Stable Diffusion in Google Colab for AI Generated Art](https://bytexd.com/get-started-with-stable-diffusion-google-colab-for-ai-generated-art/)
+    - [Stable Diffusion AIでテキストから画像を生成する Python - TeDokology](https://www.12-technology.com/2022/08/stable-diffusion-aipython.html)
+    - [Stable Diffusionによる画像生成をGoogle Colaboratoryで実行する - Qiita](https://qiita.com/masaka_programming/items/65e3e05e7d4ab38f8a64)
+    - [Google Colab で はじめる Stable Diffusion v1.4｜npaka｜note](https://note.com/npaka/n/ndd549d2ce556)
+- Local
+    - [話題のStable Diffusionがオープンソース化されたのでローカルで動かしてみる](https://zenn.dev/koyoarai_/articles/02f3ed864c6127bb2049)
+    - [midjourneyより高性能だけど入口の敷居が高すぎるStable Diffusionについて、かわなえさんによる導入方法解説まとめ＋他の人の補足など - Togetter](https://togetter.com/li/1934571)
+        - [かわなえ@イラストさんはTwitterを使っています: 「Stable Diffusionが一般公開されて自分のPCで動かせるようになったので、全く知識がないけど環境を構築してみました。ちょっと忘れないように簡単にまとめてみる。(1)」 / Twitter](https://twitter.com/kawai_nae/status/1561843126842851328)
+    - [Stable Diffusionをローカルマシンで実行する(VSCodeとDevcontainerを使用)](https://zenn.dev/hayatok/articles/6141a9a46e4f48)
+    - [Step 1: Download the NEW 1.4 model from https://drive.yerf.org/wl/?id=EBfTrmcCCUAGaQBXVIj5lJmEhjo...](https://rentry.org/retardsguide)
+- Local : float16 Version
+    - [basujindal/stable-diffusion](https://github.com/basujindal/stable-diffusion)
+- Local : M1 Mac
+    - [stable diffusionをM1 Macで動かしてみる](https://zenn.dev/yuichkun/scraps/90f07177ced70f)
+    - [M1 MacBook ProでStable Diffusionを動かすまでのメモ](https://zenn.dev/ktakayama/articles/6c627e0956f32c)
+
+### Stable Diffusion 検証
+
+- [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
+- [Stable Diffusion with 🧨 Diffusers](https://huggingface.co/blog/stable_diffusion)
+
+#### Unstable Diffusion
+
+- [HなStable Diffusion](https://anond.hatelabo.jp/20220823205005)
+- [AIにえっちな絵を描いて欲しい→謎のお兄さんの画像に差し替えられてしまう→Twitter民がソースを確認し解明 - Togetter](https://togetter.com/li/1935019)
+
+
+
+## Others
+
 - [Midjourney](https://www.midjourney.com/home/) … 無料版アリ。Discord 上で生成する
-- [Craiyon, formerly DALL-E mini](https://www.craiyon.com/) … Playground アリ
-- [Stability.Ai](https://stability.ai/)
-    - [StableDiffusion](https://github.com/CompVis/stable-diffusion) … まもなくオープンソース公開予定
-        - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
-        - [やばすぎるAI画像生成サービス「Stable Diffusion」始まる。 【簡単解説 & 応用 & Prompt付生成事例集】｜やまかず｜note](https://note.com/yamkaz/n/n9fd522bb012e)
-    - [DreamStudio](https://beta.dreamstudio.ai/dream) … 無料版アリ
-        - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
 - LatendDiffusion
     - [Latent Diffusion AIでテキストから画像を生成する - TeDokology](https://www.12-technology.com/2022/04/latent-diffusion-ai.html)
     - [LatentDiffusion_demo.ipynb - Colaboratory](https://colab.research.google.com/github/kaz12tech/ai_demos/blob/master/LatentDiffusion_demo.ipynb)
     - [ai_demos/LatentDiffusion_demo.ipynb at main · kaz12tech/ai_demos](https://github.com/kaz12tech/ai_demos/blob/main/LatentDiffusion_demo.ipynb)
     - [styler00dollar/Colab-latent-diffusion: High-Resolution Image Synthesis with Latent Diffusion Models](https://github.com/styler00dollar/Colab-latent-diffusion)
+    - [テキストからの画像生成をローカルで動かしてみる - Qiita](https://qiita.com/RyoWakabayashi/items/9d9d4759353f206814c4)
 - DiscoDiffusion
     - [お絵描きAIのDiscoDiffusionをWindowsローカルPCで実行させてみる – soy-software](https://soysoftware.sakura.ne.jp/archives/3499)
+    - [MohamadZeina/Disco_Diffusion_Local: Getting the latest versions of Disco Diffusion to work locally, instead of colab. Including how I run this on Windows, despite some Linux only dependencies ;)](https://github.com/MohamadZeina/Disco_Diffusion_Local)
 - [DALL·E 2](https://openai.com/dall-e-2/) … OpenAI が開発。招待制・有料
+    - [DALL·E 2が公開利用可能になったので早速使ってみた - Qiita](https://qiita.com/leolui2013/items/fb53a6d52dc38ab2c565)
     - DALL-E In Pytorch … Python 実装 アリ
         - [lucidrains/DALLE2-pytorch: Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network, in Pytorch](https://github.com/lucidrains/DALLE2-pytorch)
         - [DALL-E in Pytorch の使い方｜npaka｜note](https://note.com/npaka/n/n6ee9b102db4b)
@@ -36,6 +85,8 @@
 
 ## 魔術
 
+- [AI で画像生成を生成 (フリースタイル) ジェネレーター](https://ai-copywriter.jp/free/136)
+    - [「画像AIに絵を描いてもらうためのテキストを作るAI」が公開　どのような文章を入力したらいいのか分からないとの声を受け開発（1/2 ページ） - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2208/25/news126.html)
 - [魔術として理解するお絵描きAI講座｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n0f0be20e3e23)
 
 
