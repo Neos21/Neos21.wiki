@@ -1,12 +1,6 @@
 テキストから画像生成ができる AI サービスなどを列挙。無料で使えるヤツとか、個人のマシン内で実行できるようなヤツとか探してる。
 
 
-## Craiyon = DALL-E mini
-
-- [Craiyon, formerly DALL-E mini](https://www.craiyon.com/) … 無料 Playground
-- [DALL·E mini by craiyon.com on Hugging Face](https://huggingface.co/spaces/dalle-mini/dalle-mini) … 無料 Playground
-
-
 ## [Stability.Ai](https://stability.ai/) : [StableDiffusion](https://github.com/CompVis/stable-diffusion)
 
 - [Stable Diffusion - a Hugging Face Space by stabilityai](https://huggingface.co/spaces/stabilityai/stable-diffusion) … 無料 Playground
@@ -50,10 +44,22 @@
 - [AIにえっちな絵を描いて欲しい→謎のお兄さんの画像に差し替えられてしまう→Twitter民がソースを確認し解明 - Togetter](https://togetter.com/li/1935019)
 
 
+---
+
+
+## Craiyon = DALL-E mini
+
+- [Craiyon, formerly DALL-E mini](https://www.craiyon.com/) … 無料 Playground
+- [DALL·E mini by craiyon.com on Hugging Face](https://huggingface.co/spaces/dalle-mini/dalle-mini) … 無料 Playground
+
+
+---
+
+
 ## Others
 
 - [Midjourney](https://www.midjourney.com/home/) … 無料版アリ。Discord 上で生成する
-- LatentDiffusion
+- LatentDiffusion … StableDiffusion のベースとなったモノらしい・ローカルで動かせそう
     - [Latent Diffusion AIでテキストから画像を生成する - TeDokology](https://www.12-technology.com/2022/04/latent-diffusion-ai.html)
     - [LatentDiffusion_demo.ipynb - Colaboratory](https://colab.research.google.com/github/kaz12tech/ai_demos/blob/master/LatentDiffusion_demo.ipynb)
     - [ai_demos/LatentDiffusion_demo.ipynb at main · kaz12tech/ai_demos](https://github.com/kaz12tech/ai_demos/blob/main/LatentDiffusion_demo.ipynb)
