@@ -50,11 +50,10 @@
 - [AIにえっちな絵を描いて欲しい→謎のお兄さんの画像に差し替えられてしまう→Twitter民がソースを確認し解明 - Togetter](https://togetter.com/li/1935019)
 
 
-
 ## Others
 
 - [Midjourney](https://www.midjourney.com/home/) … 無料版アリ。Discord 上で生成する
-- LatendDiffusion
+- LatentDiffusion
     - [Latent Diffusion AIでテキストから画像を生成する - TeDokology](https://www.12-technology.com/2022/04/latent-diffusion-ai.html)
     - [LatentDiffusion_demo.ipynb - Colaboratory](https://colab.research.google.com/github/kaz12tech/ai_demos/blob/master/LatentDiffusion_demo.ipynb)
     - [ai_demos/LatentDiffusion_demo.ipynb at main · kaz12tech/ai_demos](https://github.com/kaz12tech/ai_demos/blob/main/LatentDiffusion_demo.ipynb)
