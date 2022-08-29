@@ -38,8 +38,9 @@
     - [stable diffusionをM1 Macで動かしてみる](https://zenn.dev/yuichkun/scraps/90f07177ced70f)
     - [M1 MacBook ProでStable Diffusionを動かすまでのメモ](https://zenn.dev/ktakayama/articles/6c627e0956f32c)
 
-### Stable Diffusion 検証
+### Stable Diffusion 検証・発展
 
+- [Stable Diffusion メモ(2): 絵の描けない人がimg2imgでいろいろやる - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/28/180000)
 - [Stable Diffusion のプロンプトで意味の足し算・引き算をする](https://zenn.dev/td2sk/articles/eb772103a3a8ff)
 - [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
 - [Stable Diffusion with 🧨 Diffusers](https://huggingface.co/blog/stable_diffusion)
