@@ -25,6 +25,7 @@
     - [Stable Diffusionによる画像生成をGoogle Colaboratoryで実行する - Qiita](https://qiita.com/masaka_programming/items/65e3e05e7d4ab38f8a64)
     - [Google Colab で はじめる Stable Diffusion v1.4｜npaka｜note](https://note.com/npaka/n/ndd549d2ce556)
 - Local
+    - [【簡単】ローカル環境でStable Diffusionを実行する方法 | ジコログ](https://self-development.info/%E3%80%90%E7%B0%A1%E5%8D%98%E3%80%91%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%A7stable-diffusion%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/)
     - [話題のStable Diffusionがオープンソース化されたのでローカルで動かしてみる](https://zenn.dev/koyoarai_/articles/02f3ed864c6127bb2049)
     - [midjourneyより高性能だけど入口の敷居が高すぎるStable Diffusionについて、かわなえさんによる導入方法解説まとめ＋他の人の補足など - Togetter](https://togetter.com/li/1934571)
         - [かわなえ@イラストさんはTwitterを使っています: 「Stable Diffusionが一般公開されて自分のPCで動かせるようになったので、全く知識がないけど環境を構築してみました。ちょっと忘れないように簡単にまとめてみる。(1)」 / Twitter](https://twitter.com/kawai_nae/status/1561843126842851328)
