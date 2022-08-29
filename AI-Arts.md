@@ -31,6 +31,9 @@
     - [Stable Diffusionをローカルマシンで実行する(VSCodeとDevcontainerを使用)](https://zenn.dev/hayatok/articles/6141a9a46e4f48)
     - [--K-DIFFUSION RETARD GUIDE (GUI)--](https://rentry.org/kretard)
     - [Step 1: Download the NEW 1.4 model from https://drive.yerf.org/wl/?id=EBfTrmcCCUAGaQBXVIj5lJmEhjo...](https://rentry.org/retardsguide)
+- Local : Docker
+    - [話題のStable DiffusionをDockerImageにしました - Qiita](https://qiita.com/skta/items/092f31eb60215b806e9c)
+        - [skta3569/docker-sd: Stable Diffusionを動かすDockerImage](https://github.com/skta3569/docker-sd)
 - Local : float16 Version
     - [basujindal/stable-diffusion](https://github.com/basujindal/stable-diffusion)
 - Local : M1 Mac
