@@ -50,6 +50,8 @@
 - [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
 - [Stable Diffusion with 🧨 Diffusers](https://huggingface.co/blog/stable_diffusion)
 - [hacky stablediffusion code for generating videos](https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355) … 動画生成
+- [NishinoさんはTwitterを使っています: 「【Stable DiffusionをLINEで遊べるbotをリリースしました！☀️】 LINEに文章を送ると爆速でAIが画像生成してくれます！！ 日本語対応もしてるので、気軽に今話題のAIがLINEで試せます！ ぜひお登録して拡散してください〜〜！！ 友だち追加はこちらから👉https://t.co/OrB4KVilwm #StableDiffusion https://t.co/1em0cDzPfn」 / Twitter](https://mobile.twitter.com/nishino_0719/status/1563739424617549824)
+    - [LINE Add Friend](https://line.me/R/ti/p/@877ieiqs)
 
 #### Unstable Diffusion
 
