@@ -16,6 +16,7 @@
 ### Stable Diffusion 環境構築
 
 - Google Colaboratory
+    - [【AI画像生成+ラフ清書】Stable Diffusionの使い方 | しぐにゃもブログ](https://signyamo.blog/stable-diffusion/)
     - [画像生成AI「Stable Diffusion」を低スペックPCでも無料かつ待ち時間なしで使う方法まとめ - GIGAZINE](https://gigazine.net/news/20220824-stable-diffusion-google-colaboratory/)
     - [画像生成AI「Stable Diffusion」をGoogle Colabで動かしたメモ - ただいま村](https://ima.hatenablog.jp/entry/2022/08/24/234500)
     - [Get Started With Stable Diffusion in Google Colab for AI Generated Art](https://bytexd.com/get-started-with-stable-diffusion-google-colab-for-ai-generated-art/)
@@ -39,6 +40,7 @@
 
 ### Stable Diffusion 検証
 
+- [Stable Diffusion のプロンプトで意味の足し算・引き算をする](https://zenn.dev/td2sk/articles/eb772103a3a8ff)
 - [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
 - [Stable Diffusion with 🧨 Diffusers](https://huggingface.co/blog/stable_diffusion)
 - [hacky stablediffusion code for generating videos](https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355) … 動画生成
@@ -96,8 +98,9 @@
 - [Hotpot.ai - Hotpot.ai](https://hotpot.ai/)
 
 
-## 魔術
+## Prompt・呪文
 
+- [画像生成AI用Promptジェネレーター – サメジ部長ですけど](https://samezi-but.com/toaru-ai-no-prompt-generater-for-midjourney/)
 - [AI で画像生成を生成 (フリースタイル) ジェネレーター](https://ai-copywriter.jp/free/136)
     - [「画像AIに絵を描いてもらうためのテキストを作るAI」が公開　どのような文章を入力したらいいのか分からないとの声を受け開発（1/2 ページ） - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2208/25/news126.html)
 - [魔術として理解するお絵描きAI講座｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n0f0be20e3e23)
