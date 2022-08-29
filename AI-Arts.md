@@ -40,6 +40,7 @@
 
 ### Stable Diffusion 検証・発展
 
+- [Prompt 呪文詠唱 完全入門 ~ Midjourney , StableDiffusion ~](https://zenn.dev/silverbirder/scraps/7fa03e90779cdd)
 - [Stable Diffusion メモ(2): 絵の描けない人がimg2imgでいろいろやる - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/28/180000)
 - [Stable Diffusion のプロンプトで意味の足し算・引き算をする](https://zenn.dev/td2sk/articles/eb772103a3a8ff)
 - [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
