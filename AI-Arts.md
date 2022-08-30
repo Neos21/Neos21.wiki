@@ -3,6 +3,8 @@
 
 ## [Stability.Ai](https://stability.ai/) : [StableDiffusion](https://github.com/CompVis/stable-diffusion)
 
+Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけられなくてとりあえず読んだ有益そうな記事をリンクしています。
+
 - [Stable Diffusion - a Hugging Face Space by stabilityai](https://huggingface.co/spaces/stabilityai/stable-diffusion) … 無料 Playground
     - [Stable Diffusion Public Release — Stability.Ai](https://stability.ai/blog/stable-diffusion-public-release)
     - [高性能画像生成AI「Stable Diffusion」無料リリース。「kawaii」までも理解し創造する画像生成AI - AUTOMATON](https://automaton-media.com/articles/newsjp/20220824-216074/)
@@ -16,6 +18,8 @@
     - [お絵かきと文字列で写真やイラストを自動生成してくれる「Stable Diffusion」の「img2img」モードを試してみる - GIGAZINE](https://gigazine.net/news/20220829-diffuse-the-rest/)
     - [methexis-inc/img2prompt – Run with an API on Replicate](https://replicate.com/methexis-inc/img2prompt)
         - [pharmapsychotic/clip-interrogator](https://github.com/pharmapsychotic/clip-interrogator)
+- [Midjourneyを超えた？ 無料の作画AI｢ #StableDiffusion ｣が｢AIを民主化した｣と断言できる理由 | Business Insider Japan](https://www.businessinsider.jp/post-258369)
+- [文字から画像を生成してくれるAI、ミッドジャーニーで歌詞からイラストを生成した結果の3曲](http://www.kotaro269.com/articles/66214.html)
 
 ### Stable Diffusion 環境構築
 
@@ -26,6 +30,7 @@
         - [others2/Stable_Diffusion2.ipynb at main · cedro3/others2](https://github.com/cedro3/others2/blob/main/Stable_Diffusion2.ipynb)
     - [stable-diffusion-seeds.ipynb - Colaboratory](https://colab.research.google.com/github/pcuenca/diffusers-examples/blob/main/notebooks/stable-diffusion-seeds.ipynb)
     - [【AI画像生成+ラフ清書】Stable Diffusionの使い方 | しぐにゃもブログ](https://signyamo.blog/stable-diffusion/)
+    - [画像生成AI「Stable Diffusion」をGoogle Colaboratoryで動かして画像の保存先をGoogleドライブにする方法 - GIGAZINE](https://gigazine.net/news/20220827-stable-diffusion-google-drive-mount/)
     - [画像生成AI「Stable Diffusion」を低スペックPCでも無料かつ待ち時間なしで使う方法まとめ - GIGAZINE](https://gigazine.net/news/20220824-stable-diffusion-google-colaboratory/)
     - [画像生成AI「Stable Diffusion」をGoogle Colabで動かしたメモ - ただいま村](https://ima.hatenablog.jp/entry/2022/08/24/234500)
     - [Get Started With Stable Diffusion in Google Colab for AI Generated Art](https://bytexd.com/get-started-with-stable-diffusion-google-colab-for-ai-generated-art/)
@@ -34,6 +39,8 @@
     - [Stable Diffusionによる画像生成をGoogle Colaboratoryで実行する - Qiita](https://qiita.com/masaka_programming/items/65e3e05e7d4ab38f8a64)
     - [Google Colab で はじめる Stable Diffusion v1.4｜npaka｜note](https://note.com/npaka/n/ndd549d2ce556)
 - Local
+    - [hlky/stable-diffusion-webui: Stable Diffusion web UI](https://github.com/hlky/stable-diffusion-webui)
+    - [cmdr2/stable-diffusion-ui: A simple way to install and use Stable Diffusion on your own computer. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image.](https://github.com/cmdr2/stable-diffusion-ui)
     - [【簡単】ローカル環境でStable Diffusionを実行する方法 | ジコログ](https://self-development.info/%E3%80%90%E7%B0%A1%E5%8D%98%E3%80%91%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%A7stable-diffusion%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/)
     - [話題のStable Diffusionがオープンソース化されたのでローカルで動かしてみる](https://zenn.dev/koyoarai_/articles/02f3ed864c6127bb2049)
     - [midjourneyより高性能だけど入口の敷居が高すぎるStable Diffusionについて、かわなえさんによる導入方法解説まとめ＋他の人の補足など - Togetter](https://togetter.com/li/1934571)
@@ -44,21 +51,39 @@
 - Local : Docker
     - [話題のStable DiffusionをDockerImageにしました - Qiita](https://qiita.com/skta/items/092f31eb60215b806e9c)
         - [skta3569/docker-sd: Stable Diffusionを動かすDockerImage](https://github.com/skta3569/docker-sd)
+    - [Stable DiffusionをDockerで動かす](https://zenn.dev/choshicure/scraps/14bca2492bf49f)
 - Local : float16 Version
     - [basujindal/stable-diffusion](https://github.com/basujindal/stable-diffusion)
 - Local : M1 Mac
+    - [M1 MacBook Proで Stable Diffusion を実行して KAWAII を生成しよう！](https://zenn.dev/ch3cooh/scraps/3b88e700a8077d)
     - [例のコードじゃMacbook(M1 pro) + stable diffusion の環境構築ができなかったので、修正点メモ](https://zenn.dev/hellohazime/articles/543fcaf862008b)
     - [stable diffusionをM1 Macで動かしてみる](https://zenn.dev/yuichkun/scraps/90f07177ced70f)
     - [M1 MacBook ProでStable Diffusionを動かすまでのメモ](https://zenn.dev/ktakayama/articles/6c627e0956f32c)
 
 ### Stable Diffusion 検証・発展
 
-- [StableDiffusionでのkawaii生成のための指針｜chili｜note](https://note.com/diff_momot/n/n527e73dc73b6)
-- [Prompt 呪文詠唱 完全入門 ~ Midjourney , StableDiffusion ~](https://zenn.dev/silverbirder/scraps/7fa03e90779cdd)
-- [Stable Diffusion メモ(2): 絵の描けない人がimg2imgでいろいろやる - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/28/180000)
-- [Stable Diffusion のプロンプトで意味の足し算・引き算をする](https://zenn.dev/td2sk/articles/eb772103a3a8ff)
-- [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
+- [Memeplex.app](https://memeplex.app/)
+- [Stable Diffusionをいらすとやでファインチューニングする - ほげほげ](https://birdmanikioishota.blog.fc2.com/blog-entry-8.html)
+    - [DreamBooth](https://dreambooth.github.io/)
+- GUI
+    - [superbigfoot/stablediffusionGUI](https://github.com/superbigfoot/stablediffusionGUI)
+    - [--ULTIMATE GUI RETARD GUIDE--](https://rentry.org/GUItard)
+    - [Stable Diffusion GRisk GUI 0.1 by GRisk](https://grisk.itch.io/stable-diffusion-gui)
+- [ImageMart | material texture for free](https://imagemart.net/)
+    - [画像生成AIで無料の画像素材サイトを作ってみた【Stable Diffusion】 - ニートの言葉](https://blog.takuya-andou.com/entry/imagemart1)
+- Prompt
+    - [Lexica](https://lexica.art/)
+    - [Prompt 呪文詠唱 完全入門 ~ Midjourney , StableDiffusion ~](https://zenn.dev/silverbirder/scraps/7fa03e90779cdd)
+    - [Stable Diffusion のプロンプトで意味の足し算・引き算をする](https://zenn.dev/td2sk/articles/eb772103a3a8ff)
+- Kawaii
+    - [StableDiffusionでのkawaii生成のための指針｜chili｜note](https://note.com/diff_momot/n/n527e73dc73b6)
+    - [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
+- img2img
+    - [Stable Diffusion AIでテキストと画像から新たな画像を生成する img2img - TeDokology](https://www.12-technology.com/2022/08/stable-diffusion-ai-img2img.html)
+    - [Stable Diffusionのimg2imgで好みの絵を作成するまでの過程](https://zenn.dev/mosku/articles/78a457bf12d925)
+    - [Stable Diffusion メモ(2): 絵の描けない人がimg2imgでいろいろやる - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/28/180000)
 - [Stable Diffusion with 🧨 Diffusers](https://huggingface.co/blog/stable_diffusion)
+- [Stable Diffusion メモ: キャンバスの縦横比は構図にどれくらい影響するか - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/27/143640?utm_source=pocket_mylist)
 - [hacky stablediffusion code for generating videos](https://gist.github.com/karpathy/00103b0037c5aaea32fe1da1af553355) … 動画生成
 - [NishinoさんはTwitterを使っています: 「【Stable DiffusionをLINEで遊べるbotをリリースしました！☀️】 LINEに文章を送ると爆速でAIが画像生成してくれます！！ 日本語対応もしてるので、気軽に今話題のAIがLINEで試せます！ ぜひお登録して拡散してください〜〜！！ 友だち追加はこちらから👉https://t.co/OrB4KVilwm #StableDiffusion https://t.co/1em0cDzPfn」 / Twitter](https://mobile.twitter.com/nishino_0719/status/1563739424617549824)
     - [LINE Add Friend](https://line.me/R/ti/p/@877ieiqs)
@@ -127,3 +152,4 @@
 ## 比較
 
 - [画像作成AIの中で一番芸術的なのは｢誰｣？ | ギズモード・ジャパン](https://www.gizmodo.jp/2022/08/most-artistic-ai.html)
+- [altryne/awesome-ai-art-image-synthesis: A list of awesome tools, ideas, prompt engineering tools, colabs, models, and helpers for the prompt designer playing with aiArt and image synthesis. Covers Dalle2, MidJourney, StableDiffusion, and open source tools.](https://github.com/altryne/awesome-ai-art-image-synthesis) … 同様のまとめ
