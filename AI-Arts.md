@@ -62,6 +62,9 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ### Stable Diffusion 検証・発展
 
+- [「この画像っぽい○○を生成」を画像生成AI「Stable Diffusion」で実現する技術が登場 - GIGAZINE](https://gigazine.net/news/20220830-stable-diffusion-textual-inversion/)
+    - [rinongal/textual_inversion](https://github.com/rinongal/textual_inversion)
+    - [An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion](https://textual-inversion.github.io/)
 - [文章から画像を生成するAI「Stable Diffusion」をPhotoshopで動かすプラグイン「alpaca」が登場 - GIGAZINE](https://gigazine.net/news/20220830-stable-diffusion-photoshop-alpaca/)
 - [Memeplex.app](https://memeplex.app/)
 - [Stable Diffusionをいらすとやでファインチューニングする - ほげほげ](https://birdmanikioishota.blog.fc2.com/blog-entry-8.html)
