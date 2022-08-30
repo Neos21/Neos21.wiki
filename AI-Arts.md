@@ -12,10 +12,16 @@
 - [DreamStudio](https://beta.dreamstudio.ai/dream) … ユーザ登録で無料版アリ
     - [DreamStudio(stable diffusion)で遊んでみた：(Text To Image)｜KIYO｜note](https://note.com/kiyo_ai_note/n/n91092059aa95)
     - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
+- [Diffuse The Rest - a Hugging Face Space by huggingface](https://huggingface.co/spaces/huggingface/diffuse-the-rest) … img2img Playground
+    - [お絵かきと文字列で写真やイラストを自動生成してくれる「Stable Diffusion」の「img2img」モードを試してみる - GIGAZINE](https://gigazine.net/news/20220829-diffuse-the-rest/)
+    - [methexis-inc/img2prompt – Run with an API on Replicate](https://replicate.com/methexis-inc/img2prompt)
+        - [pharmapsychotic/clip-interrogator](https://github.com/pharmapsychotic/clip-interrogator)
 
 ### Stable Diffusion 環境構築
 
 - Google Colaboratory
+    - [画像生成AI「Stable Diffusion」をGoogle ColaboratoryでWebアプリ的に簡単に動かすノートブックを作りました - karaage. からあげ](https://karaage.hatenadiary.jp/entry/2022/08/29/073000)
+        - [karaage0703/stable-diffusion-colab-tools: Stable diffusion very easy and useful tools on Google Colaboratory(Google Colab)](https://github.com/karaage0703/stable-diffusion-colab-tools)
     - [【AI画像生成+ラフ清書】Stable Diffusionの使い方 | しぐにゃもブログ](https://signyamo.blog/stable-diffusion/)
     - [画像生成AI「Stable Diffusion」を低スペックPCでも無料かつ待ち時間なしで使う方法まとめ - GIGAZINE](https://gigazine.net/news/20220824-stable-diffusion-google-colaboratory/)
     - [画像生成AI「Stable Diffusion」をGoogle Colabで動かしたメモ - ただいま村](https://ima.hatenablog.jp/entry/2022/08/24/234500)
@@ -44,6 +50,7 @@
 
 ### Stable Diffusion 検証・発展
 
+- [StableDiffusionでのkawaii生成のための指針｜chili｜note](https://note.com/diff_momot/n/n527e73dc73b6)
 - [Prompt 呪文詠唱 完全入門 ~ Midjourney , StableDiffusion ~](https://zenn.dev/silverbirder/scraps/7fa03e90779cdd)
 - [Stable Diffusion メモ(2): 絵の描けない人がimg2imgでいろいろやる - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/28/180000)
 - [Stable Diffusion のプロンプトで意味の足し算・引き算をする](https://zenn.dev/td2sk/articles/eb772103a3a8ff)
