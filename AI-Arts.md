@@ -22,6 +22,9 @@
 - Google Colaboratory
     - [画像生成AI「Stable Diffusion」をGoogle ColaboratoryでWebアプリ的に簡単に動かすノートブックを作りました - karaage. からあげ](https://karaage.hatenadiary.jp/entry/2022/08/29/073000)
         - [karaage0703/stable-diffusion-colab-tools: Stable diffusion very easy and useful tools on Google Colaboratory(Google Colab)](https://github.com/karaage0703/stable-diffusion-colab-tools)
+    - [Stable Diffusionのimg2imgをGoogle Colabでやってみる | cedro-blog](http://cedro3.com/ai/image2image/)
+        - [others2/Stable_Diffusion2.ipynb at main · cedro3/others2](https://github.com/cedro3/others2/blob/main/Stable_Diffusion2.ipynb)
+    - [stable-diffusion-seeds.ipynb - Colaboratory](https://colab.research.google.com/github/pcuenca/diffusers-examples/blob/main/notebooks/stable-diffusion-seeds.ipynb)
     - [【AI画像生成+ラフ清書】Stable Diffusionの使い方 | しぐにゃもブログ](https://signyamo.blog/stable-diffusion/)
     - [画像生成AI「Stable Diffusion」を低スペックPCでも無料かつ待ち時間なしで使う方法まとめ - GIGAZINE](https://gigazine.net/news/20220824-stable-diffusion-google-colaboratory/)
     - [画像生成AI「Stable Diffusion」をGoogle Colabで動かしたメモ - ただいま村](https://ima.hatenablog.jp/entry/2022/08/24/234500)
