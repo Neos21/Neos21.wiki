@@ -62,6 +62,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ### Stable Diffusion 検証・発展
 
+- [文章から画像を生成するAI「Stable Diffusion」をPhotoshopで動かすプラグイン「alpaca」が登場 - GIGAZINE](https://gigazine.net/news/20220830-stable-diffusion-photoshop-alpaca/)
 - [Memeplex.app](https://memeplex.app/)
 - [Stable Diffusionをいらすとやでファインチューニングする - ほげほげ](https://birdmanikioishota.blog.fc2.com/blog-entry-8.html)
     - [DreamBooth](https://dreambooth.github.io/)
