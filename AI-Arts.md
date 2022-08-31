@@ -54,6 +54,10 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [Stable DiffusionをDockerで動かす](https://zenn.dev/choshicure/scraps/14bca2492bf49f)
 - Local : float16 Version
     - [basujindal/stable-diffusion](https://github.com/basujindal/stable-diffusion)
+- Local : CPU Version
+    - [bes-dev/stable_diffusion.openvino](https://github.com/bes-dev/stable_diffusion.openvino)
+        - [Intel製CPUでも画像生成AI「Stable Diffusion」を動かせる「stable_diffusion.openvino」が登場、誰でもダウンロード可能に - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-openvino/)
+        - [Stable DiffusionをローカルのGPU無しのWindows PC(Intel CPU)で動かす方法](https://zenn.dev/karaage0703/articles/4901bf68536907)
 - Local : M1 Mac
     - [M1 MacBook Proで Stable Diffusion を実行して KAWAII を生成しよう！](https://zenn.dev/ch3cooh/scraps/3b88e700a8077d)
     - [例のコードじゃMacbook(M1 pro) + stable diffusion の環境構築ができなかったので、修正点メモ](https://zenn.dev/hellohazime/articles/543fcaf862008b)
@@ -62,6 +66,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ### Stable Diffusion 検証・発展
 
+- [Stable Diffusion AIで指定範囲をテキストで指示して画像修復 inpainting - TeDokology](https://www.12-technology.com/2022/08/stable-diffusion-ai-inpainting.html?m=1)
 - [「この画像っぽい○○を生成」を画像生成AI「Stable Diffusion」で実現する技術が登場 - GIGAZINE](https://gigazine.net/news/20220830-stable-diffusion-textual-inversion/)
     - [rinongal/textual_inversion](https://github.com/rinongal/textual_inversion)
     - [An Image is Worth One Word: Personalizing Text-to-Image Generation using Textual Inversion](https://textual-inversion.github.io/)
