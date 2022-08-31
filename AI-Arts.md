@@ -8,6 +8,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 - [Stable Diffusion - a Hugging Face Space by stabilityai](https://huggingface.co/spaces/stabilityai/stable-diffusion) … 無料 Playground
     - [Stable Diffusion Public Release — Stability.Ai](https://stability.ai/blog/stable-diffusion-public-release)
     - [アーティストの権利侵害やポルノ生成などの問題も浮上する画像生成AI「Stable Diffusion」の仕組みとは？ - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-process-performance/)
+    - [23億枚もの画像で構成された画像生成AI「Stable Diffusion」のデータセットのうち1200万枚がどこから入手した画像かを調査した結果が公開される - GIGAZINE](https://gigazine.net/news/20220831-exploring-stable-diffusions/)
     - [高性能画像生成AI「Stable Diffusion」無料リリース。「kawaii」までも理解し創造する画像生成AI - AUTOMATON](https://automaton-media.com/articles/newsjp/20220824-216074/)
     - [キーワードに沿ってまるで人間が描いたような絵や写真を生み出すAI「Stable Diffusion」が一般公開されたので使ってみた - GIGAZINE](https://gigazine.net/news/20220823-stable-diffusion-public-release/)
     - [やばすぎるAI画像生成サービス「Stable Diffusion」始まる。 【簡単解説 & 応用 & Prompt付生成事例集】｜やまかず｜note](https://note.com/yamkaz/n/n9fd522bb012e)
