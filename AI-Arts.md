@@ -68,6 +68,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ### Stable Diffusion 検証・発展
 
+- [Stable Diffusion メモ(3): 絵の描けない人が顔ガチャを敢行する - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/30/215845)
 - [Stable Diffusion AIで指定範囲をテキストで指示して画像修復 inpainting - TeDokology](https://www.12-technology.com/2022/08/stable-diffusion-ai-inpainting.html?m=1)
 - [「この画像っぽい○○を生成」を画像生成AI「Stable Diffusion」で実現する技術が登場 - GIGAZINE](https://gigazine.net/news/20220830-stable-diffusion-textual-inversion/)
     - [rinongal/textual_inversion](https://github.com/rinongal/textual_inversion)
@@ -132,6 +133,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [お絵描きAIのDiscoDiffusionをWindowsローカルPCで実行させてみる – soy-software](https://soysoftware.sakura.ne.jp/archives/3499)
     - [MohamadZeina/Disco_Diffusion_Local: Getting the latest versions of Disco Diffusion to work locally, instead of colab. Including how I run this on Windows, despite some Linux only dependencies ;)](https://github.com/MohamadZeina/Disco_Diffusion_Local)
 - [DALL·E 2](https://openai.com/dall-e-2/) … OpenAI が開発。招待制・有料
+    - [DALL·E: Introducing Outpainting](https://openai.com/blog/dall-e-introducing-outpainting/) … 与えた画像の「範囲外の絵」を描けるようになったみたい
     - [DALL·E 2が公開利用可能になったので早速使ってみた - Qiita](https://qiita.com/leolui2013/items/fb53a6d52dc38ab2c565)
     - DALL-E In Pytorch … Python 実装 アリ
         - [lucidrains/DALLE2-pytorch: Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network, in Pytorch](https://github.com/lucidrains/DALLE2-pytorch)
