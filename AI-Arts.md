@@ -12,7 +12,6 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [高性能画像生成AI「Stable Diffusion」無料リリース。「kawaii」までも理解し創造する画像生成AI - AUTOMATON](https://automaton-media.com/articles/newsjp/20220824-216074/)
     - [キーワードに沿ってまるで人間が描いたような絵や写真を生み出すAI「Stable Diffusion」が一般公開されたので使ってみた - GIGAZINE](https://gigazine.net/news/20220823-stable-diffusion-public-release/)
     - [やばすぎるAI画像生成サービス「Stable Diffusion」始まる。 【簡単解説 & 応用 & Prompt付生成事例集】｜やまかず｜note](https://note.com/yamkaz/n/n9fd522bb012e)
-    - [世界変革の前夜は思ったより静か｜深津 貴之 (fladdict)｜note](https://note.com/fladdict/n/n13c1413c40de)
 - [DreamStudio](https://beta.dreamstudio.ai/dream) … ユーザ登録で無料版アリ
     - [DreamStudio(stable diffusion)で遊んでみた：(Text To Image)｜KIYO｜note](https://note.com/kiyo_ai_note/n/n91092059aa95)
     - [MidjourneyやDreamStudioなどの画像生成AIで思い通りの画像を出すヒント｜shi3z｜note](https://note.com/shi3zblog/n/nc9a0d759abf7)
@@ -20,8 +19,8 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [お絵かきと文字列で写真やイラストを自動生成してくれる「Stable Diffusion」の「img2img」モードを試してみる - GIGAZINE](https://gigazine.net/news/20220829-diffuse-the-rest/)
     - [methexis-inc/img2prompt – Run with an API on Replicate](https://replicate.com/methexis-inc/img2prompt)
         - [pharmapsychotic/clip-interrogator](https://github.com/pharmapsychotic/clip-interrogator)
-- [Midjourneyを超えた？ 無料の作画AI｢ #StableDiffusion ｣が｢AIを民主化した｣と断言できる理由 | Business Insider Japan](https://www.businessinsider.jp/post-258369)
-- [文字から画像を生成してくれるAI、ミッドジャーニーで歌詞からイラストを生成した結果の3曲](http://www.kotaro269.com/articles/66214.html)
+- [ブラウザから今すぐ試せるStable Diffusionを用いた自動GIF生成モデルが登場 - GIGAZINE](https://gigazine.net/news/20220901-stable-diffusion-animation/)
+- [画像生成AI「Stable Diffusion」をスマホでサクッと使える「AIピカソ」の使い方まとめ、「img2img」にも対応 - GIGAZINE](https://gigazine.net/news/20220901-ai-picasso-stable-diffusion/)
 
 ### Stable Diffusion 環境構築
 
@@ -78,6 +77,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 - [Stable Diffusionをいらすとやでファインチューニングする - ほげほげ](https://birdmanikioishota.blog.fc2.com/blog-entry-8.html)
     - [DreamBooth](https://dreambooth.github.io/)
 - GUI
+    - [無料で画像生成AI「Stable Diffusion」をWindowsに簡単インストールできる「NMKD Stable Diffusion GUI」の使い方まとめ、呪文の設定や画像生成のコツがすぐわかる - GIGAZINE](https://gigazine.net/news/20220902-nmkd-stable-diffusion-gui-usage/)
     - [superbigfoot/stablediffusionGUI](https://github.com/superbigfoot/stablediffusionGUI)
     - [--ULTIMATE GUI RETARD GUIDE--](https://rentry.org/GUItard)
     - [Stable Diffusion GRisk GUI 0.1 by GRisk](https://grisk.itch.io/stable-diffusion-gui)
@@ -91,6 +91,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [StableDiffusionでのkawaii生成のための指針｜chili｜note](https://note.com/diff_momot/n/n527e73dc73b6)
     - [Stable Diffusionでkawaiiを出力しようと奮闘したまとめ](https://zenn.dev/kuluna/articles/1c005c9b7475ec)
 - img2img
+    - [Stable Diffusion の img2img で seed を固定した場合、同じ絵が生成されるのか試してみた #stablediffusion - 酢ろぐ！](https://blog.ch3cooh.jp/entry/2022/09/01/074137)
     - [Stable Diffusion AIでテキストと画像から新たな画像を生成する img2img - TeDokology](https://www.12-technology.com/2022/08/stable-diffusion-ai-img2img.html)
     - [Stable Diffusionのimg2imgで好みの絵を作成するまでの過程](https://zenn.dev/mosku/articles/78a457bf12d925)
     - [Stable Diffusion メモ(2): 絵の描けない人がimg2imgでいろいろやる - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/28/180000)
@@ -117,6 +118,10 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 - [DALL·E mini by craiyon.com on Hugging Face](https://huggingface.co/spaces/dalle-mini/dalle-mini) … 無料 Playground
 
 
+## ERNIE-ViLG
+
+- [中国産の画像AI「ERNIE-ViLG」が“二次元キャラ”に強いと話題　新しいデモページ公開 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2209/01/news140.html)
+
 ---
 
 
@@ -134,6 +139,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [MohamadZeina/Disco_Diffusion_Local: Getting the latest versions of Disco Diffusion to work locally, instead of colab. Including how I run this on Windows, despite some Linux only dependencies ;)](https://github.com/MohamadZeina/Disco_Diffusion_Local)
 - [DALL·E 2](https://openai.com/dall-e-2/) … OpenAI が開発。招待制・有料
     - [DALL·E: Introducing Outpainting](https://openai.com/blog/dall-e-introducing-outpainting/) … 与えた画像の「範囲外の絵」を描けるようになったみたい
+        - [画像生成AI「DALL・E 2」で絵柄はそのままに背景や続きを追加する新機能「アウトペインティング」が登場 - GIGAZINE](https://gigazine.net/news/20220901-dall-e-introducing-outpainting/)
     - [DALL·E 2が公開利用可能になったので早速使ってみた - Qiita](https://qiita.com/leolui2013/items/fb53a6d52dc38ab2c565)
     - DALL-E In Pytorch … Python 実装 アリ
         - [lucidrains/DALLE2-pytorch: Implementation of DALL-E 2, OpenAI's updated text-to-image synthesis neural network, in Pytorch](https://github.com/lucidrains/DALLE2-pytorch)
@@ -156,6 +162,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ## Prompt・呪文
 
+- [MidjourneyやStable Diffusionなどのお絵描きAIで呪文(単語, Prompt)を決めるためのコツや便利なサービス【AI】 - (:3 kanのメモ帳](https://kan-kikuchi.hatenablog.com/entry/Midjourney_Prompt)
 - [画像生成AI用Promptジェネレーター – サメジ部長ですけど](https://samezi-but.com/toaru-ai-no-prompt-generater-for-midjourney/)
 - [AI で画像生成を生成 (フリースタイル) ジェネレーター](https://ai-copywriter.jp/free/136)
     - [「画像AIに絵を描いてもらうためのテキストを作るAI」が公開　どのような文章を入力したらいいのか分からないとの声を受け開発（1/2 ページ） - ねとらぼ](https://nlab.itmedia.co.jp/nl/articles/2208/25/news126.html)
