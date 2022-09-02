@@ -59,7 +59,14 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [bes-dev/stable_diffusion.openvino](https://github.com/bes-dev/stable_diffusion.openvino)
         - [Intel製CPUでも画像生成AI「Stable Diffusion」を動かせる「stable_diffusion.openvino」が登場、誰でもダウンロード可能に - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-openvino/)
         - [Stable DiffusionをローカルのGPU無しのWindows PC(Intel CPU)で動かす方法](https://zenn.dev/karaage0703/articles/4901bf68536907)
+- Local : GUI
+    - [無料で画像生成AI「Stable Diffusion」をWindowsに簡単インストールできる「NMKD Stable Diffusion GUI」の使い方まとめ、呪文の設定や画像生成のコツがすぐわかる - GIGAZINE](https://gigazine.net/news/20220902-nmkd-stable-diffusion-gui-usage/)
+    - [画像生成AI「Stable Diffusion」をWindows環境にボタン1つでインストール可能＆GUIで操作できる「NMKD Stable Diffusion GUI」がついに登場 - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-windows-gui/)
+    - [superbigfoot/stablediffusionGUI](https://github.com/superbigfoot/stablediffusionGUI)
+    - [--ULTIMATE GUI RETARD GUIDE--](https://rentry.org/GUItard)
+    - [Stable Diffusion GRisk GUI 0.1 by GRisk](https://grisk.itch.io/stable-diffusion-gui)
 - Local : M1 Mac
+    - [画像生成AI「Stable Diffusion」をM1搭載Macのローカル上で実行する方法 - GIGAZINE](https://gigazine.net/news/20220902-run-stable-diffusion-m1-macs-gpu/)
     - [M1 MacBook Proで Stable Diffusion を実行して KAWAII を生成しよう！](https://zenn.dev/ch3cooh/scraps/3b88e700a8077d)
     - [例のコードじゃMacbook(M1 pro) + stable diffusion の環境構築ができなかったので、修正点メモ](https://zenn.dev/hellohazime/articles/543fcaf862008b)
     - [stable diffusionをM1 Macで動かしてみる](https://zenn.dev/yuichkun/scraps/90f07177ced70f)
@@ -76,11 +83,6 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 - [Memeplex.app](https://memeplex.app/)
 - [Stable Diffusionをいらすとやでファインチューニングする - ほげほげ](https://birdmanikioishota.blog.fc2.com/blog-entry-8.html)
     - [DreamBooth](https://dreambooth.github.io/)
-- GUI
-    - [無料で画像生成AI「Stable Diffusion」をWindowsに簡単インストールできる「NMKD Stable Diffusion GUI」の使い方まとめ、呪文の設定や画像生成のコツがすぐわかる - GIGAZINE](https://gigazine.net/news/20220902-nmkd-stable-diffusion-gui-usage/)
-    - [superbigfoot/stablediffusionGUI](https://github.com/superbigfoot/stablediffusionGUI)
-    - [--ULTIMATE GUI RETARD GUIDE--](https://rentry.org/GUItard)
-    - [Stable Diffusion GRisk GUI 0.1 by GRisk](https://grisk.itch.io/stable-diffusion-gui)
 - [ImageMart | material texture for free](https://imagemart.net/)
     - [画像生成AIで無料の画像素材サイトを作ってみた【Stable Diffusion】 - ニートの言葉](https://blog.takuya-andou.com/entry/imagemart1)
 - Prompt
