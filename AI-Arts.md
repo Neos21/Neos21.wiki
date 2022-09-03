@@ -104,8 +104,9 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 - [NishinoさんはTwitterを使っています: 「【Stable DiffusionをLINEで遊べるbotをリリースしました！☀️】 LINEに文章を送ると爆速でAIが画像生成してくれます！！ 日本語対応もしてるので、気軽に今話題のAIがLINEで試せます！ ぜひお登録して拡散してください〜〜！！ 友だち追加はこちらから👉https://t.co/OrB4KVilwm #StableDiffusion https://t.co/1em0cDzPfn」 / Twitter](https://mobile.twitter.com/nishino_0719/status/1563739424617549824)
     - [LINE Add Friend](https://line.me/R/ti/p/@877ieiqs)
 
-#### Unstable Diffusion
+### Unstable Diffusion
 
+- [画像生成AI「Stable Diffusion」の18禁セーフティフィルターを解除する方法 - GIGAZINE](https://gigazine.net/news/20220903-stable-diffusion-safety-filter/)
 - [HなStable Diffusion](https://anond.hatelabo.jp/20220823205005)
 - [AIにえっちな絵を描いて欲しい→謎のお兄さんの画像に差し替えられてしまう→Twitter民がソースを確認し解明 - Togetter](https://togetter.com/li/1935019)
 - [NSFWフィルターを回避して肌色成分多めの画像をStable Diffusionで作成するColab](https://zenn.dev/hellohazime/articles/8ae3e6ccd698d3)
