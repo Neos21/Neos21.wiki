@@ -50,6 +50,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [--K-DIFFUSION RETARD GUIDE (GUI)--](https://rentry.org/kretard)
     - [Step 1: Download the NEW 1.4 model from https://drive.yerf.org/wl/?id=EBfTrmcCCUAGaQBXVIj5lJmEhjo...](https://rentry.org/retardsguide)
 - Local : Docker
+    - [basujindal/stable-diffusion](https://github.com/basujindal/stable-diffusion)
     - [話題のStable DiffusionをDockerImageにしました - Qiita](https://qiita.com/skta/items/092f31eb60215b806e9c)
         - [skta3569/docker-sd: Stable Diffusionを動かすDockerImage](https://github.com/skta3569/docker-sd)
     - [Stable DiffusionをDockerで動かす](https://zenn.dev/choshicure/scraps/14bca2492bf49f)
@@ -60,6 +61,8 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
         - [Intel製CPUでも画像生成AI「Stable Diffusion」を動かせる「stable_diffusion.openvino」が登場、誰でもダウンロード可能に - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-openvino/)
         - [Stable DiffusionをローカルのGPU無しのWindows PC(Intel CPU)で動かす方法](https://zenn.dev/karaage0703/articles/4901bf68536907)
 - Local : GUI
+    - [CPUだけで画像生成AI「Stable Diffusion」を動かせる環境をWindowsへ簡単にインストールできる「Stable Diffusion UI」を使ってみた - GIGAZINE](https://gigazine.net/news/20220905-stable-diffusion-ui/)
+    - [画像生成AI「Stable Diffusion」の実行環境を無料でWindows上に構築できる「Stable Diffusion web UI」の導入方法まとめ - GIGAZINE](https://gigazine.net/news/20220904-stable-diffusion-webui/)
     - [無料で画像生成AI「Stable Diffusion」をWindowsに初心者でも簡単にインストールして使える＆img2imgにも対応した「Artroom Stable Diffusion」使い方まとめ - GIGAZINE](https://gigazine.net/news/20220902-artroom-stable-diffusion/)
     - [無料で画像生成AI「Stable Diffusion」をWindowsに簡単インストールできる「NMKD Stable Diffusion GUI」の使い方まとめ、呪文の設定や画像生成のコツがすぐわかる - GIGAZINE](https://gigazine.net/news/20220902-nmkd-stable-diffusion-gui-usage/)
     - [画像生成AI「Stable Diffusion」をWindows環境にボタン1つでインストール可能＆GUIで操作できる「NMKD Stable Diffusion GUI」がついに登場 - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-windows-gui/)
