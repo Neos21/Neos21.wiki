@@ -10,3 +10,6 @@ Heroku 代替を考える。
 - [Railway.app](https://railway.app/pricing)
 - [Cyclic.sh](https://www.cyclic.sh/pricing)
     - [Heroku vs Cyclic: Feature and pricing comparison | cyclic.sh](https://www.cyclic.sh/vs-heroku)
+- [Render](https://render.com/pricing)
+    - PostgreSQL は90日間のみ無料
+    - Redis あり
