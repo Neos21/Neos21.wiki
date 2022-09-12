@@ -141,6 +141,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ## Others
 
+- [tsukumijima/Real-ESRGAN-GUI: Lovely Real-ESRGAN GUI Wrapper](https://github.com/tsukumijima/Real-ESRGAN-GUI)
 - [Midjourney](https://www.midjourney.com/home/) … 無料版アリ。Discord 上で生成する
 - LatentDiffusion … StableDiffusion のベースとなったモノらしい・ローカルで動かせそう
     - [Latent Diffusion AIでテキストから画像を生成する - TeDokology](https://www.12-technology.com/2022/04/latent-diffusion-ai.html)
