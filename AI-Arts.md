@@ -21,6 +21,9 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
         - [pharmapsychotic/clip-interrogator](https://github.com/pharmapsychotic/clip-interrogator)
 - [ブラウザから今すぐ試せるStable Diffusionを用いた自動GIF生成モデルが登場 - GIGAZINE](https://gigazine.net/news/20220901-stable-diffusion-animation/)
 - [画像生成AI「Stable Diffusion」をスマホでサクッと使える「AIピカソ」の使い方まとめ、「img2img」にも対応 - GIGAZINE](https://gigazine.net/news/20220901-ai-picasso-stable-diffusion/)
+- [AIが画像を生成してくれる、りんな「キラキラやフワフワも理解する」日本語向けAI画像生成モデル「Japanese Stable Diffusion」を試してみた - ロボスタ](https://robotstart.info/2022/09/09/rinna-japanese-stable-diffusion.html)
+- [簡単なスケッチとその説明を入れるだけで画像生成AI「Stable Diffusion」が画像を作ってくれる「Draw Anything」 - GIGAZINE](https://gigazine.net/news/20220906-draw-anything/)
+- [StableDiffusion、早速アニメ化に対応｜shi3z｜note](https://note.com/shi3zblog/n/n1d3698dcb8b9)
 
 ### Stable Diffusion 環境構築
 
@@ -40,6 +43,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [Stable Diffusionによる画像生成をGoogle Colaboratoryで実行する - Qiita](https://qiita.com/masaka_programming/items/65e3e05e7d4ab38f8a64)
     - [Google Colab で はじめる Stable Diffusion v1.4｜npaka｜note](https://note.com/npaka/n/ndd549d2ce556)
 - Local
+    - [Stable DiffusionをVSCode + Jupyter Notebookで動かす](https://zenn.dev/thetalemon/articles/ecd01b2f9552e6)
     - [hlky/stable-diffusion-webui: Stable Diffusion web UI](https://github.com/hlky/stable-diffusion-webui)
     - [cmdr2/stable-diffusion-ui: A simple way to install and use Stable Diffusion on your own computer. Provides a browser UI for generating images from text prompts and images. Just enter your text prompt, and see the generated image.](https://github.com/cmdr2/stable-diffusion-ui)
     - [【簡単】ローカル環境でStable Diffusionを実行する方法 | ジコログ](https://self-development.info/%E3%80%90%E7%B0%A1%E5%8D%98%E3%80%91%E3%83%AD%E3%83%BC%E3%82%AB%E3%83%AB%E7%92%B0%E5%A2%83%E3%81%A7stable-diffusion%E3%81%A7%E5%AE%9F%E8%A1%8C%E3%81%99%E3%82%8B%E6%96%B9%E6%B3%95/)
@@ -61,6 +65,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
         - [Intel製CPUでも画像生成AI「Stable Diffusion」を動かせる「stable_diffusion.openvino」が登場、誰でもダウンロード可能に - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-openvino/)
         - [Stable DiffusionをローカルのGPU無しのWindows PC(Intel CPU)で動かす方法](https://zenn.dev/karaage0703/articles/4901bf68536907)
 - Local : GUI
+    - [画像生成AI「Stable Diffusion」を4GBのGPUでも動作OK＆自分の絵柄を学習させるなどいろいろな機能を簡単にGoogle ColaboやWindowsで動かせる決定版「Stable Diffusion web UI(AUTOMATIC1111版)」インストール方法まとめ - GIGAZINE](https://gigazine.net/news/20220907-automatic1111-stable-diffusion-webui/)
     - [CPUだけで画像生成AI「Stable Diffusion」を動かせる環境をWindowsへ簡単にインストールできる「Stable Diffusion UI」を使ってみた - GIGAZINE](https://gigazine.net/news/20220905-stable-diffusion-ui/)
     - [画像生成AI「Stable Diffusion」の実行環境を無料でWindows上に構築できる「Stable Diffusion web UI」の導入方法まとめ - GIGAZINE](https://gigazine.net/news/20220904-stable-diffusion-webui/)
     - [無料で画像生成AI「Stable Diffusion」をWindowsに初心者でも簡単にインストールして使える＆img2imgにも対応した「Artroom Stable Diffusion」使い方まとめ - GIGAZINE](https://gigazine.net/news/20220902-artroom-stable-diffusion/)
@@ -75,6 +80,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [例のコードじゃMacbook(M1 pro) + stable diffusion の環境構築ができなかったので、修正点メモ](https://zenn.dev/hellohazime/articles/543fcaf862008b)
     - [stable diffusionをM1 Macで動かしてみる](https://zenn.dev/yuichkun/scraps/90f07177ced70f)
     - [M1 MacBook ProでStable Diffusionを動かすまでのメモ](https://zenn.dev/ktakayama/articles/6c627e0956f32c)
+- [Stable Diffusionのインストール手順書(GCP版)](https://zenn.dev/tfutada/articles/717b60a6e7961a)
 
 ### Stable Diffusion 検証・発展
 
@@ -127,6 +133,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ## ERNIE-ViLG
 
+- [中国製画像生成AI「ERNIE-ViLG」でブラウザからイラストを簡単に作れる「GUI Tool ERNIE-ViLG version」をGoogle Colabにインストールして動かす方法まとめ - GIGAZINE](https://gigazine.net/news/20220906-ernie-vilg-on-google-colab/)
 - [中国産の画像AI「ERNIE-ViLG」が“二次元キャラ”に強いと話題　新しいデモページ公開 - ITmedia NEWS](https://www.itmedia.co.jp/news/articles/2209/01/news140.html)
 
 ---
