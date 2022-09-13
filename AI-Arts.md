@@ -75,6 +75,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [--ULTIMATE GUI RETARD GUIDE--](https://rentry.org/GUItard)
     - [Stable Diffusion GRisk GUI 0.1 by GRisk](https://grisk.itch.io/stable-diffusion-gui)
 - Local : M1 Mac
+    - [好みの画像を生成できるAI「Stable Diffusion」をmacOS環境で超簡単に実行できる「Diffusion Bee」が登場したので使ってみた - GIGAZINE](https://gigazine.net/news/20220912-stable-diffusion-macos/)
     - [画像生成AI「Stable Diffusion」をM1搭載Macのローカル上で実行する方法 - GIGAZINE](https://gigazine.net/news/20220902-run-stable-diffusion-m1-macs-gpu/)
     - [M1 MacBook Proで Stable Diffusion を実行して KAWAII を生成しよう！](https://zenn.dev/ch3cooh/scraps/3b88e700a8077d)
     - [例のコードじゃMacbook(M1 pro) + stable diffusion の環境構築ができなかったので、修正点メモ](https://zenn.dev/hellohazime/articles/543fcaf862008b)
