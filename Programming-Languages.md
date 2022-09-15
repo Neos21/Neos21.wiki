@@ -1,0 +1,25 @@
+ちゃんとコードを書いてみたいと思っている言語一覧メモ。
+
+- Algol
+- Cobol
+- Common Lisp
+  - Clojure (JVM・.NET で動く)
+  - Scheme
+- Delphi
+- Elm
+- Erlang
+  - Elixir
+- Fortran
+- Haskell
+- Lua
+- OCaml
+  - F#
+- R
+- Smalltalk
+- Java 系
+  - Groovy
+  - Kotlin
+  - Scala
+- どこいった
+  - Dart (Flutter → JS)
+  - CoffeeScript
