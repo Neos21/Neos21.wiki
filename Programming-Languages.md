@@ -1,6 +1,10 @@
-少しは触ってみたいと思っている言語一覧メモ。
-
 - [ ] Algol
+- [ ] ASP.NET
+- [ ] Awk
+- [ ] BASIC
+- [ ] Brainfuck
+- [ ] Browserslist
+- [ ] CMake
 - [ ] Cobol
 - [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
     - [ ] Clojure (JVM・.NET で動く)
@@ -11,11 +15,22 @@
     - [ ] Elixir
 - [ ] Fortran
 - [ ] Haskell
+- [ ] Jupyter Notebook
+- [ ] Less
 - [ ] Lua
+- [ ] Objective-C
 - [ ] OCaml
     - [ ] F#
+- [ ] Pascal
+- [ ] Perl
 - [ ] R
+- [ ] Raku
+- [ ] Roff
+- [ ] SCSS
+- [ ] Sed
 - [ ] Smalltalk
+- [ ] VBA
+- [ ] Velocity Template Language
 - [x] [Vim Script](https://github.com/Neos21/practice-vim-script)
 - Java 系
     - [ ] Groovy
