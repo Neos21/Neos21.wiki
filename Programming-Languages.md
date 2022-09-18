@@ -1,25 +1,26 @@
-ちゃんとコードを書いてみたいと思っている言語一覧メモ。
+少しは触ってみたいと思っている言語一覧メモ。
 
-- Algol
-- Cobol
-- Common Lisp
-  - Clojure (JVM・.NET で動く)
-  - Scheme
-- Delphi
-- Elm
-- Erlang
-  - Elixir
-- Fortran
-- Haskell
-- Lua
-- OCaml
-  - F#
-- R
-- Smalltalk
+- [ ] Algol
+- [ ] Cobol
+- [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
+    - [ ] Clojure (JVM・.NET で動く)
+    - [ ] Scheme
+- [ ] Delphi
+- [ ] Elm
+- [ ] Erlang
+    - [ ] Elixir
+- [ ] Fortran
+- [ ] Haskell
+- [ ] Lua
+- [ ] OCaml
+    - [ ] F#
+- [ ] R
+- [ ] Smalltalk
+- [x] [Vim Script](https://github.com/Neos21/practice-vim-script)
 - Java 系
-  - Groovy
-  - Kotlin
-  - Scala
+    - [ ] Groovy
+    - [ ] Kotlin
+    - [ ] Scala
 - どこいった
-  - Dart (Flutter → JS)
-  - CoffeeScript
+    - [ ] Dart (Flutter → JS)
+    - [ ] CoffeeScript
