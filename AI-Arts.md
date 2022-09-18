@@ -54,6 +54,8 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
     - [--K-DIFFUSION RETARD GUIDE (GUI)--](https://rentry.org/kretard)
     - [Step 1: Download the NEW 1.4 model from https://drive.yerf.org/wl/?id=EBfTrmcCCUAGaQBXVIj5lJmEhjo...](https://rentry.org/retardsguide)
 - Local : Docker
+    - **[Stable Diffusion web UI (AUTOMATIC1111) の使い方｜npaka｜note](https://note.com/npaka/n/nc8b0e9a91d97)**
+    - [AbdBarho/stable-diffusion-webui-docker: Easy Docker setup for Stable Diffusion with user-friendly UI](https://github.com/AbdBarho/stable-diffusion-webui-docker)
     - [basujindal/stable-diffusion](https://github.com/basujindal/stable-diffusion)
     - [話題のStable DiffusionをDockerImageにしました - Qiita](https://qiita.com/skta/items/092f31eb60215b806e9c)
         - [skta3569/docker-sd: Stable Diffusionを動かすDockerImage](https://github.com/skta3569/docker-sd)
@@ -85,6 +87,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
 
 ### Stable Diffusion 検証・発展
 
+- [sd-concepts-library/yukkuri · Hugging Face](https://huggingface.co/sd-concepts-library/yukkuri)
 - [Stable Diffusion メモ(3): 絵の描けない人が顔ガチャを敢行する - jt_noSke's diary](https://jtnoske.hateblo.jp/entry/2022/08/30/215845)
 - [Stable Diffusion AIで指定範囲をテキストで指示して画像修復 inpainting - TeDokology](https://www.12-technology.com/2022/08/stable-diffusion-ai-inpainting.html?m=1)
 - [「この画像っぽい○○を生成」を画像生成AI「Stable Diffusion」で実現する技術が登場 - GIGAZINE](https://gigazine.net/news/20220830-stable-diffusion-textual-inversion/)
