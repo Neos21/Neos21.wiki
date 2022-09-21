@@ -10,6 +10,7 @@
     - [ ] Clojure (JVM・.NET で動く)
     - [ ] Scheme
     - [ ] **NewLisp**
+    - [ ] Emacs Lisp
 - [ ] Delphi
 - [ ] Elm
 - [ ] Erlang
