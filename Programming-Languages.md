@@ -1,14 +1,15 @@
 - [ ] Algol
+- [x] [AppleScript](https://github.com/Neos21/practice-applescript)
 - [ ] ASP.NET
+- [ ] **AutoHotKey**
 - [ ] Awk
 - [ ] BASIC
 - [ ] Brainfuck
-- [ ] Browserslist
-- [ ] CMake
 - [ ] Cobol
 - [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
     - [ ] Clojure (JVM・.NET で動く)
     - [ ] Scheme
+    - [ ] **NewLisp**
 - [ ] Delphi
 - [ ] Elm
 - [ ] Erlang
@@ -16,17 +17,17 @@
 - [ ] Fortran
 - [ ] Haskell
 - [ ] Jupyter Notebook
-- [ ] Less
 - [ ] Lua
+- [ ] **Makefile**
+    - [ ] CMake
 - [ ] Objective-C
 - [ ] OCaml
     - [ ] F#
 - [ ] Pascal
-- [ ] Perl
+- [ ] **Perl**
 - [ ] R
 - [ ] Raku
 - [ ] Roff
-- [ ] SCSS
 - [ ] Sed
 - [ ] Smalltalk
 - [ ] VBA
@@ -36,6 +37,11 @@
     - [ ] Groovy
     - [ ] Kotlin
     - [ ] Scala
-- どこいった
+- Front-End 系
     - [ ] Dart (Flutter → JS)
+    - [ ] Less
     - [ ] CoffeeScript
+    - [x] SCSS
+    - [x] Svelte
+- なし
+    - [x] ~Browserslist~
