@@ -43,8 +43,8 @@
     - [ ] Scala
 - Front-End 系
     - [ ] Dart (Flutter → JS)
-    - [ ] Less
-    - [ ] CoffeeScript
+    - [x] [Less](https://github.com/Neos21/practice-less)
+    - [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
     - [x] SCSS
     - [x] Svelte
 - なし
