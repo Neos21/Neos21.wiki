@@ -6,26 +6,36 @@
     - [ ] Raku
 - [ ] Awk
 - [ ] Sed
+- [ ] Astro
+- [ ] EJS
+- [ ] Handlebars
+- [ ] Pug
+- [ ] Twig
+- [ ] Haxe
 
 ---
 
-- [ ] Java 系
+- [ ] Java
     - [ ] Groovy
     - [ ] Kotlin
     - [ ] Scala
-- [ ] Lisp 系
+- [ ] Lisp
     - [ ] Scheme
     - [ ] NewLisp
     - [ ] Emacs Lisp
+- [ ] Agda
 - [ ] Algol
 - [ ] ASP.NET
 - [ ] BASIC
 - [ ] Bikeshed
 - [ ] Bison
 - [ ] Brainfuck
+- [ ] Classic ASP
 - [ ] Cobol
+- [ ] CodeQL
 - [ ] Coq
 - [ ] Crystal
+- [ ] Cuda
 - [ ] D
 - [ ] Dart (Flutter → JS)
 - [ ] Delphi
@@ -53,6 +63,7 @@
 - [ ] OpenEdge ABL
 - [ ] OpenSCAD
 - [ ] Pascal
+- [ ] PLpgSQL
 - [ ] Processing
 - [ ] Protocol Buffer
 - [ ] Puppet
@@ -68,6 +79,7 @@
 - [ ] VBA
 - [ ] Velocity Template Language
 - [ ] Verilog
+- [ ] XSLT
 - [x] [AppleScript](https://github.com/Neos21/practice-applescript)
 - [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
 - [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
