@@ -1,52 +1,79 @@
-- [ ] Algol
-- [x] [AppleScript](https://github.com/Neos21/practice-applescript)
-- [ ] ASP.NET
 - [ ] **AutoHotKey**
+- [ ] **Makefile**
+    - [ ] CMake
+- [ ] **Clojure**
+- [ ] **Perl**
+    - [ ] Raku
 - [ ] Awk
+- [ ] Sed
+
+---
+
+- [ ] Java 系
+    - [ ] Groovy
+    - [ ] Kotlin
+    - [ ] Scala
+- [ ] Lisp 系
+    - [ ] Scheme
+    - [ ] NewLisp
+    - [ ] Emacs Lisp
+- [ ] Algol
+- [ ] ASP.NET
 - [ ] BASIC
+- [ ] Bikeshed
+- [ ] Bison
 - [ ] Brainfuck
 - [ ] Cobol
-- [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
-    - [ ] Clojure (JVM・.NET で動く)
-    - [ ] Scheme
-    - [ ] **NewLisp**
-    - [ ] Emacs Lisp
+- [ ] Coq
+- [ ] Crystal
+- [ ] D
+- [ ] Dart (Flutter → JS)
 - [ ] Delphi
+- [ ] Eagle
 - [ ] Elm
 - [ ] Erlang
     - [ ] Elixir
 - [ ] Fortran
+- [ ] Gosu
 - [ ] Haskell
+- [ ] Idris
+- [ ] Jsonnet
 - [ ] Jupyter Notebook
+- [ ] KakouneScript
+- [ ] KiCad Layout
+- [ ] Lasso
+- [ ] Lean
+- [ ] LLVM
 - [ ] Lua
-- [ ] **Makefile**
-    - [ ] CMake
+- [ ] MATLAB
 - [ ] Objective-C
     - [ ] Objective-C++
 - [ ] OCaml
     - [ ] F#
+- [ ] OpenEdge ABL
+- [ ] OpenSCAD
 - [ ] Pascal
-- [ ] **Perl**
+- [ ] Processing
+- [ ] Protocol Buffer
+- [ ] Puppet
+- [ ] PureBasic
 - [ ] R
-- [ ] Raku
 - [ ] Roff
-- [ ] Sed
+- [ ] SaltStack
 - [ ] Smalltalk
+- [ ] Smarty
+- [ ] Starlark
+- [ ] TeX
+- [ ] TSQLL
 - [ ] VBA
 - [ ] Velocity Template Language
+- [ ] Verilog
+- [x] [AppleScript](https://github.com/Neos21/practice-applescript)
+- [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
+- [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
+- [x] [Less](https://github.com/Neos21/practice-less)
+- [x] SCSS
+- [x] Svelte
 - [x] [Vim Script](https://github.com/Neos21/practice-vim-script)
-
----
-
-- Java 系
-    - [ ] Groovy
-    - [ ] Kotlin
-    - [ ] Scala
-- Front-End 系
-    - [ ] Dart (Flutter → JS)
-    - [x] [Less](https://github.com/Neos21/practice-less)
-    - [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
-    - [x] SCSS
-    - [x] Svelte
-- なし
+- [x] なし
     - [x] ~Browserslist~
