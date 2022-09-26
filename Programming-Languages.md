@@ -6,6 +6,8 @@
     - [ ] Raku
 - [ ] Awk
 - [ ] Sed
+- [ ] VBA
+- [ ] Velocity Template Language
 - [ ] Astro
 - [ ] EJS
 - [ ] Handlebars
@@ -74,11 +76,10 @@
 - [ ] Smarty
 - [ ] Starlark
 - [ ] TeX
-- [ ] TSQLL
-- [ ] VBA
-- [ ] Velocity Template Language
+- [ ] TSQL
 - [ ] Verilog
 - [ ] XSLT
+- [x] [Algol 68 Genie](https://github.com/Neos21/practice-algol-68-genie)
 - [x] [AppleScript](https://github.com/Neos21/practice-applescript)
 - [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
 - [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
