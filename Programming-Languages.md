@@ -24,7 +24,6 @@
     - [ ] NewLisp
     - [ ] Emacs Lisp
 - [ ] Agda
-- [ ] Algol
 - [ ] ASP.NET
 - [ ] BASIC
 - [ ] Bikeshed
