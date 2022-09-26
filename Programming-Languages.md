@@ -2,7 +2,7 @@
 - [x] [Makefile](https://github.com/Neos21/practice-makefile)
     - [ ] CMake
 - [ ] **Clojure**
-- [ ] **Perl**
+- [x] [Perl](https://github.com/Neos21/practice-perl)
     - [ ] Raku
 - [ ] Awk
 - [ ] Sed
