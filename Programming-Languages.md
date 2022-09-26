@@ -1,4 +1,4 @@
-- [ ] **AutoHotKey**
+- [x] [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
 - [x] [Makefile](https://github.com/Neos21/practice-makefile)
     - [ ] CMake
 - [ ] **Clojure**
