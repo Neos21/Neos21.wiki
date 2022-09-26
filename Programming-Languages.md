@@ -1,5 +1,5 @@
 - [ ] **AutoHotKey**
-- [ ] **Makefile**
+- [x] [Makefile](https://github.com/Neos21/practice-makefile)
     - [ ] CMake
 - [ ] **Clojure**
 - [ ] **Perl**
