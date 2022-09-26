@@ -1,9 +1,5 @@
-- [x] [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
-- [x] [Makefile](https://github.com/Neos21/practice-makefile)
-    - [ ] CMake
 - [ ] **Clojure**
-- [x] [Perl](https://github.com/Neos21/practice-perl)
-    - [ ] Raku
+- [ ] Raku
 - [ ] Awk
 - [ ] Sed
 - [ ] VBA
@@ -81,9 +77,13 @@
 - [ ] XSLT
 - [x] [Algol 68 Genie](https://github.com/Neos21/practice-algol-68-genie)
 - [x] [AppleScript](https://github.com/Neos21/practice-applescript)
+- [x] [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
 - [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
 - [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
 - [x] [Less](https://github.com/Neos21/practice-less)
+- [x] [Makefile](https://github.com/Neos21/practice-makefile)
+    - [x] [CMake](https://github.com/Neos21/practice-cmake/tree/master/hello-world)
+- [x] [Perl](https://github.com/Neos21/practice-perl)
 - [x] SCSS
 - [x] Svelte
 - [x] [Vim Script](https://github.com/Neos21/practice-vim-script)
