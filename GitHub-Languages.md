@@ -11,6 +11,9 @@ GitHub で認識するプログラミング言語の一覧。
 document.getElementById('search_language').querySelectorAll('optgroup').forEach(optgroup => console.log(optgroup.textContent.trim()));
 ```
 
+- 言語を指定してリポジトリ検索
+    - `https://github.com/search?type=Repositories&l=【言語名】&q=【適当な検索文字列】`
+
 ## Popular
 
 ```
