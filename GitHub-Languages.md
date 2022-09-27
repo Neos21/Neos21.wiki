@@ -2,7 +2,12 @@ GitHub で認識するプログラミング言語の一覧。
 
 [GitHub Advanced Search](https://github.com/search/advanced) ページにて、「Written in this language」セレクトボックスの中身を参照して列挙。
 
+言語定義一覧は Linguist な模様。
+
+- [linguist/languages.yml at master · github/linguist](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)
+
 ```javascript
+// Bookmarklet
 document.getElementById('search_language').querySelectorAll('optgroup').forEach(optgroup => console.log(optgroup.textContent.trim()));
 ```
 
