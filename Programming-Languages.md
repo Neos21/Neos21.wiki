@@ -1,11 +1,8 @@
-- [ ] **Clojure**
 - [ ] Awk
 - [ ] Sed
 - [ ] VBA
 - [ ] Velocity Template Language
 - [ ] Astro
-- [x] [EJS](https://github.com/Neos21/practice-ejs)
-- [x] [Haml](https://github.com/Neos21/practice-haml)
 - [ ] Handlebars
 - [ ] Pug
 - [ ] Twig
@@ -79,8 +76,11 @@
 - [x] [Algol 68 Genie](https://github.com/Neos21/practice-algol-68-genie)
 - [x] [AppleScript](https://github.com/Neos21/practice-applescript)
 - [x] [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
+- [x] [Clojure](https://github.com/Neos21/practice-clojure)
 - [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
 - [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
+- [x] [EJS](https://github.com/Neos21/practice-ejs)
+- [x] [Haml](https://github.com/Neos21/practice-haml)
 - [x] [Less](https://github.com/Neos21/practice-less)
 - [x] [Makefile](https://github.com/Neos21/practice-makefile)
     - [x] [CMake](https://github.com/Neos21/practice-cmake/tree/master/hello-world)
