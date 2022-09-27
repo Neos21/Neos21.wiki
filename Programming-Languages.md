@@ -10,7 +10,6 @@
     1. TSV
     1. Markdown
     1. XML
-1. VBA
 1. Velocity Template Language
 1. Astro
 1. Handlebars
@@ -128,6 +127,7 @@
 1. [Svelte](https://github.com/Neos21/practice-svelte)
 1. [Swift](https://github.com/Neos21/multi-cam)
 1. [TypeScript](https://github.com/Neos21/angular-utilities)
+1. [VBA](https://github.com/Neos21/open-excel-with-password-vba)
 1. [VBScript](https://github.com/Neos21/unlock-excel-book-password)
 1. [Vim Script](https://github.com/Neos21/practice-vim-script)
 1. [Vue](https://github.com/Neos21/list-repos)
