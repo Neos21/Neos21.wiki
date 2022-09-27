@@ -1,130 +1,138 @@
-# To Learn (High Priority)
+# [ ] To Learn (High Priority)
 
-- [ ] VBA
-- [ ] Velocity Template Language
-- [ ] Astro
-- [ ] Handlebars
-- [ ] Pug
-- [ ] Twig
-- [ ] Haxe
-- [ ] Fortran
-- [ ] Haskell
-- [ ] Jupyter Notebook
-- [ ] Lua
-- [ ] Pascal
-- [ ] Smalltalk
-- [ ] Groovy
-- [ ] Kotlin
-- [ ] Scala
-- [ ] Scheme
-- [ ] NewLisp
-- [ ] Emacs Lisp
-
-
-# To Learn (Others)
-
-- [ ] Agda
-- [ ] ASP.NET
-- [ ] Assembly
-- [ ] BASIC
-- [ ] Bikeshed
-- [ ] Bison
-- [ ] Brainfuck
-- [ ] Classic ASP
-- [ ] Cobol
-- [ ] CodeQL
-- [ ] Coq
-- [ ] Crystal
-- [ ] Cuda
-- [ ] D
-- [ ] Dart (Flutter → JS)
-- [ ] Delphi
-- [ ] Eagle
-- [ ] Elm
-- [ ] Erlang
-- [ ] Elixir
-- [ ] Gosu
-- [ ] Idris
-- [ ] Jsonnet
-- [ ] KakouneScript
-- [ ] KiCad Layout
-- [ ] Lasso
-- [ ] Lean
-- [ ] LLVM
-- [ ] MATLAB
-- [ ] Objective-C
-- [ ] Objective-C++
-- [ ] OCaml
-- [ ] F#
-- [ ] OpenEdge ABL
-- [ ] OpenSCAD
-- [ ] PLpgSQL
-- [ ] Processing
-- [ ] Protocol Buffer
-- [ ] Puppet
-- [ ] PureBasic
-- [ ] R
-- [ ] Raku
-- [ ] Rich Text Format
-- [ ] Roff
-- [ ] SaltStack
-- [ ] Smarty
-- [ ] Starlark
-- [ ] TeX
-- [ ] TSQL
-- [ ] Verilog
-- [ ] XSLT
+1. VBA
+1. Velocity Template Language
+1. Astro
+1. Handlebars
+1. Pug
+1. Twig
+1. Haxe
+1. Fortran
+1. Haskell
+1. Jupyter Notebook
+1. Lua
+1. Pascal
+1. Smalltalk
+1. Groovy
+1. Kotlin
+1. Scala
+1. Scheme
+1. NewLisp
+1. Emacs Lisp
 
 
-# Learned
+# [ ] To Learn (Others)
 
-- [x] [AppleScript](https://github.com/Neos21/practice-applescript)
-- [x] [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
-- [x] [Awk](https://github.com/Neos21/practice-awk)
-- [x] [Batchfile (Windows Batch)](https://github.com/Neos21/m3u8-to-mp4)
-- [x] [C](https://github.com/Neos21/c-cowsay)
-- [x] [C#](https://github.com/Neos21/poc-yukkuri-cli)
-- [x] [C++](https://github.com/Neos21/practice-cpp)
-- [x] [Clojure](https://github.com/Neos21/practice-clojure)
-- [x] [CMake](https://github.com/Neos21/practice-cmake)
-- [x] [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
-- [x] [Common Lisp](https://github.com/Neos21/practice-common-lisp)
-- [x] [CSS](https://github.com/Neos21/neos-normalize)
-- [x] [Dockerfile](https://github.com/Neos21/docker-oci-cli)
-- [x] [EJS](https://github.com/Neos21/practice-ejs)
-- [x] [Go](https://github.com/Neos21/practice-go-lang)
-- [x] [Haml](https://github.com/Neos21/practice-haml)
-- [x] [HCL](https://github.com/Neos21/boilerplate-terraform-private-oke-cluster-with-bastion)
-- [x] [HTML](https://github.com/Neos21/webrtc-video-chat)
-- [x] [Java](https://github.com/Neos21/practice-javafx-opencv)
-- [x] [JavaScript](https://github.com/Neos21/req-cmd)
-- [x] [Less](https://github.com/Neos21/practice-less)
-- [x] [Makefile](https://github.com/Neos21/practice-makefile)
-- [x] [Perl](https://github.com/Neos21/practice-perl)
-- [x] [PHP](https://github.com/Neos21/solilog)
-- [x] [PowerShell](https://github.com/Neos21/simple-toast)
-- [x] [Python](https://github.com/Neos21/neos-python-note)
-- [x] [Riot](https://github.com/Neos21/practice-riot)
-- [x] [Ruby](https://github.com/Neos21/neos-ruby-bookmarks)
-- [x] [Rust](https://github.com/Neos21/practice-wasm-rust)
-- [x] [Sass](https://github.com/Neos21/dotfiles.github.com)
-- [x] [SCSS](https://github.com/Neos21/bootstrap3-glyphicons)
-- [x] [Sed](https://github.com/Neos21/practice-sed)
-- [x] [Shell](https://github.com/Neos21/gh-contributions)
-- [x] [Svelte](https://github.com/Neos21/practice-svelte)
-- [x] [Swift](https://github.com/Neos21/multi-cam)
-- [x] [TypeScript](https://github.com/Neos21/angular-utilities)
-- [x] [VBScript](https://github.com/Neos21/unlock-excel-book-password)
-- [x] [Vim Script](https://github.com/Neos21/practice-vim-script)
-- [x] [Vue](https://github.com/Neos21/list-repos)
-- [x] [Zig](https://github.com/Neos21/practice-zig)
+1. Agda
+1. ASP.NET
+1. Assembly
+1. BASIC
+1. Bikeshed
+1. Bison
+1. Brainfuck
+1. Classic ASP
+1. Cobol
+1. CodeQL
+1. Coq
+1. Crystal
+1. Cuda
+1. D
+1. Dart (Flutter → JS)
+1. Delphi
+1. Eagle
+1. Elm
+1. Erlang
+1. Elixir
+1. Gosu
+1. Idris
+1. Jsonnet
+1. KakouneScript
+1. KiCad Layout
+1. Lasso
+1. Lean
+1. LLVM
+1. MATLAB
+1. Objective-C
+1. Objective-C++
+1. OCaml
+1. F#
+1. OpenEdge ABL
+1. OpenSCAD
+1. PLpgSQL
+1. Processing
+1. Protocol Buffer
+1. Puppet
+1. PureBasic
+1. R
+1. Raku
+1. Rich Text Format
+1. Roff
+1. SaltStack
+1. Smarty
+1. SourcePawn
+1. Starlark
+1. TeX
+1. TSQL
+1. Verilog
+1. Visual Basic .NET
+1. XC
+1. XS
+1. XSLT
 
 
-# Learned (Not Marked)
+# [x] Learned
 
-1. [x] [Algol 68 Genie](https://github.com/Neos21/practice-algol-68-genie)
-1. [x] [Browserslist](https://github.com/Neos21/practice-browserslist)
-1. [x] [Excel](https://github.com/Neos21/document-templates)
-1. [x] [HTA](https://github.com/Neos21/hta-memo)
-1. [x] [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
-1. [x] [UML](https://github.com/Neos21/practice-node-uml)
+1. [AppleScript](https://github.com/Neos21/practice-applescript)
+1. [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
+1. [Awk](https://github.com/Neos21/practice-awk)
+1. [Batchfile (Windows Batch)](https://github.com/Neos21/m3u8-to-mp4)
+1. [C](https://github.com/Neos21/c-cowsay)
+1. [C#](https://github.com/Neos21/poc-yukkuri-cli)
+1. [C++](https://github.com/Neos21/practice-cpp)
+1. [Clojure](https://github.com/Neos21/practice-clojure)
+1. [CMake](https://github.com/Neos21/practice-cmake)
+1. [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
+1. [Common Lisp](https://github.com/Neos21/practice-common-lisp)
+1. [CSS](https://github.com/Neos21/neos-normalize)
+1. [Dockerfile](https://github.com/Neos21/docker-oci-cli)
+1. [EJS](https://github.com/Neos21/practice-ejs)
+1. [Go](https://github.com/Neos21/practice-go-lang)
+1. [Haml](https://github.com/Neos21/practice-haml)
+1. [HCL](https://github.com/Neos21/boilerplate-terraform-private-oke-cluster-with-bastion)
+1. [HTML](https://github.com/Neos21/webrtc-video-chat)
+1. [Java](https://github.com/Neos21/practice-javafx-opencv)
+1. [JavaScript](https://github.com/Neos21/req-cmd)
+1. [Less](https://github.com/Neos21/practice-less)
+1. [Makefile](https://github.com/Neos21/practice-makefile)
+1. [Perl](https://github.com/Neos21/practice-perl)
+1. [PHP](https://github.com/Neos21/solilog)
+1. [PowerShell](https://github.com/Neos21/simple-toast)
+1. [Python](https://github.com/Neos21/neos-python-note)
+1. [Riot](https://github.com/Neos21/practice-riot)
+1. [Ruby](https://github.com/Neos21/neos-ruby-bookmarks)
+1. [Rust](https://github.com/Neos21/practice-wasm-rust)
+1. [Sass](https://github.com/Neos21/dotfiles.github.com)
+1. [SCSS](https://github.com/Neos21/bootstrap3-glyphicons)
+1. [Sed](https://github.com/Neos21/practice-sed)
+1. [Shell](https://github.com/Neos21/gh-contributions)
+1. [Svelte](https://github.com/Neos21/practice-svelte)
+1. [Swift](https://github.com/Neos21/multi-cam)
+1. [TypeScript](https://github.com/Neos21/angular-utilities)
+1. [VBScript](https://github.com/Neos21/unlock-excel-book-password)
+1. [Vim Script](https://github.com/Neos21/practice-vim-script)
+1. [Vue](https://github.com/Neos21/list-repos)
+1. [Zig](https://github.com/Neos21/practice-zig)
+
+
+# [x] Learned (Not Marked)
+
+1. [Algol 68 Genie](https://github.com/Neos21/practice-algol-68-genie)
+1. [Browserslist](https://github.com/Neos21/practice-browserslist)
+1. CSV
+1. [Excel](https://github.com/Neos21/document-templates)
+1. [HTA](https://github.com/Neos21/hta-memo)
+1. [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
+1. Markdown
+1. TSV
+1. [UML](https://github.com/Neos21/practice-node-uml)
+1. XML
