@@ -1,6 +1,7 @@
 # [ ] To Learn (High Priority)
 
 1. CSV
+1. TSV
 1. Markdown
 1. XML
 1. VBA
@@ -134,5 +135,4 @@
 1. [Excel](https://github.com/Neos21/document-templates)
 1. [HTA](https://github.com/Neos21/hta-memo)
 1. [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
-1. TSV
 1. [UML](https://github.com/Neos21/practice-node-uml)
