@@ -1,5 +1,8 @@
 # [ ] To Learn (High Priority)
 
+1. CSV
+1. Markdown
+1. XML
 1. VBA
 1. Velocity Template Language
 1. Astro
@@ -128,11 +131,8 @@
 
 1. [Algol 68 Genie](https://github.com/Neos21/practice-algol-68-genie)
 1. [Browserslist](https://github.com/Neos21/practice-browserslist)
-1. CSV
 1. [Excel](https://github.com/Neos21/document-templates)
 1. [HTA](https://github.com/Neos21/hta-memo)
 1. [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
-1. Markdown
 1. TSV
 1. [UML](https://github.com/Neos21/practice-node-uml)
-1. XML
