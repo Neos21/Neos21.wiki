@@ -5,7 +5,8 @@
 - [ ] VBA
 - [ ] Velocity Template Language
 - [ ] Astro
-- [ ] EJS
+- [x] [EJS](https://github.com/Neos21/practice-ejs)
+- [x] [Haml](https://github.com/Neos21/practice-haml)
 - [ ] Handlebars
 - [ ] Pug
 - [ ] Twig
