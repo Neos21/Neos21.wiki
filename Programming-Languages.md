@@ -3,9 +3,6 @@
 # [ ] To Learn (High Priority)
 
 1. (Linguist)
-    1. [Browserslist](https://github.com/Neos21/practice-browserslist)
-    1. [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
-    1. [PlantUML](https://github.com/Neos21/practice-node-uml)
     1. CSV
     1. TSV
     1. Markdown
@@ -95,6 +92,7 @@
 1. [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
 1. [Awk](https://github.com/Neos21/practice-awk)
 1. [Batchfile (Windows Batch)](https://github.com/Neos21/m3u8-to-mp4)
+1. [Browserslist](https://github.com/Neos21/practice-browserslist)
 1. [C](https://github.com/Neos21/c-cowsay)
 1. [C#](https://github.com/Neos21/poc-yukkuri-cli)
 1. [C++](https://github.com/Neos21/practice-cpp)
@@ -111,10 +109,12 @@
 1. [HTML](https://github.com/Neos21/webrtc-video-chat)
 1. [Java](https://github.com/Neos21/practice-javafx-opencv)
 1. [JavaScript](https://github.com/Neos21/req-cmd)
+1. [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
 1. [Less](https://github.com/Neos21/practice-less)
 1. [Makefile](https://github.com/Neos21/practice-makefile)
 1. [Perl](https://github.com/Neos21/practice-perl)
 1. [PHP](https://github.com/Neos21/solilog)
+1. [PlantUML](https://github.com/Neos21/practice-node-uml)
 1. [PowerShell](https://github.com/Neos21/simple-toast)
 1. [Python](https://github.com/Neos21/neos-python-note)
 1. [Riot](https://github.com/Neos21/practice-riot)
