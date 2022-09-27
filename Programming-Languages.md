@@ -84,8 +84,8 @@
 - [x] [Makefile](https://github.com/Neos21/practice-makefile)
     - [x] [CMake](https://github.com/Neos21/practice-cmake/tree/master/hello-world)
 - [x] [Perl](https://github.com/Neos21/practice-perl)
-- [x] [SCSS](https://github.com/Neos21/bootstrap3-glyphic
-- [x] [Sed](https://github.com/Neos21/practice-sed)ons)
+- [x] [SCSS](https://github.com/Neos21/bootstrap3-glyphicons)
+- [x] [Sed](https://github.com/Neos21/practice-sed)
 - [x] [Svelte](https://github.com/Neos21/practice-svelte)
 - [x] [Vim Script](https://github.com/Neos21/practice-vim-script)
 - [x] なし
