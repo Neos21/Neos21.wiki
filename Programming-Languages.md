@@ -1,5 +1,4 @@
 - [ ] **Clojure**
-- [ ] Raku
 - [ ] Awk
 - [ ] Sed
 - [ ] VBA
@@ -11,6 +10,12 @@
 - [ ] Pug
 - [ ] Twig
 - [ ] Haxe
+- [ ] Fortran
+- [ ] Haskell
+- [ ] Jupyter Notebook
+- [ ] Lua
+- [ ] Pascal
+- [ ] Smalltalk
 
 ---
 
@@ -41,18 +46,14 @@
 - [ ] Elm
 - [ ] Erlang
     - [ ] Elixir
-- [ ] Fortran
 - [ ] Gosu
-- [ ] Haskell
 - [ ] Idris
 - [ ] Jsonnet
-- [ ] Jupyter Notebook
 - [ ] KakouneScript
 - [ ] KiCad Layout
 - [ ] Lasso
 - [ ] Lean
 - [ ] LLVM
-- [ ] Lua
 - [ ] MATLAB
 - [ ] Objective-C
     - [ ] Objective-C++
@@ -60,16 +61,15 @@
     - [ ] F#
 - [ ] OpenEdge ABL
 - [ ] OpenSCAD
-- [ ] Pascal
 - [ ] PLpgSQL
 - [ ] Processing
 - [ ] Protocol Buffer
 - [ ] Puppet
 - [ ] PureBasic
 - [ ] R
+- [ ] Raku
 - [ ] Roff
 - [ ] SaltStack
-- [ ] Smalltalk
 - [ ] Smarty
 - [ ] Starlark
 - [ ] TeX
@@ -85,8 +85,8 @@
 - [x] [Makefile](https://github.com/Neos21/practice-makefile)
     - [x] [CMake](https://github.com/Neos21/practice-cmake/tree/master/hello-world)
 - [x] [Perl](https://github.com/Neos21/practice-perl)
-- [x] SCSS
-- [x] Svelte
+- [x] [SCSS](https://github.com/Neos21/bootstrap3-glyphicons)
+- [x] [Svelte](https://github.com/Neos21/practice-svelte)
 - [x] [Vim Script](https://github.com/Neos21/practice-vim-script)
 - [x] なし
     - [x] ~Browserslist~
