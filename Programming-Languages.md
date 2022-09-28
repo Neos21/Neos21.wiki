@@ -4,7 +4,7 @@
       $ yq -j eval ./languages.yml > ./languages.json
       $ jq -r 'keys[]' ./languages.json > ./linguist.txt
       ```
-- Add Counters And ToC Links Bookmarklet
+- Add Counters And ToC Links [Bookmarklet](https://neos21.github.io/bookmarkletify/)
     - ```javascript
       javascript:(() => {
         let total = 0;
