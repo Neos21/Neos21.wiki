@@ -8,7 +8,7 @@
 1. Velocity Template Language
 1. Astro
 1. [Handlebars](https://github.com/Neos21/practice-handlebars)
-1. Pug
+1. [Pug](https://github.com/Neos21/practice-pug)
 1. Twig
 1. Haxe
 1. Fortran
