@@ -2,13 +2,12 @@
 
 # [ ] To Learn (High Priority)
 
-1. (Linguist)
-    1. CSV
-    1. TSV
-    1. XML
+1. CSV (Linguist)
+1. TSV (Linguist)
+1. XML (Linguist)
 1. Velocity Template Language
 1. Astro
-1. Handlebars
+1. [Handlebars](https://github.com/Neos21/practice-handlebars)
 1. Pug
 1. Twig
 1. Haxe
