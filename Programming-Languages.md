@@ -4,6 +4,23 @@
       $ yq -j eval ./languages.yml > ./languages.json
       $ jq -r 'keys[]' ./languages.json > ./linguist.txt
       ```
+- Add Counters And ToC Links Bookmarklet
+    - ```javascript
+      javascript:(() => {
+        let total = 0;
+        const links = [...document.querySelectorAll('#wiki-body h1')].map(h1 => {
+          const count = h1.nextElementSibling.children.length;
+          total += count;
+          h1.innerHTML += `<small> ... ${count}</small>`;
+          const linkId = h1.querySelector('a').href;
+          return `<li><a href="${linkId}">${h1.textContent}</a></li>`;
+        });
+        document.querySelector('#wiki-body h1').previousElementSibling.insertAdjacentHTML('afterend', `<ul>
+          <li><strong>Total : ${total}</strong></li>
+          ${links.join('')}
+        </ul>`);
+      })();
+      ```
 
 
 # [ ] To Learn (High Priority)
