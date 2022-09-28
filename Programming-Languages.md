@@ -103,7 +103,7 @@
 1. [EJS](https://github.com/Neos21/practice-ejs)
 1. [Go](https://github.com/Neos21/practice-go-lang)
 1. [Haml](https://github.com/Neos21/practice-haml)
-1. [HCL](https://github.com/Neos21/boilerplate-terraform-private-oke-cluster-with-bastion) (Terraform)
+1. [HCL (Terraform)](https://github.com/Neos21/boilerplate-terraform-private-oke-cluster-with-bastion)
 1. [HTML](https://github.com/Neos21/webrtc-video-chat) : [HTA](https://github.com/Neos21/hta-memo)
 1. [Java](https://github.com/Neos21/practice-javafx-opencv)
 1. [JavaScript](https://github.com/Neos21/req-cmd) : [Browser ECMAScript](https://github.com/Neos21/bookmarklets) ・ [Node.js](https://github.com/Neos21/simple-notify) ・ [Deno](https://github.com/Neos21/google-translator)
