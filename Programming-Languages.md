@@ -1,4 +1,5 @@
 - [Repositories](https://github.com/Neos21?tab=repositories) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21)
+- <https://github.com/search?type=Repositories&l=LANGUAGE-NAME&q=KEYWORD>
 - [linguist/languages.yml](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml)
     - ```bash
       $ wget https://raw.githubusercontent.com/github/linguist/master/lib/linguist/languages.yml
