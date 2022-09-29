@@ -6,19 +6,14 @@
       ```
 - Add Counters And ToC Links [Bookmarklet](https://neos21.github.io/bookmarkletify/)
     - ```javascript
-      javascript:(() => {
-        let total = 0;
-        const links = [...document.querySelectorAll('#wiki-body h1')].map(h1 => {
-          const count = h1.nextElementSibling.children.length;
+      javascript:((total = 0, elems = [...document.querySelectorAll('#wiki-body h1')], count, links) => {
+        links = elems.map(h1 => {
+          count = h1.nextElementSibling.children.length;
           total += count;
-          h1.innerHTML += `<small> ... ${count}</small>`;
-          const linkId = h1.querySelector('a').href;
-          return `<li><a href="${linkId}">${h1.textContent}</a></li>`;
+          h1.innerHTML += ` ... ${count}`;
+          return `<li><a href="${h1.querySelector('a').href}">${h1.textContent}</a></li>`;
         });
-        document.querySelector('#wiki-body h1').previousElementSibling.insertAdjacentHTML('afterend', `<ul>
-          <li><strong>Total : ${total}</strong></li>
-          ${links.join('')}
-        </ul>`);
+        elems[0].previousElementSibling.insertAdjacentHTML('afterend', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul>`);
       })();
       ```
 
