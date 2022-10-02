@@ -113,7 +113,6 @@
 1. SSH Config
 1. SVG
 1. SaltStack
-1. Scala
 1. Scaml
 1. Scheme
 1. Smalltalk
@@ -138,7 +137,6 @@
 1. cURL Config
 1. dircolors
 1. fish
-1. jq
 1. robots.txt
 
 
@@ -681,6 +679,7 @@
 1. [Rust](https://github.com/Neos21/practice-wasm-rust)
 1. [Sass](https://github.com/Neos21/dotfiles.github.com)
 1. [SCSS](https://github.com/Neos21/bootstrap3-glyphicons)
+1. [Scala](https://github.com/Neos21/practice-scala)
 1. [Sed](https://github.com/Neos21/practice-sed)
 1. [Shell (Bash)](https://github.com/Neos21/gh-contributions)
 1. [Svelte](https://github.com/Neos21/practice-svelte) : [Sapper](https://github.com/Neos21/practice-sapper)
@@ -692,6 +691,7 @@
 1. [Vim Script](https://github.com/Neos21/practice-vim-script)
 1. [Vue](https://github.com/Neos21/list-repos)
 1. [Zig](https://github.com/Neos21/practice-zig)
+1. [jq](https://github.com/Neos21/practice-jq)
 
 
 # [x] Learned (Not Marked)
