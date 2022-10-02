@@ -128,7 +128,6 @@
 1. Velocity Template Language
 1. Vim Help File
 1. Vim Snippet
-1. Visual Basic .NET
 1. WebAssembly
 1. Wget Config
 1. XML
@@ -688,6 +687,7 @@
 1. [TypeScript](https://github.com/Neos21/boilerplate-typescript-express) : [Angular](https://github.com/Neos21/angular-utilities) ・ [React](https://github.com/Neos21/nemui-gacha-js)
 1. [VBA](https://github.com/Neos21/open-excel-with-password-vba)
 1. [VBScript](https://github.com/Neos21/unlock-excel-book-password)
+1. [Visual Basic .NET](https://github.com/Neos21/practice-vb-dotnet)
 1. [Vim Script](https://github.com/Neos21/practice-vim-script)
 1. [Vue](https://github.com/Neos21/list-repos)
 1. [Zig](https://github.com/Neos21/practice-zig)
