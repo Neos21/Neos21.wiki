@@ -22,7 +22,6 @@
 
 # [ ] To Learn (High Priority)
 
-1. Ant Build System
 1. Assembly
 1. Astro
 1. COBOL
@@ -641,6 +640,7 @@
 
 # [x] Learned
 
+1. [Ant Build System](https://github.com/Neos21/legacy-of-ant)
 1. [AppleScript](https://github.com/Neos21/practice-applescript)
 1. [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
 1. [Awk](https://github.com/Neos21/practice-awk)
