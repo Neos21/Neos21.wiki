@@ -701,13 +701,13 @@
 1. `#64b970` [sed](https://github.com/Neos21/practice-sed)
 
 
-## [x] Learned (No Colours)
+# [x] Learned (No Colours)
 
 1. [HCL](https://github.com/Neos21/boilerplate-terraform-private-oke-cluster-with-bastion) : (Terraform)
 1. [PlantUML](https://github.com/Neos21/practice-node-uml)
 
 
-# [x] Learned (Not Marked)
+## [x] Learned (Not Marked)
 
 1. [Algol 68 Genie](https://github.com/Neos21/practice-algol-68-genie)
 1. [Excel](https://github.com/Neos21/document-templates)
