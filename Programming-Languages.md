@@ -1,4 +1,4 @@
-- [Repositories](https://github.com/Neos21?tab=repositories) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21)
+- **[Repositories](https://github.com/Neos21?tab=repositories) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21)**
 - <https://github.com/search?type=Repositories&l=LANGUAGE-NAME&q=KEYWORD>
 - [linguist/languages.yml](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml) … 662 (2022-10-03)
     - ```bash
@@ -8,14 +8,23 @@
       ```
 - Add Counters And ToC Links [Bookmarklet](https://neos21.github.io/bookmarkletify/)
     - ```javascript
-      javascript:((total = 0, elems = [...document.querySelectorAll('#wiki-body h1')], count, links) => {
-        links = elems.map(h1 => {
-          count = h1.nextElementSibling.children.length;
+      javascript:((total = 0, h1s = [...document.querySelectorAll('#wiki-body h1')], lis, count, links, code) => {
+        links = h1s.map(h1 => {
+          lis = [...h1.nextElementSibling.children];
+          // Count
+          count = lis.length;
           total += count;
           h1.innerHTML += ` ... ${count}`;
+          // Colour Icon
+          lis.forEach(li => {
+            code = li.querySelector('code');
+            if(code) code.outerHTML = `<span class="colour-icon" style="background:${code.textContent}"></span>`;
+          });
+          // Link List
           return `<li><a href="${h1.querySelector('a').href}">${h1.textContent}</a></li>`;
         });
-        elems[0].previousElementSibling.insertAdjacentHTML('afterend', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul>`);
+        // Insert Link List And Colour Icon CSS
+        h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.colour-icon{display:inline-block;width:10px;height:10px;border-radius:50%}</style>`);
       })();
       ```
 
