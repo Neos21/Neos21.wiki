@@ -501,7 +501,6 @@
 1. `#b0b77e` ooc
 1. `#0040cd` q
 1. `#141414` reStructuredText
-1. `#64b970` sed
 1. `#42f1f4` wdl
 1. `#7582d1` wisp
 1. `#403a40` xBase
@@ -543,7 +542,6 @@
 1. Gettext Catalog
 1. Glyph Bitmap Distribution Format
 1. Graph Modeling Language
-1. HCL
 1. HyPhy
 1. IRC log
 1. Inform 7
@@ -585,7 +583,6 @@
 1. Parrot Internal Representation
 1. Pic
 1. Pickle
-1. PlantUML
 1. Pod
 1. Pod 6
 1. Pony
