@@ -650,7 +650,7 @@
 
 1. `#a9157e` [Ant Build System](https://github.com/Neos21/legacy-of-ant)
 1. `#101f1f` [AppleScript](https://github.com/Neos21/practice-applescript)
-1. `#6594b9` [AutoHotKey](https://github.com/Neos21/practice-autohotkey)
+1. `#6594b9` [AutoHotkey](https://github.com/Neos21/practice-autohotkey)
 1. `#c30e9b` [Awk](https://github.com/Neos21/practice-awk)
 1. `#c1f12e` [Batchfile](https://github.com/Neos21/m3u8-to-mp4) : (Windows Command Prompt)
 1. `#ffd539` [Browserslist](https://github.com/Neos21/practice-browserslist)
