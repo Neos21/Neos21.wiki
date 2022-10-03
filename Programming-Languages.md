@@ -45,7 +45,6 @@
 1. `#0d597f` Alpine Abuild
 1. `#a89663` Altium Designer
 1. `#c7d7dc` AngelScript
-1. `#a9157e` Ant Build System
 1. `#ff269e` Antlers
 1. `#d12127` ApacheConf
 1. `#1797c0` Apex
@@ -351,7 +350,6 @@
 1. `#dc3a0c` PostCSS
 1. `#da291c` PostScript
 1. `#8f0f8d` PowerBuilder
-1. `#012456` PowerShell
 1. `#0c344b` Prisma
 1. `#0096d8` Processing
 1. `#3b2f63` Procfile
