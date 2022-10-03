@@ -24,7 +24,7 @@
           return `<li><a href="${h1.querySelector('a').href}">${h1.textContent}</a></li>`;
         });
         // Insert Link List And Colour Icon CSS
-        h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.colour-icon{display:inline-block;width:10px;height:10px;border-radius:50%}</style>`);
+        h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.colour-icon{display:inline-block;width:10px;height:10px;border-radius:50%}li strong{color:#f00}</style>`);
       })();
       ```
 
