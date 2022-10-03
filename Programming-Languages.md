@@ -43,9 +43,9 @@
 1. `#9dc3ff` ANTLR
 1. `#2acca8` API Blueprint
 1. `#5a8164` APL
-1. `#9400ff` ASP.NET
+1. `#9400ff` **ASP.NET**
 1. `#1ac620` ATS
-1. `#882b0f` ActionScript
+1. `#882b0f` **ActionScript**
 1. `#02f88c` Ada
 1. `#800000` Adblock Filter List
 1. `#fa0f00` Adobe Font Metrics
@@ -55,19 +55,19 @@
 1. `#a89663` Altium Designer
 1. `#c7d7dc` AngelScript
 1. `#ff269e` Antlers
-1. `#d12127` ApacheConf
+1. `#d12127` **ApacheConf**
 1. `#1797c0` Apex
 1. `#0b3d91` Apollo Guidance Computer
 1. `#aa2afe` Arc
-1. `#73a0c5` AsciiDoc
+1. `#73a0c5` **AsciiDoc**
 1. `#a957b0` AspectJ
-1. `#6e4c13` Assembly
-1. `#ff5a03` Astro
+1. `#6e4c13` **Assembly**
+1. `#ff5a03` **Astro**
 1. `#ff0000` Asymptote
 1. `#9cc134` Augeas
 1. `#1c3552` AutoIt
 1. `#0040ff` Avro IDL
-1. `#ff0000` BASIC
+1. `#ff0000` **BASIC**
 1. `#ff5000` Ballerina
 1. `#a52f4e` Beef
 1. `#15a13c` Berry
@@ -82,14 +82,14 @@
 1. `#12223c` Bluespec
 1. `#d4bec1` Boo
 1. `#c80fa0` Boogie
-1. `#2f2530` Brainfuck
+1. `#2f2530` **Brainfuck**
 1. `#66aabb` BrighterScript
 1. `#662d91` Brightscript
 1. `#0092d1` CAP CDS
 1. `#00a300` CLIPS
 1. `#f1a42b` COLLADA
 1. `#244776` CSON
-1. `#237346` CSV
+1. `#237346` **CSV**
 1. `#5886e1` CUE
 1. `#00007a` CWeb
 1. `#483465` Cabal Config
@@ -125,7 +125,7 @@
 1. `#447265` DM
 1. `#ffec25` Dafny
 1. `#8eff23` Darcs Patch
-1. `#00b4ab` Dart
+1. `#00b4ab` **Dart**
 1. `#003a52` DataWeave
 1. `#d70751` Debian Package Control File
 1. `#fbee96` DenizenScript
@@ -142,14 +142,14 @@
 1. `#913960` Ecere Projects
 1. `#fff1f2` EditorConfig
 1. `#4d6977` Eiffel
-1. `#6e4a7e` Elixir
-1. `#60b5cc` Elm
+1. `#6e4a7e` **Elixir**
+1. `#60b5cc` **Elm**
 1. `#55bb55` Elvish
-1. `#c065db` Emacs Lisp
-1. `#fff4f3` EmberScript
-1. `#b83998` Erlang
+1. `#c065db` **Emacs Lisp**
+1. `#fff4f3` **EmberScript**
+1. `#b83998` **Erlang**
 1. `#ff790b` Euphoria
-1. `#b845fc` F#
+1. `#b845fc` **F#**
 1. `#572e30` F*
 1. `#ffddbb` FIGlet Font
 1. `#88ccff` FLUX
@@ -161,10 +161,10 @@
 1. `#f6b900` Filebench WML
 1. `#ffcc33` Fluent
 1. `#341708` Forth
-1. `#4d41b1` Fortran
+1. `#4d41b1` **Fortran**
 1. `#4d41b1` Fortran Free Form
 1. `#867db1` FreeBasic
-1. `#0050b2` FreeMarker
+1. `#0050b2` **FreeMarker**
 1. `#00cafe` Frege
 1. `#5f021f` Futhark
 1. `#d08cf2` G-code
@@ -177,7 +177,7 @@
 1. `#5686a5` GLSL
 1. `#ff6800` GSC
 1. `#71b417` Game Maker Language
-1. `#701516` Gemfile.lock
+1. `#701516` **Gemfile.lock**
 1. `#ff6900` Gemini
 1. `#63408e` Genero
 1. `#d8df39` Genero Forms
@@ -187,22 +187,22 @@
 1. `#9400ff` Gentoo Eclass
 1. `#d20b00` Gerber Image
 1. `#5b2063` Gherkin
-1. `#f44d27` Git Attributes
-1. `#f44d27` Git Config
+1. `#f44d27` **Git Attributes**
+1. `#f44d27` **Git Config**
 1. `#f44d27` Git Revision List
 1. `#ffaff3` Gleam
 1. `#c1ac7f` Glyph
 1. `#f0a9f0` Gnuplot
-1. `#00add8` Go Checksums
-1. `#00add8` Go Module
+1. `#00add8` **Go Checksums**
+1. `#00add8` **Go Module**
 1. `#88562a` Golo
 1. `#82937f` Gosu
 1. `#615f8b` Grace
-1. `#02303a` Gradle
+1. `#02303a` **Gradle**
 1. `#ff0000` Grammatical Framework
 1. `#e10098` GraphQL
-1. `#2596be` Graphviz (DOT)
-1. `#4298b8` Groovy
+1. `#2596be` **Graphviz (DOT)**
+1. `#4298b8` **Groovy**
 1. `#4298b8` Groovy Server Pages
 1. `#106da9` HAProxy
 1. `#aace60` HLSL
@@ -216,8 +216,8 @@
 1. `#f68712` HXML
 1. `#878787` Hack
 1. `#0e60e3` Harbour
-1. `#5e5086` Haskell
-1. `#df7900` Haxe
+1. `#5e5086` **Haskell**
+1. `#df7900` **Haxe**
 1. `#dce200` HiveQL
 1. `#ffefaf` HolyC
 1. `#7790b2` Hy
@@ -235,7 +235,7 @@
 1. `#9eedff` J
 1. `#b07219` JAR Manifest
 1. `#dbca00` JFlex
-1. `#292929` JSON with Comments
+1. `#292929` **JSON with Comments**
 1. `#267cb9` JSON5
 1. `#0c479c` JSONLD
 1. `#40d47e` JSONiq
@@ -250,18 +250,18 @@
 1. `#56b3cb` Jison
 1. `#56b3cb` Jison Lex
 1. `#843179` Jolie
-1. `#0064bd` Jsonnet
-1. `#a270ba` Julia
-1. `#da5b0b` Jupyter Notebook
+1. `#0064bd` **Jsonnet**
+1. `#a270ba` **Julia**
+1. `#da5b0b` **Jupyter Notebook**
 1. `#28430a` KRL
 1. `#773b37` Kaitai Struct
 1. `#6f8042` KakouneScript
 1. `#2f4aab` KiCad Layout
 1. `#2f4aab` KiCad Legacy Layout
 1. `#2f4aab` KiCad Schematic
-1. `#a97bff` Kotlin
+1. `#a97bff` **Kotlin**
 1. `#4c3023` LFE
-1. `#185619` LLVM
+1. `#185619` **LLVM**
 1. `#cc9900` LOLCODE
 1. `#3d9970` LSL
 1. `#fede06` LabVIEW
@@ -278,7 +278,7 @@
 1. `#499886` LiveScript
 1. `#295b9a` Logtalk
 1. `#652b81` LookML
-1. `#000080` Lua
+1. `#000080` **Lua**
 1. `#e16737` MATLAB
 1. `#00a6a6` MAXScript
 1. `#5ec8db` MLIR
@@ -307,7 +307,7 @@
 1. `#4a137a` Move
 1. `#724b3b` Mustache
 1. `#28431f` NCL
-1. `#cb3837` NPM Config
+1. `#cb3837` **NPM Config**
 1. `#111522` NWScript
 1. `#1d2c4e` Nasal
 1. `#990000` Nearley
@@ -315,19 +315,19 @@
 1. `#0aa0ff` NetLinx
 1. `#747faa` NetLinx+ERB
 1. `#ff6375` NetLogo
-1. `#87aed7` NewLisp
+1. `#87aed7` **NewLisp**
 1. `#3ac486` Nextflow
-1. `#009639` Nginx
+1. `#009639` **Nginx**
 1. `#ffc200` Nim
 1. `#009917` Nit
 1. `#7e7eff` Nix
 1. `#c9df40` Nu
 1. `#9c8af9` NumPy
-1. `#3d8137` Nunjucks
-1. `#3be133` OCaml
+1. `#3d8137` **Nunjucks**
+1. `#3be133` **OCaml**
 1. `#424893` ObjectScript
-1. `#438eff` Objective-C
-1. `#6866fb` Objective-C++
+1. `#438eff` **Objective-C**
+1. `#6866fb` **Objective-C++**
 1. `#ff0c5a` Objective-J
 1. `#60affe` Odin
 1. `#cabbff` Omgrofl
@@ -342,24 +342,24 @@
 1. `#fab738` Oz
 1. `#7055b5` P4
 1. `#234d6b` PEG.js
-1. `#dad8d8` PLSQL
-1. `#336790` PLpgSQL
+1. `#dad8d8` **PLSQL**
+1. `#336790` **PLpgSQL**
 1. `#6bac65` POV-Ray SDL
 1. `#cc0000` Pan
 1. `#6600cc` Papyrus
 1. `#f3ca0a` Parrot
-1. `#e3f171` Pascal
+1. `#e3f171` **Pascal**
 1. `#dbb284` Pawn
-1. `#c76f5b` Pep8
+1. `#c76f5b` **Pep8**
 1. `#6067af` PicoLisp
 1. `#fcd7de` PigLatin
 1. `#005390` Pike
 1. `#d80074` PogoScript
 1. `#f8bd00` Portugol
-1. `#dc3a0c` PostCSS
-1. `#da291c` PostScript
+1. `#dc3a0c` **PostCSS**
+1. `#da291c` **PostScript**
 1. `#8f0f8d` PowerBuilder
-1. `#0c344b` Prisma
+1. `#0c344b` **Prisma**
 1. `#0096d8` Processing
 1. `#3b2f63` Procfile
 1. `#74283c` Prolog
@@ -383,7 +383,7 @@
 1. `#665a4e` RUNOFF
 1. `#3c5caa` Racket
 1. `#9d5200` Ragel
-1. `#0000fb` Raku
+1. `#0000fb` **Raku**
 1. `#fffaa0` Rascal
 1. `#ed5051` ReScript
 1. `#ff5847` Reason
@@ -394,7 +394,6 @@
 1. `#009a00` Regular Expression
 1. `#ff7f7f` Ren'Py
 1. `#2d54cb` Ring
-1. `#a71e49` Riot
 1. `#00c0b5` RobotFramework
 1. `#ecdebe` Roff
 1. `#ecdebe` Roff Manpage
@@ -403,14 +402,14 @@
 1. `#b34936` SAS
 1. `#0c4597` SPARQL
 1. `#3f3f3f` SQF
-1. `#e38c00` SQL
+1. `#e38c00` **SQL**
 1. `#e38c00` SQLPL
 1. `#348a34` SRecode Template
 1. `#373b5e` STL
 1. `#ff9900` SVG
 1. `#646464` SaltStack
-1. `#bd181a` Scaml
-1. `#1e4aec` Scheme
+1. `#bd181a` **Scaml**
+1. `#1e4aec` **Scheme**
 1. `#ca0f21` Scilab
 1. `#0579aa` Self
 1. `#222c37` ShaderLab
@@ -421,31 +420,31 @@
 1. `#003fa2` Slice
 1. `#2b2b2b` Slim
 1. `#c94949` SmPL
-1. `#596706` Smalltalk
-1. `#f0c040` Smarty
+1. `#596706` **Smalltalk**
+1. `#f0c040` **Smarty**
 1. `#aa6746` Solidity
 1. `#f69e1d` SourcePawn
 1. `#800000` Squirrel
 1. `#b2011d` Stan
 1. `#dc566d` Standard ML
-1. `#76d275` Starlark
+1. `#76d275` **Starlark**
 1. `#1a5f91` Stata
 1. `#3fb34f` StringTemplate
-1. `#ff6347` Stylus
+1. `#ff6347` **Stylus**
 1. `#9e0101` SubRip Text
 1. `#2fcc9f` SugarSS
 1. `#46390b` SuperCollider
 1. `#dae1c2` SystemVerilog
 1. `#a0aa87` TI Program
 1. `#4b0079` TLA
-1. `#9c4221` TOML
+1. `#9c4221` **TOML**
 1. `#e38c00` TSQL
-1. `#237346` TSV
-1. `#3178c6` TSX
+1. `#237346` **TSV**
+1. `#3178c6` **TSX**
 1. `#0178b8` TXL
 1. `#333333` Talon
-1. `#e4cc98` Tcl
-1. `#3d6117` TeX
+1. `#e4cc98` **Tcl**
+1. `#3d6117` **TeX**
 1. `#00004c` Terra
 1. `#df66e4` TextMate Properties
 1. `#ffe7ac` Textile
@@ -478,14 +477,14 @@
 1. `#383838` Wren
 1. `#4b6bef` X10
 1. `#99da07` XC
-1. `#0060ac` XML
+1. `#0060ac` **XML**
 1. `#0060ac` XML Property List
 1. `#5232e7` XQuery
 1. `#eb8ceb` XSLT
 1. `#81bd41` Xojo
 1. `#285eef` Xonsh
 1. `#24255d` Xtend
-1. `#cb171e` YAML
+1. `#cb171e` **YAML**
 1. `#220000` YARA
 1. `#32ab90` YASnippet
 1. `#4b6c4b` Yacc
@@ -521,9 +520,9 @@
 1. C-ObjDump
 1. C2hs Haskell
 1. CIL
-1. COBOL
+1. **COBOL**
 1. CODEOWNERS
-1. CartoCSS
+1. **CartoCSS**
 1. Charity
 1. Checksums
 1. CoNLL-U
@@ -536,8 +535,8 @@
 1. DIGITAL Command Language
 1. DNS Zone
 1. DTrace
-1. Diff
-1. E-mail
+1. **Diff**
+1. **E-mail**
 1. EBNF
 1. Eagle
 1. Edje Data Collection
@@ -577,7 +576,7 @@
 1. NEON
 1. NL
 1. NSIS
-1. Ninja
+1. **Ninja**
 1. ObjDump
 1. Object Data Instance Notation
 1. Opa
@@ -606,10 +605,10 @@
 1. Redcode
 1. Redirect Rules
 1. RenderScript
-1. Rich Text Format
+1. **Rich Text Format**
 1. SELinux Policy
 1. SMT
-1. SSH Config
+1. **SSH Config**
 1. STAR
 1. STON
 1. SWIG
@@ -622,7 +621,7 @@
 1. Tcsh
 1. Tea
 1. Texinfo
-1. Text
+1. **Text**
 1. Turtle
 1. Type Language
 1. Unix Assembly
@@ -641,11 +640,11 @@
 1. XS
 1. YANG
 1. Zeek
-1. cURL Config
+1. **cURL Config**
 1. desktop
 1. dircolors
 1. edn
-1. robots.txt
+1. **robots.txt**
 
 
 # [x] Learned (Colours)
