@@ -1,33 +1,45 @@
 - **[Repositories](https://github.com/Neos21?tab=repositories) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21)**
 - <https://github.com/search?type=Repositories&l=LANGUAGE-NAME&q=KEYWORD>
 - [linguist/languages.yml](https://github.com/github/linguist/blob/master/lib/linguist/languages.yml) … **662 (2022-10-03)**
-    - ```bash
-      $ wget https://raw.githubusercontent.com/github/linguist/master/lib/linguist/languages.yml
-      $ yq -j eval ./languages.yml > ./languages.json
-      $ jq -r 'keys[]' ./languages.json > ./linguist.txt
-      ```
+  ```bash
+  $ wget https://raw.githubusercontent.com/github/linguist/master/lib/linguist/languages.yml
+  $ yq -j eval ./languages.yml > ./languages.json
+  $ jq -r 'keys[]' ./languages.json > ./linguist.txt
+  ```
 - Add Counters And ToC Links [Bookmarklet](https://neos21.github.io/bookmarkletify/)
-    - ```javascript
-      javascript:((total = 0, h1s = [...document.querySelectorAll('#wiki-body h1')], lis, count, links, code) => {
-        links = h1s.map(h1 => {
-          lis = [...h1.nextElementSibling.children];
-          // Count
-          count = lis.length;
-          total += count;
-          h1.innerHTML += ` ... ${count}`;
-          // Colour Icon
-          lis.forEach(li => {
-            code = li.querySelector('code');
-            if(code) code.outerHTML = `<span class="colour-icon" style="background:${code.textContent}"></span>`;
-          });
-          // Link List
-          return `<li><a href="${h1.querySelector('a').href}">${h1.textContent}</a></li>`;
-        });
-        // Insert Link List And Colour Icon CSS
-        h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.colour-icon{display:inline-block;width:10px;height:10px;border-radius:50%}li strong{color:#f00}</style>`);
-      })();
-      ```
-
+  ```javascript
+  javascript:((total = 0, h1s = [...document.querySelectorAll('#wiki-body h1')], lis, count, links, code) => {
+    links = h1s.map(h1 => {
+      lis = [...h1.nextElementSibling.children];
+      // Count
+      count = lis.length;
+      total += count;
+      h1.innerHTML += ` ... ${count}`;
+      // Colour Icon
+      lis.forEach(li => {
+        code = li.querySelector('code');
+        if(code) code.outerHTML = `<span class="colour-icon" style="background:${code.textContent}"></span>`;
+      });
+      // Link List
+      return `<li><a href="${h1.querySelector('a').href}">${h1.textContent}</a></li>`;
+    });
+    // Insert Link List And Colour Icon CSS
+    h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.colour-icon{display:inline-block;width:10px;height:10px;border-radius:50%}li strong{color:#f00}</style>`);
+  })();
+  ```
+- Linguist Examples
+  ```
+  # 言語判定から除外する
+  *.js linguist-detectable=false
+  
+  # 全ファイルを除外しあるファイルのみ言語判定に認識させる
+  * linguist-detectable=false
+  *.plantuml linguist-detectable=true
+  
+  # 言語判定に認識させ、かつ指定言語と認識させる
+  *.xml linguist-detectable=true
+  *.xml linguist-language=Ant-Build-System
+  ```
 
 # [ ] To Learn (Colours)
 
