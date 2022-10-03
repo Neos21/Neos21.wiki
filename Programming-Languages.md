@@ -462,7 +462,6 @@
 1. `#f26025` Valve Data Format
 1. `#b2b7f8` Verilog
 1. `#199f4b` Vim Help File
-1. `#199f4b` Vim Script
 1. `#199f4b` Vim Snippet
 1. `#1f1f1f` Volt
 1. `#2980b9` Vyper
