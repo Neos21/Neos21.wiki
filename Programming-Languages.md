@@ -28,7 +28,7 @@
   })();
   ```
 - Linguist Examples
-  ```
+  ```gitignore
   # 言語判定から除外する
   *.js linguist-detectable=false
   
