@@ -101,7 +101,6 @@
 1. `#00a300` CLIPS
 1. `#f1a42b` COLLADA
 1. `#244776` CSON
-1. `#237346` **CSV**
 1. `#5886e1` CUE
 1. `#00007a` CWeb
 1. `#483465` Cabal Config
@@ -674,6 +673,7 @@
 1. `#244776` [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
 1. `#3fb68b` [Common Lisp](https://github.com/Neos21/practice-common-lisp)
 1. `#563d7c` [CSS](https://github.com/Neos21/neos-normalize)
+1. `#237346` [CSV](https://github.com/Neos21/practice-csv)
 1. `#384d54` [Dockerfile](https://github.com/Neos21/docker-oci-cli) : [Docker Compose](https://github.com/Neos21/practice-python-scraping)
 1. `#a91e50` [EJS](https://github.com/Neos21/practice-ejs)
 1. `#00add8` [Go](https://github.com/Neos21/practice-go-lang)
