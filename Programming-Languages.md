@@ -631,7 +631,6 @@
 1. Tcsh
 1. Tea
 1. Texinfo
-1. **Text**
 1. Turtle
 1. Type Language
 1. Unix Assembly
@@ -717,6 +716,7 @@
 
 1. [HCL](https://github.com/Neos21/boilerplate-terraform-private-oke-cluster-with-bastion) : (Terraform)
 1. [PlantUML](https://github.com/Neos21/practice-node-uml)
+1. [Text](https://github.com/Neos21/practice-detect-encoding)
 
 
 ## [x] Learned (Not Marked)
