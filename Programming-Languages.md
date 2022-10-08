@@ -27,19 +27,6 @@
     h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.colour-icon{display:inline-block;width:10px;height:10px;border-radius:50%}li strong{color:#f00}</style>`);
   })();
   ```
-- Linguist Examples
-  ```gitignore
-  # 言語判定から除外する
-  *.js linguist-detectable=false
-  
-  # 全ファイルを除外しあるファイルのみ言語判定に認識させる
-  * linguist-detectable=false
-  *.plantuml linguist-detectable=true
-  
-  # 言語判定に認識させ、かつ指定言語と認識させる
-  *.xml linguist-detectable=true
-  *.xml linguist-language=Ant-Build-System
-  ```
 
 # [ ] To Learn (Colours)
 
@@ -62,18 +49,20 @@
 1. `#800000` Adblock Filter List
 1. `#fa0f00` Adobe Font Metrics
 1. `#315665` Agda
+    1. `#315665` Literate Agda
 1. `#64c800` Alloy
-1. `#0d597f` Alpine Abuild
 1. `#a89663` Altium Designer
 1. `#c7d7dc` AngelScript
 1. `#ff269e` Antlers
 1. `#d12127` **ApacheConf**
 1. `#1797c0` Apex
-1. `#0b3d91` Apollo Guidance Computer
 1. `#aa2afe` Arc
 1. `#73a0c5` **AsciiDoc**
 1. `#a957b0` AspectJ
 1. `#6e4c13` **Assembly**
+    1. `#0b3d91` Apollo Guidance Computer
+    1. `#005daa` Motorola 68K Assembly
+    1. Unix Assembly
 1. `#ff5a03` **Astro**
 1. `#ff0000` Asymptote
 1. `#9cc134` Augeas
@@ -83,10 +72,8 @@
 1. `#ff5000` Ballerina
 1. `#a52f4e` Beef
 1. `#15a13c` Berry
-1. `#778899` BibTeX
 1. `#519aba` Bicep
 1. `#5562ac` Bikeshed
-1. `#6a463f` Bison
 1. `#00bce4` BitBake
 1. `#f7523f` Blade
 1. `#00ffae` BlitzBasic
@@ -106,7 +93,6 @@
 1. `#483465` Cabal Config
 1. `#00ef8b` Cadence
 1. `#ff4a48` Cairo
-1. `#3be133` CameLIGO
 1. `#c42727` Cap'n Proto
 1. `#dfa535` Ceylon
 1. `#8dc63f` Chapel
@@ -121,7 +107,7 @@
 1. `#ffa000` Cloud Firestore Security Rules
 1. `#140f46` CodeQL
 1. `#ed2cd6` ColdFusion
-1. `#ed2cd6` ColdFusion CFC
+    1. `#ed2cd6` ColdFusion CFC
 1. `#b5314c` Common Workflow Language
 1. `#b0ce4e` Component Pascal
 1. `#d0b68c` Coq
@@ -146,12 +132,8 @@
 1. `#6c616e` Dylan
 1. `#ccce35` E
 1. `#8a1267` ECL
-1. `#001d9d` ECLiPSe
 1. `#a78649` EQ
 1. `#2af0ff` Earthly
-1. `#069406` Easybuild
-1. `#913960` Ecere Projects
-1. `#fff1f2` EditorConfig
 1. `#4d6977` Eiffel
 1. `#6e4a7e` **Elixir**
 1. `#60b5cc` **Elm**
@@ -172,8 +154,9 @@
 1. `#f6b900` Filebench WML
 1. `#ffcc33` Fluent
 1. `#341708` Forth
+    1. MUF
 1. `#4d41b1` **Fortran**
-1. `#4d41b1` Fortran Free Form
+    1. `#4d41b1` Fortran Free Form
 1. `#867db1` FreeBasic
 1. `#0050b2` **FreeMarker**
 1. `#00cafe` Frege
@@ -194,12 +177,8 @@
 1. `#d8df39` Genero Forms
 1. `#fb855d` Genie
 1. `#951531` Genshi
-1. `#9400ff` Gentoo Ebuild
-1. `#9400ff` Gentoo Eclass
 1. `#d20b00` Gerber Image
 1. `#5b2063` Gherkin
-1. `#f44d27` **Git Attributes**
-1. `#f44d27` **Git Config**
 1. `#f44d27` Git Revision List
 1. `#ffaff3` Gleam
 1. `#c1ac7f` Glyph
@@ -214,20 +193,17 @@
 1. `#e10098` GraphQL
 1. `#2596be` **Graphviz (DOT)**
 1. `#4298b8` **Groovy**
-1. `#4298b8` Groovy Server Pages
+    1. `#4298b8` Groovy Server Pages
 1. `#106da9` HAProxy
 1. `#aace60` HLSL
 1. `#9ff8ee` HOCON
-1. `#2e1052` HTML+ECR
-1. `#6e4a7e` HTML+EEX
-1. `#701516` HTML+ERB
-1. `#4f5d95` HTML+PHP
-1. `#512be4` HTML+Razor
 1. `#005c9c` HTTP
 1. `#f68712` HXML
 1. `#878787` Hack
 1. `#0e60e3` Harbour
 1. `#5e5086` **Haskell**
+    1. `#5e5086` Literate Haskell
+    1. C2hs Haskell
 1. `#df7900` **Haxe**
 1. `#dce200` HiveQL
 1. `#ffefaf` HolyC
@@ -235,31 +211,34 @@
 1. `#a3522f` IDL
 1. `#0000cc` IGOR Pro
 1. `#d1dbe0` INI
+    1. `#fff1f2` EditorConfig
+    1. `#f44d27` Git Attributes
+    1. `#f44d27` Git Config
+    1. `#000000` Ignore List
+    1. `#cb3837` **NPM Config**
+    1. `#2d004d` nanorc
+    1. Readline Config
+    1. SSH Config
+    1. Wget Config
+    1. cURL Config
 1. `#b30000` Idris
-1. `#000000` Ignore List
 1. `#99aaff` ImageJ Macro
 1. `#264b99` Inno Setup
 1. `#a9188d` Io
 1. `#078193` Ioke
 1. `#fefe00` Isabelle
-1. `#fefe00` Isabelle ROOT
+    1. `#fefe00` Isabelle ROOT
 1. `#9eedff` J
 1. `#b07219` JAR Manifest
-1. `#dbca00` JFlex
-1. `#292929` **JSON with Comments**
 1. `#267cb9` JSON5
 1. `#0c479c` JSONLD
 1. `#40d47e` JSONiq
 1. `#0886a5` Janet
 1. `#d03600` Jasmin
 1. `#2a6277` Java Properties
-1. `#2a6277` Java Server Pages
-1. `#f1e05a` JavaScript+ERB
 1. `#15c213` Jest Snapshot
 1. `#21d789` JetBrains MPS
 1. `#a52a22` Jinja
-1. `#56b3cb` Jison
-1. `#56b3cb` Jison Lex
 1. `#843179` Jolie
 1. `#0064bd` **Jsonnet**
 1. `#a270ba` **Julia**
@@ -280,12 +259,13 @@
 1. `#999999` Lasso
 1. `#f2a542` Latte
 1. `#dbca00` Lex
+    1. `#dbca00` JFlex
+    1. `#56b3cb` Jison Lex
 1. `#0e74ff` LigoLANG
+    1. `#3be133` CameLIGO
+    1. `#ff5847` ReasonLIGO
 1. `#9ccc7c` LilyPond
 1. `#67b8de` Liquid
-1. `#315665` Literate Agda
-1. `#244776` Literate CoffeeScript
-1. `#5e5086` Literate Haskell
 1. `#499886` LiveScript
 1. `#295b9a` Logtalk
 1. `#652b81` LookML
@@ -314,11 +294,9 @@
 1. `#8d6747` Monkey C
 1. `#ff4585` MoonScript
 1. `#fbb03b` Motoko
-1. `#005daa` Motorola 68K Assembly
 1. `#4a137a` Move
 1. `#724b3b` Mustache
 1. `#28431f` NCL
-1. `#cb3837` **NPM Config**
 1. `#111522` NWScript
 1. `#1d2c4e` Nasal
 1. `#990000` Nearley
@@ -333,7 +311,6 @@
 1. `#009917` Nit
 1. `#7e7eff` Nix
 1. `#c9df40` Nu
-1. `#9c8af9` NumPy
 1. `#3d8137` **Nunjucks**
 1. `#3be133` **OCaml**
 1. `#424893` ObjectScript
@@ -344,7 +321,6 @@
 1. `#cabbff` Omgrofl
 1. `#f7ede0` Opal
 1. `#7d9199` Open Policy Agent
-1. `#ed2e2d` OpenCL
 1. `#5ce600` OpenEdge ABL
 1. `#aa70ff` OpenQASM
 1. `#e5cd45` OpenSCAD
@@ -359,6 +335,8 @@
 1. `#cc0000` Pan
 1. `#6600cc` Papyrus
 1. `#f3ca0a` Parrot
+    1. Parrot Assembly
+    1. Parrot Internal Representation
 1. `#e3f171` **Pascal**
 1. `#dbb284` Pawn
 1. `#c76f5b` **Pep8**
@@ -367,20 +345,18 @@
 1. `#005390` Pike
 1. `#d80074` PogoScript
 1. `#f8bd00` Portugol
-1. `#dc3a0c` **PostCSS**
 1. `#da291c` **PostScript**
 1. `#8f0f8d` PowerBuilder
 1. `#0c344b` **Prisma**
 1. `#0096d8` Processing
 1. `#3b2f63` Procfile
 1. `#74283c` Prolog
+    1. `#001d9d` ECLiPSe
 1. `#de0000` Promela
 1. `#7fa2a7` Propeller Spin
 1. `#302b6d` Puppet
 1. `#5a6986` PureBasic
 1. `#1d222d` PureScript
-1. `#3572a5` Python console
-1. `#3572a5` Python traceback
 1. `#fed659` Q#
 1. `#44a51c` QML
 1. `#00b841` Qt Script
@@ -398,7 +374,6 @@
 1. `#fffaa0` Rascal
 1. `#ed5051` ReScript
 1. `#ff5847` Reason
-1. `#ff5847` ReasonLIGO
 1. `#358a5b` Rebol
 1. `#0673ba` Record Jar
 1. `#f50000` Red
@@ -407,7 +382,8 @@
 1. `#2d54cb` Ring
 1. `#00c0b5` RobotFramework
 1. `#ecdebe` Roff
-1. `#ecdebe` Roff Manpage
+    1. `#ecdebe` Roff Manpage
+    1. Pic
 1. `#cc0088` Rouge
 1. `#de3941` RouterOS Script
 1. `#b34936` SAS
@@ -432,6 +408,7 @@
 1. `#2b2b2b` Slim
 1. `#c94949` SmPL
 1. `#596706` **Smalltalk**
+    1. STON
 1. `#f0c040` **Smarty**
 1. `#aa6746` Solidity
 1. `#f69e1d` SourcePawn
@@ -451,17 +428,16 @@
 1. `#9c4221` **TOML**
 1. `#e38c00` TSQL
 1. `#237346` **TSV**
-1. `#3178c6` **TSX**
 1. `#0178b8` TXL
 1. `#333333` Talon
 1. `#e4cc98` **Tcl**
 1. `#3d6117` **TeX**
+    1. `#778899` BibTeX
 1. `#00004c` Terra
 1. `#df66e4` TextMate Properties
 1. `#ffe7ac` Textile
 1. `#d12127` Thrift
 1. `#cf142b` Turing
-1. `#4e3617` Unified Parallel C
 1. `#222c37` Unity3D Asset
 1. `#9933cc` Uno
 1. `#a54c4d` UnrealScript
@@ -488,7 +464,8 @@
 1. `#4b6bef` X10
 1. `#99da07` XC
 1. `#0060ac` **XML**
-1. `#0060ac` XML Property List
+    1. `#0060ac` XML Property List
+    1. Maven POM
 1. `#5232e7` XQuery
 1. `#eb8ceb` XSLT
 1. `#81bd41` Xojo
@@ -498,6 +475,8 @@
 1. `#220000` YARA
 1. `#32ab90` YASnippet
 1. `#4b6c4b` Yacc
+    1. `#6a463f` Bison
+    1. `#56b3cb` Jison
 1. `#794932` Yul
 1. `#0d665e` ZAP
 1. `#dc75e5` ZIL
@@ -505,13 +484,11 @@
 1. `#118f9e` Zephir
 1. `#d67711` Zimpl
 1. `#913960` eC
-1. `#4aae47` fish
 1. `#00b171` hoon
 1. `#1da6e0` kvlang
 1. `#3d57c3` mIRC Script
 1. `#e22837` mcfunction
 1. `#244963` mupad
-1. `#2d004d` nanorc
 1. `#94b0c7` nesC
 1. `#b0b77e` ooc
 1. `#0040cd` q
@@ -528,7 +505,6 @@
 1. ASN.1
 1. Befunge
 1. C-ObjDump
-1. C2hs Haskell
 1. CIL
 1. **COBOL**
 1. CODEOWNERS
@@ -550,7 +526,6 @@
 1. EBNF
 1. Eagle
 1. Edje Data Collection
-1. Filterscript
 1. Formatted
 1. GDB
 1. GN
@@ -571,9 +546,7 @@
 1. LoomScript
 1. M
 1. M4
-1. M4Sugar
-1. MUF
-1. Maven POM
+    1. M4Sugar
 1. Microsoft Developer Studio Project
 1. Microsoft Visual Studio Solution
 1. MiniD
@@ -590,13 +563,9 @@
 1. ObjDump
 1. Object Data Instance Notation
 1. Opa
-1. OpenRC runscript
 1. OpenStep Property List
 1. OpenType Feature File
 1. Ox
-1. Parrot Assembly
-1. Parrot Internal Representation
-1. Pic
 1. Pickle
 1. Pod
 1. Pod 6
@@ -611,16 +580,14 @@
 1. RPC
 1. RPM Spec
 1. Raw token data
-1. Readline Config
 1. Redcode
 1. Redirect Rules
 1. RenderScript
+    1. Filterscript
 1. **Rich Text Format**
 1. SELinux Policy
 1. SMT
-1. **SSH Config**
 1. STAR
-1. STON
 1. SWIG
 1. Sage
 1. ShellSession
@@ -628,28 +595,22 @@
 1. Smali
 1. Soong
 1. Spline Font Database
-1. Tcsh
 1. Tea
 1. Texinfo
 1. Turtle
 1. Type Language
-1. Unix Assembly
 1. Wavefront Material
 1. Wavefront Object
 1. WebIDL
 1. WebVTT
-1. Wget Config
 1. Win32 Message File
-1. X BitMap
 1. X Font Directory Index
-1. X PixMap
 1. XCompose
 1. XPages
 1. XProc
 1. XS
 1. YANG
 1. Zeek
-1. **cURL Config**
 1. desktop
 1. dircolors
 1. edn
@@ -665,13 +626,19 @@
 1. `#c1f12e` [Batchfile](https://github.com/Neos21/m3u8-to-mp4) : (Windows Command Prompt)
 1. `#ffd539` [Browserslist](https://github.com/Neos21/practice-browserslist)
 1. `#555555` [C](https://github.com/Neos21/c-cowsay)
+    1. `#ed2e2d` OpenCL
+    1. `#4e3617` Unified Parallel C
+    1. X BitMap
+    1. X PixMap
 1. `#f34b7d` [C++](https://github.com/Neos21/practice-cpp)
 1. `#178600` [C#](https://github.com/Neos21/poc-yukkuri-cli) : [Unity](https://github.com/Neos21/practice-unity-first-2d-game)
 1. `#db5855` [Clojure](https://github.com/Neos21/practice-clojure)
 1. `#da3434` [CMake](https://github.com/Neos21/practice-cmake)
 1. `#244776` [CoffeeScript](https://github.com/Neos21/practice-coffeescript)
+    1. `#244776` Literate CoffeeScript
 1. `#3fb68b` [Common Lisp](https://github.com/Neos21/practice-common-lisp)
 1. `#563d7c` [CSS](https://github.com/Neos21/neos-normalize)
+    1. `#dc3a0c` PostCSS
 1. `#237346` [CSV](https://github.com/Neos21/practice-csv)
 1. `#384d54` [Dockerfile](https://github.com/Neos21/docker-oci-cli) : [Docker Compose](https://github.com/Neos21/practice-python-scraping)
 1. `#a91e50` [EJS](https://github.com/Neos21/practice-ejs)
@@ -679,9 +646,18 @@
 1. `#ece2a9` [Haml](https://github.com/Neos21/practice-haml)
 1. `#f7931e` [Handlebars](https://github.com/Neos21/practice-handlebars)
 1. `#e34c26` [HTML](https://github.com/Neos21/webrtc-video-chat) : [HTA](https://github.com/Neos21/hta-memo)
+    1. `#2e1052` HTML+ECR
+    1. `#6e4a7e` HTML+EEX
+    1. `#701516` HTML+ERB
+    1. `#4f5d95` HTML+PHP
+    1. `#512be4` HTML+Razor
 1. `#b07219` [Java](https://github.com/Neos21/practice-javafx-opencv)
+    1. `#2a6277` Java Server Pages
 1. `#f1e05a` [JavaScript](https://github.com/Neos21/req-cmd) : [Browser ECMAScript](https://github.com/Neos21/bookmarklets) ・ [Node.js](https://github.com/Neos21/simple-notify) ・ [Deno](https://github.com/Neos21/google-translator)
+    1. `#913960` Ecere Projects
+    1. `#f1e05a` JavaScript+ERB
 1. `#292929` [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
+    1. `#292929` JSON with Comments
 1. `#1d365d` [Less](https://github.com/Neos21/practice-less)
 1. `#427819` [Makefile](https://github.com/Neos21/practice-makefile)
 1. `#083fa1` [Markdown](https://github.com/Neos21/neo.s21.xrea.com)
@@ -690,6 +666,10 @@
 1. `#012456` [PowerShell](https://github.com/Neos21/simple-toast)
 1. `#a86454` [Pug](https://github.com/Neos21/practice-pug)
 1. `#3572a5` [Python](https://github.com/Neos21/neos-python-note)
+    1. `#069406` Easybuild
+    1. `#9c8af9` NumPy
+    1. `#3572a5` Python console
+    1. `#3572a5` Python traceback
 1. `#a71e49` [Riot](https://github.com/Neos21/practice-riot)
 1. `#701516` [Ruby](https://github.com/Neos21/neos-ruby-bookmarks) : [Rails](https://github.com/Neos21/practice-dot-install-rails)
 1. `#dea584` [Rust](https://github.com/Neos21/practice-wasm-rust)
@@ -697,10 +677,17 @@
 1. `#c6538c` [SCSS](https://github.com/Neos21/bootstrap3-glyphicons)
 1. `#c22d40` [Scala](https://github.com/Neos21/practice-scala)
 1. `#89e051` [Shell](https://github.com/Neos21/gh-contributions) : (Bash)
+    1. `#0d597f` Alpine Abuild
+    1. `#9400ff` Gentoo Ebuild
+    1. `#9400ff` Gentoo Eclass
+    1. `#4aae47` fish
+    1. OpenRC runscript
+    1. Tcsh
 1. `#ff3e00` [Svelte](https://github.com/Neos21/practice-svelte) : [Sapper](https://github.com/Neos21/practice-sapper)
 1. `#f05138` [Swift](https://github.com/Neos21/multi-cam)
 1. `#c1d026` [Twig](https://github.com/Neos21/practice-twig)
 1. `#3178c6` [TypeScript](https://github.com/Neos21/boilerplate-typescript-express) : [Angular](https://github.com/Neos21/angular-utilities) ・ [React](https://github.com/Neos21/nemui-gacha-js)
+    1. `#3178c6` TSX
 1. `#867db1` [VBA](https://github.com/Neos21/open-excel-with-password-vba)
 1. `#15dcdc` [VBScript](https://github.com/Neos21/unlock-excel-book-password)
 1. `#507cff` [Velocity Template Language](https://github.com/Neos21/practice-velocity)
