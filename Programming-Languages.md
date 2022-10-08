@@ -215,7 +215,7 @@
     1. `#f44d27` Git Attributes
     1. `#f44d27` Git Config
     1. `#000000` Ignore List
-    1. `#cb3837` **NPM Config**
+    1. `#cb3837` NPM Config
     1. `#2d004d` nanorc
     1. Readline Config
     1. SSH Config
