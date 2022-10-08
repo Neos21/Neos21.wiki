@@ -8,24 +8,24 @@
   ```
 - Add Counters And ToC Links [Bookmarklet](https://neos21.github.io/bookmarkletify/)
   ```javascript
-  javascript:((total = 0, h1s = [...document.querySelectorAll('#wiki-body h1')], lis, count, links, code) => {
+  javascript:((total, querySelector, All, h1s = [...document[querySelector + All]('#wiki-body h1')], lis, count, links, code) => {
     links = h1s.map(h1 => {
-      lis = [...h1.nextElementSibling.children];
+      lis = [...h1.nextElementSibling['querySelector' + 'All']('li')];
       // Count
       count = lis.length;
       total += count;
       h1.innerHTML += ` ... ${count}`;
       // Colour Icon
       lis.forEach(li => {
-        code = li.querySelector('code');
-        if(code) code.outerHTML = `<span class="colour-icon" style="background:${code.textContent}"></span>`;
+        code = li['querySelector']('code');
+        if(code) code.outerHTML = `<span class="ci" style="background:${code.textContent}"></span>`;
       });
       // Link List
-      return `<li><a href="${h1.querySelector('a').href}">${h1.textContent}</a></li>`;
+      return `<li><a href="${h1['querySelector']('a').href}">${h1.textContent}</a></li>`;
     });
     // Insert Link List And Colour Icon CSS
-    h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.colour-icon{display:inline-block;width:10px;height:10px;border-radius:50%}li strong{color:#f00}</style>`);
-  })();
+    h1s[0].insertAdjacentHTML('beforebegin', `<ul><li><strong>Total : ${total}</strong></li>${links.join('')}</ul><style>.ci{display:inline-block;width:10px;height:10px;border-radius:50%}strong{color:#f00}</style>`);
+  })(0, 'querySelector', 'All');
   ```
 
 # [ ] To Learn (Colours)
