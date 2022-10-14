@@ -67,6 +67,7 @@ Stable Diffusion v1.4 面白そうなんだけどなかなか実際に手つけ�
         - [Intel製CPUでも画像生成AI「Stable Diffusion」を動かせる「stable_diffusion.openvino」が登場、誰でもダウンロード可能に - GIGAZINE](https://gigazine.net/news/20220831-stable-diffusion-openvino/)
         - [Stable DiffusionをローカルのGPU無しのWindows PC(Intel CPU)で動かす方法](https://zenn.dev/karaage0703/articles/4901bf68536907)
 - Local : GUI
+    - **[NMKD Stable Diffusion GUIの使い方 | しぐにゃもブログ](https://signyamo.blog/stable-diffusion-gui/)**
     - [画像生成AI「Stable Diffusion」を4GBのGPUでも動作OK＆自分の絵柄を学習させるなどいろいろな機能を簡単にGoogle ColaboやWindowsで動かせる決定版「Stable Diffusion web UI(AUTOMATIC1111版)」インストール方法まとめ - GIGAZINE](https://gigazine.net/news/20220907-automatic1111-stable-diffusion-webui/)
     - [CPUだけで画像生成AI「Stable Diffusion」を動かせる環境をWindowsへ簡単にインストールできる「Stable Diffusion UI」を使ってみた - GIGAZINE](https://gigazine.net/news/20220905-stable-diffusion-ui/)
     - [画像生成AI「Stable Diffusion」の実行環境を無料でWindows上に構築できる「Stable Diffusion web UI」の導入方法まとめ - GIGAZINE](https://gigazine.net/news/20220904-stable-diffusion-webui/)
