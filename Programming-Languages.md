@@ -418,7 +418,6 @@
 1. `#76d275` **Starlark**
 1. `#1a5f91` Stata
 1. `#3fb34f` StringTemplate
-1. `#ff6347` **Stylus**
 1. `#9e0101` SubRip Text
 1. `#2fcc9f` SugarSS
 1. `#46390b` SuperCollider
@@ -683,6 +682,7 @@
     1. `#4aae47` fish
     1. OpenRC runscript
     1. Tcsh
+1. `#ff6347` [Stylus](https://github.com/Neos21/practice-stylus)
 1. `#ff3e00` [Svelte](https://github.com/Neos21/practice-svelte) : [Sapper](https://github.com/Neos21/practice-sapper)
 1. `#f05138` [Swift](https://github.com/Neos21/multi-cam)
 1. `#c1d026` [Twig](https://github.com/Neos21/practice-twig)
