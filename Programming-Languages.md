@@ -199,7 +199,6 @@
 1. `#9ff8ee` HOCON
 1. `#005c9c` HTTP
 1. `#f68712` HXML
-1. `#878787` Hack
 1. `#0e60e3` Harbour
 1. `#5e5086` **Haskell**
     1. `#5e5086` Literate Haskell
@@ -642,6 +641,7 @@
 1. `#384d54` [Dockerfile](https://github.com/Neos21/docker-oci-cli) : [Docker Compose](https://github.com/Neos21/practice-python-scraping)
 1. `#a91e50` [EJS](https://github.com/Neos21/practice-ejs)
 1. `#00add8` [Go](https://github.com/Neos21/practice-go-lang)
+1. `#878787` [Hack](https://github.com/Neos21/practice-hack)
 1. `#ece2a9` [Haml](https://github.com/Neos21/practice-haml)
 1. `#f7931e` [Handlebars](https://github.com/Neos21/practice-handlebars)
 1. `#e34c26` [HTML](https://github.com/Neos21/webrtc-video-chat) : [HTA](https://github.com/Neos21/hta-memo)
