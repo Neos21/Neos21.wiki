@@ -305,7 +305,6 @@
 1. `#ff6375` NetLogo
 1. `#87aed7` **NewLisp**
 1. `#3ac486` Nextflow
-1. `#009639` **Nginx**
 1. `#ffc200` Nim
 1. `#009917` Nit
 1. `#7e7eff` Nix
@@ -660,6 +659,7 @@
 1. `#1d365d` [Less](https://github.com/Neos21/practice-less)
 1. `#427819` [Makefile](https://github.com/Neos21/practice-makefile)
 1. `#083fa1` [Markdown](https://github.com/Neos21/neo.s21.xrea.com)
+1. `#009639` [Nginx](https://github.com/Neos21/practice-nginx-nodes-on-docker-compose)
 1. `#0298c3` [Perl](https://github.com/Neos21/practice-perl)
 1. `#4f5d95` [PHP](https://github.com/Neos21/solilog)
 1. `#012456` [PowerShell](https://github.com/Neos21/simple-toast)
