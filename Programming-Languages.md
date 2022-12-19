@@ -248,7 +248,6 @@
 1. `#2f4aab` KiCad Layout
 1. `#2f4aab` KiCad Legacy Layout
 1. `#2f4aab` KiCad Schematic
-1. `#a97bff` **Kotlin**
 1. `#4c3023` LFE
 1. `#185619` **LLVM**
 1. `#cc9900` LOLCODE
@@ -656,6 +655,7 @@
     1. `#f1e05a` JavaScript+ERB
 1. `#292929` [JSON](https://github.com/Neos21/vscode-non-italic-monokai)
     1. `#292929` JSON with Comments
+1. `#a97bff` [Kotlin](https://github.com/Neos21/practice-kotlin)
 1. `#1d365d` [Less](https://github.com/Neos21/practice-less)
 1. `#427819` [Makefile](https://github.com/Neos21/practice-makefile)
 1. `#083fa1` [Markdown](https://github.com/Neos21/neo.s21.xrea.com)
