@@ -209,17 +209,6 @@
 1. `#7790b2` Hy
 1. `#a3522f` IDL
 1. `#0000cc` IGOR Pro
-1. `#d1dbe0` INI
-    1. `#fff1f2` EditorConfig
-    1. `#f44d27` Git Attributes
-    1. `#f44d27` Git Config
-    1. `#000000` Ignore List
-    1. `#cb3837` NPM Config
-    1. `#2d004d` nanorc
-    1. Readline Config
-    1. SSH Config
-    1. Wget Config
-    1. cURL Config
 1. `#b30000` Idris
 1. `#99aaff` ImageJ Macro
 1. `#264b99` Inno Setup
@@ -645,6 +634,17 @@
     1. `#701516` HTML+ERB
     1. `#4f5d95` HTML+PHP
     1. `#512be4` HTML+Razor
+1. `#d1dbe0` [INI](https://github.com/Neos21/practice-git-attributes)
+    1. `#fff1f2` EditorConfig
+    1. `#f44d27` Git Attributes
+    1. `#f44d27` Git Config
+    1. `#000000` Ignore List
+    1. `#cb3837` NPM Config
+    1. `#2d004d` nanorc
+    1. Readline Config
+    1. SSH Config
+    1. Wget Config
+    1. cURL Config
 1. `#b07219` [Java](https://github.com/Neos21/practice-javafx-opencv)
     1. `#2a6277` Java Server Pages
 1. `#f1e05a` [JavaScript](https://github.com/Neos21/req-cmd) : [Browser ECMAScript](https://github.com/Neos21/bookmarklets) ・ [Node.js](https://github.com/Neos21/simple-notify) ・ [Deno](https://github.com/Neos21/google-translator)
