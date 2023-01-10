@@ -267,7 +267,6 @@
 1. `#499886` LiveScript
 1. `#295b9a` Logtalk
 1. `#652b81` LookML
-1. `#000080` **Lua**
 1. `#e16737` MATLAB
 1. `#00a6a6` MAXScript
 1. `#5ec8db` MLIR
@@ -655,6 +654,7 @@
     1. `#292929` JSON with Comments
 1. `#a97bff` [Kotlin](https://github.com/Neos21/practice-kotlin)
 1. `#1d365d` [Less](https://github.com/Neos21/practice-less)
+1. `#000080` [Lua](https://github.com/Neos21/practice-lua)
 1. `#427819` [Makefile](https://github.com/Neos21/practice-makefile)
 1. `#083fa1` [Markdown](https://github.com/Neos21/neo.s21.xrea.com)
 1. `#009639` [Nginx](https://github.com/Neos21/practice-nginx-nodes-on-docker-compose)
