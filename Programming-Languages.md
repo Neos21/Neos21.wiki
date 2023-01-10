@@ -427,8 +427,6 @@
 1. `#0178b8` TXL
 1. `#333333` Talon
 1. `#e4cc98` **Tcl**
-1. `#3d6117` **TeX**
-    1. `#778899` BibTeX
 1. `#00004c` Terra
 1. `#df66e4` TextMate Properties
 1. `#ffe7ac` Textile
@@ -685,6 +683,8 @@
 1. `#ff6347` [Stylus](https://github.com/Neos21/practice-stylus)
 1. `#ff3e00` [Svelte](https://github.com/Neos21/practice-svelte) : [Sapper](https://github.com/Neos21/practice-sapper)
 1. `#f05138` [Swift](https://github.com/Neos21/multi-cam)
+1. `#3d6117` [TeX](https://github.com/Neos21/practice-latex)
+    1. `#778899` BibTeX
 1. `#c1d026` [Twig](https://github.com/Neos21/practice-twig)
 1. `#3178c6` [TypeScript](https://github.com/Neos21/boilerplate-typescript-express) : [Angular](https://github.com/Neos21/angular-utilities) ・ [React](https://github.com/Neos21/nemui-gacha-js)
     1. `#3178c6` TSX
