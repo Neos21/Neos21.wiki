@@ -54,7 +54,6 @@
 1. `#a89663` Altium Designer
 1. `#c7d7dc` AngelScript
 1. `#ff269e` Antlers
-1. `#d12127` **ApacheConf**
 1. `#1797c0` Apex
 1. `#aa2afe` Arc
 1. `#73a0c5` **AsciiDoc**
@@ -596,6 +595,7 @@
 # [x] Learned (Colours)
 
 1. `#a9157e` [Ant Build System](https://github.com/Neos21/legacy-of-ant)
+1. `#d12127` [ApacheConf](https://github.com/Neos21/practice-apache-conf)
 1. `#101f1f` [AppleScript](https://github.com/Neos21/practice-applescript)
 1. `#ff5a03` [Astro](https://github.com/Neos21/practice-astro)
 1. `#6594b9` [AutoHotkey](https://github.com/Neos21/practice-autohotkey)
