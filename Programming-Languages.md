@@ -188,7 +188,6 @@
 1. `#88562a` Golo
 1. `#82937f` Gosu
 1. `#615f8b` Grace
-1. `#02303a` **Gradle**
 1. `#ff0000` Grammatical Framework
 1. `#e10098` GraphQL
 1. `#2596be` **Graphviz (DOT)**
@@ -621,6 +620,7 @@
 1. `#384d54` [Dockerfile](https://github.com/Neos21/docker-oci-cli) : [Docker Compose](https://github.com/Neos21/practice-python-scraping)
 1. `#a91e50` [EJS](https://github.com/Neos21/practice-ejs)
 1. `#00add8` [Go](https://github.com/Neos21/practice-go-lang)
+1. `#02303a` [Gradle](https://github.com/Neos21/practice-gradle)
 1. `#4298b8` [Groovy](https://github.com/Neos21/practice-jenkins)
     1. `#4298b8` Groovy Server Pages
 1. `#878787` [Hack](https://github.com/Neos21/practice-hack)
