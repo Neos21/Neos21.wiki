@@ -63,7 +63,6 @@
     1. `#0b3d91` Apollo Guidance Computer
     1. `#005daa` Motorola 68K Assembly
     1. Unix Assembly
-1. `#ff5a03` **Astro**
 1. `#ff0000` Asymptote
 1. `#9cc134` Augeas
 1. `#1c3552` AutoIt
@@ -598,6 +597,7 @@
 
 1. `#a9157e` [Ant Build System](https://github.com/Neos21/legacy-of-ant)
 1. `#101f1f` [AppleScript](https://github.com/Neos21/practice-applescript)
+1. `#ff5a03` [Astro](https://github.com/Neos21/practice-astro)
 1. `#6594b9` [AutoHotkey](https://github.com/Neos21/practice-autohotkey)
 1. `#c30e9b` [Awk](https://github.com/Neos21/practice-awk)
 1. `#c1f12e` [Batchfile](https://github.com/Neos21/m3u8-to-mp4) : (Windows Command Prompt)
