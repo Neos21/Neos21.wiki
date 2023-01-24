@@ -314,7 +314,6 @@
 1. `#fab738` Oz
 1. `#7055b5` P4
 1. `#234d6b` PEG.js
-1. `#336790` **PLpgSQL**
 1. `#6bac65` POV-Ray SDL
 1. `#cc0000` Pan
 1. `#6600cc` Papyrus
@@ -660,6 +659,7 @@
 1. `#0298c3` [Perl](https://github.com/Neos21/practice-perl)
 1. `#4f5d95` [PHP](https://github.com/Neos21/solilog)
 1. `#dad8d8` [PLSQL](https://github.com/Neos21/practice-pl-sql)
+1. `#336790` [PLpgSQL](https://github.com/Neos21/practice-pl-pg-sql)
 1. `#012456` [PowerShell](https://github.com/Neos21/simple-toast)
 1. `#a86454` [Pug](https://github.com/Neos21/practice-pug)
 1. `#3572a5` [Python](https://github.com/Neos21/neos-python-note)
