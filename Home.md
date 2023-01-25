@@ -1,4 +1,4 @@
-# [Repositories](https://github.com/Neos21?tab=repositories) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21)
+# [Repositories](https://github.com/Neos21?tab=repositories) : [List Repos](https://neos21.github.io/list-repos/?user=Neos21) : [Linguist](https://neos21.github.io/linguist-languages/)
 
 - __[Neo's World](https://neos21.net/)__ : [Repo](https://github.com/Neos21/neos21.net)・[Actions](https://github.com/Neos21/neos21.net/actions)
 - __[Neo's World Origin](https://neos21.tk/)__ : [Repo](https://github.com/Neos21/neo.s21.xrea.com)・[Actions](https://github.com/Neos21/neo.s21.xrea.com/actions)
