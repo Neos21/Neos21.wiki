@@ -16,6 +16,8 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
     - [ketaiorg/YukkuriTalk: ゆっくりが指定した文字をしゃべってくれるプログラムです](https://github.com/ketaiorg/YukkuriTalk)
     - mingw32・wine を使って Windows 版 DLL を利用している
         - [Wineでもゆっくりしていってね！！！ - ⊥=⊥](https://xanxys.hatenablog.jp/entry/20100116/1263608651)
+- Ruby : [ゆっくりにアクセントをつけてみた - masarakki's blog](https://masarakki.github.io/blog/2012/10/07/make-yukkuri-to-use-accent/)
+    - [masarakki/yukkurid: yukkuri daemon](https://github.com/masarakki/yukkurid)
 - Python : [さらにUnidicを使って、日本語にアクセントをつけてみる: takayanの雑記帳](https://neu101.seesaa.net/article/142867723.html)
     - [mmtts091.zip](https://neu101.up.seesaa.net/image/mmtts091.zip) : [PythonでMBROLAを使って日本語をしゃべらせる: takayanの雑記帳](https://neu101.seesaa.net/article/142356830.html)
     - [mmtts092.zip](https://neu101.up.seesaa.net/etc/mmtts092.zip)
