@@ -5,12 +5,12 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
 - [ゆっくりの誤読率を減らしたい・発音を自動付与したい | 饅頭遣いのおもちゃ箱](https://manjubox.net/ymm3/faq/editing/h201479121321539/)
 
 
-## AquesTalk
+# AquesTalk
 
 - [AquesTalk 音声記号列仕様書 Version 1.8](https://www.a-quest.com/archive/manual/siyo_onseikigou.pdf)
 
 
-## 抑揚・アクセント処理の実装例
+# 抑揚・アクセント処理の実装例
 
 - PHP : [ゆっくりボイスをしゃべらせるためのPHPプログラム「YukkuriTalk」を作成してみました｜技術ブログ｜北海道札幌市・宮城県仙台市のVR・ゲーム・システム開発 インフィニットループ](https://www.infiniteloop.co.jp/tech-blog/2013/02/yukkuritalk/)
     - [ketaiorg/YukkuriTalk: ゆっくりが指定した文字をしゃべってくれるプログラムです](https://github.com/ketaiorg/YukkuriTalk)
@@ -31,7 +31,8 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
     - [mbtts-0.97.9.zip](https://neu101.up.seesaa.net/etc/mbtts-0.97.9.zip) : [mbtts を Open JTalk 1.03 に対応させるときに困ったこと: takayanの雑記帳](https://neu101.seesaa.net/article/199428693.html)
 - Rust + C++ : [3c1u/YukkuriTool: ゆっくり実況支援ツール](https://github.com/3c1u/YukkuriTool)
 
-### その他実装
+
+# その他実装
 
 - Java + AquesTalk Pi : [mizo0203/timeline-yukkuri-talker: Raspberry Pi でゆっくり達に Twitter タイムラインを読み上げてもらう](https://github.com/mizo0203/timeline-yukkuri-talker)
 - Python + AquesTalk Pi : [yymm/yukkuri_server: ゆっくりに喋らせるPythonサーバ](https://github.com/yymm/yukkuri_server)
@@ -49,7 +50,7 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
 - Node.js (For Mac) : [yukkuri-hukikae-on-mac/ at main · shinshin86/yukkuri-hukikae-on-mac · GitHub](https://github.com/shinshin86/yukkuri-hukikae-on-mac/tree/main)
 
 
-## フリーソフト
+# フリーソフト
 
 - [ボイトレ先生とは](http://www.maplesoft.jp/voice/index.html)
     - [Download mecab-0.98.exe (MeCab)](https://sourceforge.net/projects/mecab/files/mecab-win32/0.98/mecab-0.98.exe/download)
@@ -59,14 +60,14 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
     - [taku-o/myukkurivoice: 動画作成用ゆっくりボイス App for Mac OSX.](https://github.com/taku-o/myukkurivoice)
 
 
-## MeCab
+# MeCab
 
 - [Releases · ikegami-yukino/mecab](https://github.com/ikegami-yukino/mecab/releases)
     - 野良ビルドの 64Bit 版 MeCab
     - UTF-8 でインストールする
 
 
-## UniDic
+# UniDic
 
 - [「UniDic」国語研短単位自動解析用辞書](https://clrd.ninjal.ac.jp/unidic/)
     - [現代書き言葉UniDic cwj v3.1.1](https://clrd.ninjal.ac.jp/unidic_archive/cwj/3.1.1/unidic-cwj-3.1.1.zip)
