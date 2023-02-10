@@ -4,15 +4,28 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
 
 - [ゆっくりの誤読率を減らしたい・発音を自動付与したい | 饅頭遣いのおもちゃ箱](https://manjubox.net/ymm3/faq/editing/h201479121321539/)
 
+
 ## AquesTalk
 
 - [AquesTalk 音声記号列仕様書 Version 1.8](https://www.a-quest.com/archive/manual/siyo_onseikigou.pdf)
 
+
 ## 実装
 
-- [ゆっくりボイスをしゃべらせるためのPHPプログラム「YukkuriTalk」を作成してみました｜技術ブログ｜北海道札幌市・宮城県仙台市のVR・ゲーム・システム開発 インフィニットループ](https://www.infiniteloop.co.jp/tech-blog/2013/02/yukkuritalk/)
+- PHP : [ゆっくりボイスをしゃべらせるためのPHPプログラム「YukkuriTalk」を作成してみました｜技術ブログ｜北海道札幌市・宮城県仙台市のVR・ゲーム・システム開発 インフィニットループ](https://www.infiniteloop.co.jp/tech-blog/2013/02/yukkuritalk/)
     - [ketaiorg/YukkuriTalk: ゆっくりが指定した文字をしゃべってくれるプログラムです](https://github.com/ketaiorg/YukkuriTalk)
     - mingw32・wine を使って Windows 版 DLL を利用している
+        - [Wineでもゆっくりしていってね！！！ - ⊥=⊥](https://xanxys.hatenablog.jp/entry/20100116/1263608651)
+- Python : [さらにUnidicを使って、日本語にアクセントをつけてみる: takayanの雑記帳](https://neu101.seesaa.net/article/142867723.html)
+    - [mmtts091.zip](https://neu101.up.seesaa.net/image/mmtts091.zip) : [PythonでMBROLAを使って日本語をしゃべらせる: takayanの雑記帳](https://neu101.seesaa.net/article/142356830.html)
+    - [mmtts092.zip](https://neu101.up.seesaa.net/etc/mmtts092.zip)
+    - [mmtts093.zip](https://neu101.up.seesaa.net/etc/mmtts093.zip) : [そして、Ubuntuに対応してみた。: takayanの雑記帳](https://neu101.seesaa.net/article/143032205.html)
+    - [mmtts094.zip](https://neu101.up.seesaa.net/etc/mmtts094.zip) : [最終的に mbrola.exe を使うことにする: takayanの雑記帳](https://neu101.seesaa.net/article/143115175.html)
+    - [mmtts095.zip](https://neu101.up.seesaa.net/etc/mbtts-0.95.zip) : [日本語音声合成 Python パッケージ mbtts: takayanの雑記帳](https://neu101.seesaa.net/article/144567374.html)
+    - [mbtts-0.97.3.zip](https://neu101.up.seesaa.net/etc/mbtts-0.97.3.zip) : [AquesTalk2 も GNOME Orca で 使えるようにしてみた: takayanの雑記帳](https://neu101.seesaa.net/article/160388126.html)
+    - [mbtts-0.97.6.zip](https://neu101.up.seesaa.net/etc/mbtts-0.97.6.zip) : [GNOME Orca で MBROLA と mecab を使って日本語をしゃべらせる方法: takayanの雑記帳](https://neu101.seesaa.net/article/159684939.html)
+    - [mbtts-0.97.9.zip](https://neu101.up.seesaa.net/etc/mbtts-0.97.9.zip) : [mbtts を Open JTalk 1.03 に対応させるときに困ったこと: takayanの雑記帳](https://neu101.seesaa.net/article/199428693.html)
+
 
 ## フリーソフト
 
