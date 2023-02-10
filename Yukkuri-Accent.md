@@ -10,7 +10,7 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
 - [AquesTalk 音声記号列仕様書 Version 1.8](https://www.a-quest.com/archive/manual/siyo_onseikigou.pdf)
 
 
-## 実装
+## 抑揚・アクセント処理の実装例
 
 - PHP : [ゆっくりボイスをしゃべらせるためのPHPプログラム「YukkuriTalk」を作成してみました｜技術ブログ｜北海道札幌市・宮城県仙台市のVR・ゲーム・システム開発 インフィニットループ](https://www.infiniteloop.co.jp/tech-blog/2013/02/yukkuritalk/)
     - [ketaiorg/YukkuriTalk: ゆっくりが指定した文字をしゃべってくれるプログラムです](https://github.com/ketaiorg/YukkuriTalk)
@@ -31,7 +31,7 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
     - [mbtts-0.97.9.zip](https://neu101.up.seesaa.net/etc/mbtts-0.97.9.zip) : [mbtts を Open JTalk 1.03 に対応させるときに困ったこと: takayanの雑記帳](https://neu101.seesaa.net/article/199428693.html)
 - Rust + C++ : [3c1u/YukkuriTool: ゆっくり実況支援ツール](https://github.com/3c1u/YukkuriTool)
 
-### その他参考
+### その他実装
 
 - Java + AquesTalk Pi : [mizo0203/timeline-yukkuri-talker: Raspberry Pi でゆっくり達に Twitter タイムラインを読み上げてもらう](https://github.com/mizo0203/timeline-yukkuri-talker)
 - Python + AquesTalk Pi : [yymm/yukkuri_server: ゆっくりに喋らせるPythonサーバ](https://github.com/yymm/yukkuri_server)
@@ -44,6 +44,9 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
 - Java : [umjammer/vavi-speech: 🗣 Java Text to Speech (JSAPI) engines (google cloud, cocoa, aquestalk(ゆっくり))](https://github.com/umjammer/vavi-speech)
     - [umjammer/vavi-speech2: 🗣 Java Text to Speech (JSAPI2) engines (google cloud, cocoa, open jtalk, aquestalk(ゆっくり), voicevox(ずんだもん))](https://github.com/umjammer/vavi-speech2)
 - C# : [Hashibutogarasu/YukkuriCli: C#でゆっくりボイスを出せるクラス](https://github.com/Hashibutogarasu/YukkuriCli)
+- Node.js (For Mac) : [aquestalk-mac - npm](https://www.npmjs.com/package/aquestalk-mac)
+    - [taku-o/aquestalk-mac: AquesTalk javascript library for Mac.](https://github.com/taku-o/aquestalk-mac)
+- Node.js (For Mac) : [yukkuri-hukikae-on-mac/ at main · shinshin86/yukkuri-hukikae-on-mac · GitHub](https://github.com/shinshin86/yukkuri-hukikae-on-mac/tree/main)
 
 
 ## フリーソフト
@@ -52,7 +55,7 @@ YMM ゆっくりムービーメーカーに実装されているような抑揚�
     - [Download mecab-0.98.exe (MeCab)](https://sourceforge.net/projects/mecab/files/mecab-win32/0.98/mecab-0.98.exe/download)
         - 32Bit 版・Shift-JIS でインストールする
     - 「記号ファイル作成」で AquesTalk 向け音声記号のテキストファイルが出力できる
-- Node.js (Electron) : [MYukkuriVoice | 動画作成用ゆっくりボイス App for Mac OSX.](https://taku-o.github.io/myukkurivoice/)
+- Node.js (Electron For Mac) : [MYukkuriVoice | 動画作成用ゆっくりボイス App for Mac OSX.](https://taku-o.github.io/myukkurivoice/)
     - [taku-o/myukkurivoice: 動画作成用ゆっくりボイス App for Mac OSX.](https://github.com/taku-o/myukkurivoice)
 
 
