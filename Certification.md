@@ -3,7 +3,8 @@
 - 2005 : 実用英語技能検定3級
 - 2010-08-23 : 普通自動車免許
 - 2013-01-18 : IT パスポート試験
-- 2013-06-23 : 1Z0-802 Oracle Certified Java Programmer, Bronze SE 7/8 (当時 Oracle Certified Java Programmer, Bronze SE 7)
+- 2013-06-23 : 1Z0-802 Oracle Certified Java Programmer, Bronze SE 7/8
+    - (当時 Oracle Certified Java Programmer, Bronze SE 7)
 - 2014-05-19 : 基本情報技術者試験
 - 2017-12-16 : HTML5プロフェッショナル認定資格レベル1
 - 2019-04-25 : 1Z0-932-JPN Oracle Cloud Infrastructure 2018 Architect Associate
