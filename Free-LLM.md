@@ -1,0 +1,27 @@
+## JavaScript / TypeScript
+
+- [OshekharO/GPT-AI: The official GPT AI repository | various collection of powerful language models](https://github.com/OshekharO/GPT-AI)
+- [yandricr/gpti-js: This package simplifies your interaction with various GPT models, removing the need for tokens or other methods to access GPT](https://github.com/yandricr/gpti-js)
+- [VictorMRojas/g4f-ts: GPT but free](https://github.com/VictorMRojas/g4f-ts)
+- [XInTheDark/gemini-ai: The simpler JavaScript Gemini SDK - supercharged with raycast-g4f.](https://github.com/XInTheDark/gemini-ai)
+- [XInTheDark/g4f-image: Lightweight text-to-image package to generate images for free. No API Key required!](https://github.com/XInTheDark/g4f-image)
+    - Image
+- [mapluisch/ChatGPT-without-login: Scripts in various languages to use ChatGPT without login, registration, or API access.](https://github.com/mapluisch/ChatGPT-without-login)
+    - OpenAI ChatGPT + Playwright
+
+
+## Python
+
+- [drakyanerlanggarizkiwardhana/GPT4-Free: decentralising the Ai Industry, free gpt-4/3.5 scripts through several reverse engineered api's ( poe.com, phind.com, chat.openai.com, phind.com, writesonic.com, sqlchat.ai, t3nsor.com, you.com etc...)](https://github.com/drakyanerlanggarizkiwardhana/GPT4-Free)
+- [IntelligenzaArtificiale/Free-Auto-GPT: Free Auto GPT with NO paids API is a repository that offers a simple version of Auto GPT, an autonomous AI agent capable of performing tasks independently. Unlike other versions, our implementation does not rely on any paid OpenAI API, making it accessible to anyone.](https://github.com/IntelligenzaArtificiale/Free-Auto-GPT)
+- [Simatwa/python-tgpt: AI Chat in Terminal + Package + REST-API](https://github.com/Simatwa/python-tgpt)
+- [uesleibros/OpenGPT: OpenGPT 3.5/4 is a project aimed at providing practical and user-friendly APIs. The APIs allow for easy integration with various applications, making it simple for developers to incorporate the natural language processing capabilities of GPT into their projects.](https://github.com/uesleibros/OpenGPT)
+    - Links
+
+
+## Links
+
+- [awesome-gptX/awesome-gpt: 🏆 An awe-inspiring collection of resources, encompassing a wide range of tools, documents, resources, applications, and use cases related to ChatGPT.](https://github.com/awesome-gptX/awesome-gpt)
+- [zukixa/cool-ai-stuff: This repository contains a list of free to use AI APIs and sites. We are NOT endorsing ANY of the listed services!](https://github.com/zukixa/cool-ai-stuff/)
+- [Opening up ChatGPT: LLM openness leaderboard](https://opening-up-chatgpt.github.io/)
+    - [opening-up-chatgpt/opening-up-chatgpt.github.io: Tracking instruction-tuned LLM openness. Paper: Liesenfeld, Andreas, Alianda Lopez, and Mark Dingemanse. 2023. “Opening up ChatGPT: Tracking Openness, Transparency, and Accountability in Instruction-Tuned Text Generators.” In Proceedings of the 5th International Conference on Conversational User Interfaces. doi:10.1145/3571884.3604316.](https://github.com/opening-up-chatgpt/opening-up-chatgpt.github.io)
