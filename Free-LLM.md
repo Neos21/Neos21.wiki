@@ -5,6 +5,8 @@
 - [OshekharO/GPT-AI: The official GPT AI repository | various collection of powerful language models](https://github.com/OshekharO/GPT-AI)
 - [yandricr/gpti-js: This package simplifies your interaction with various GPT models, removing the need for tokens or other methods to access GPT](https://github.com/yandricr/gpti-js)
 - [VictorMRojas/g4f-ts: GPT but free](https://github.com/VictorMRojas/g4f-ts)
+- [XInTheDark/raycast-g4f: Raycast extension to use GPT-4, Llama-3, and more... all for FREE. No API Key required!](https://github.com/XInTheDark/raycast-g4f)
+    - Links
 - [XInTheDark/gemini-ai: The simpler JavaScript Gemini SDK - supercharged with raycast-g4f.](https://github.com/XInTheDark/gemini-ai)
 - [XInTheDark/g4f-image: Lightweight text-to-image package to generate images for free. No API Key required!](https://github.com/XInTheDark/g4f-image)
     - Image
