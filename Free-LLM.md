@@ -1,5 +1,7 @@
 ## JavaScript / TypeScript
 
+- [xiangsx/gpt4free-ts: Providing a free OpenAI GPT-4 API ! This is a replication project for the typescript version of xtekky/gpt4free](https://github.com/xiangsx/gpt4free-ts)
+- [zachey01/gpt4free.js: 🔮 Using ChatGPT4/3.5-turbo/Gemini-Pro/BlackBox and etc. unlimited and free](https://github.com/zachey01/gpt4free.js)
 - [OshekharO/GPT-AI: The official GPT AI repository | various collection of powerful language models](https://github.com/OshekharO/GPT-AI)
 - [yandricr/gpti-js: This package simplifies your interaction with various GPT models, removing the need for tokens or other methods to access GPT](https://github.com/yandricr/gpti-js)
 - [VictorMRojas/g4f-ts: GPT but free](https://github.com/VictorMRojas/g4f-ts)
