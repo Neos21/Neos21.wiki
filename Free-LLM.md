@@ -22,6 +22,7 @@
 - [IntelligenzaArtificiale/Free-Auto-GPT: Free Auto GPT with NO paids API is a repository that offers a simple version of Auto GPT, an autonomous AI agent capable of performing tasks independently. Unlike other versions, our implementation does not rely on any paid OpenAI API, making it accessible to anyone.](https://github.com/IntelligenzaArtificiale/Free-Auto-GPT)
 - [Simatwa/python-tgpt: AI Chat in Terminal + Package + REST-API](https://github.com/Simatwa/python-tgpt)
 - [KingNish24/OpenGPT-4o: OpenGPT 4o is a free alternative to OpenAI GPT 4o](https://github.com/KingNish24/OpenGPT-4o)
+- [qy527145/chat2api: 一个逆向chat的简易框架](https://github.com/qy527145/chat2api)
 - [rodyherrera/Lovelace: Self-host your own API to use ChatGPT for free. Lovelace also provides you with an intuitive multilanguage web application, as well as detailed documentation for using the software. Interact with Ada and implement it in your applications!](https://github.com/rodyherrera/Lovelace)
     - g4f Wrapper
 - [uesleibros/OpenGPT: OpenGPT 3.5/4 is a project aimed at providing practical and user-friendly APIs. The APIs allow for easy integration with various applications, making it simple for developers to incorporate the natural language processing capabilities of GPT into their projects.](https://github.com/uesleibros/OpenGPT)
@@ -35,3 +36,4 @@
 - [無料AIサイトいろいろ紹介 #ChatGPT - Qiita](https://qiita.com/ryo_001339/items/cab7997f28080045bbc3)
 - [Opening up ChatGPT: LLM openness leaderboard](https://opening-up-chatgpt.github.io/)
     - [opening-up-chatgpt/opening-up-chatgpt.github.io: Tracking instruction-tuned LLM openness. Paper: Liesenfeld, Andreas, Alianda Lopez, and Mark Dingemanse. 2023. “Opening up ChatGPT: Tracking Openness, Transparency, and Accountability in Instruction-Tuned Text Generators.” In Proceedings of the 5th International Conference on Conversational User Interfaces. doi:10.1145/3571884.3604316.](https://github.com/opening-up-chatgpt/opening-up-chatgpt.github.io)
+- [Free API | Free API](https://llm-red-team.github.io/free-api/)
