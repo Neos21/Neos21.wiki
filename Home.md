@@ -5,3 +5,13 @@
 - __[Neo's World Origin](http://neo.s21.xrea.com/)__ : [Repo](https://github.com/Neos21/neo.s21.xrea.com)
 - [Site Status](https://neos21.github.io/site-status/)・[dotfiles](https://github.com/Neos21/dotfiles)・[.github](https://github.com/Neos21/.github)
 - [Normalize](https://github.com/Neos21/neos-normalize)・[Frontend Sandboxes](https://github.com/Neos21/frontend-sandboxes)・[Bookmarklets](https://github.com/Neos21/bookmarklets)
+
+-----
+
+- `140.238.56.203`
+- `158.101.130.242`
+- `141.147.164.133`
+- `neo.s21.xrea.com`
+- `ourroom.s41.xrea.com`
+- `neo.s58.xrea.com`
+- `alumni.g3.xrea.com`
